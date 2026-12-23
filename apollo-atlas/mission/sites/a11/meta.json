@@ -1,0 +1,61 @@
+{
+ "id": "a11",
+ "lat": 0.67416,
+ "lon": 23.47314,
+ "dem": "LRO LOLA DEM 256 ppd (118 m)",
+ "image": "Lunar Orbiter V frame 5076, August 1967",
+ "dem_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/wms_basemaps/Moon/LRO_LOLA_DEM_Global_256ppd_v06_16bit.tif",
+ "image_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/pigpen/moon/lunar_orbiter/Frames/GeoJpeg2000/LO5/5076HR_equi.jp2",
+ "levels": [
+  {
+   "name": "outer",
+   "half": 4000,
+   "n": 513,
+   "z0": -2016.0,
+   "scale": 0.1,
+   "min": -2015.6485595703125,
+   "max": -1836.6773681640625,
+   "dem_native_m": 118.45,
+   "img_native_m": 1.31,
+   "dem_cover": 1.0,
+   "img_cover": 1.0
+  },
+  {
+   "name": "inner",
+   "half": 800,
+   "n": 385,
+   "z0": -1945.0,
+   "scale": 0.1,
+   "min": -1944.849853515625,
+   "max": -1910.868408203125,
+   "dem_native_m": 118.45,
+   "img_native_m": 1.31,
+   "dem_cover": 1.0,
+   "img_cover": 1.0
+  }
+ ],
+ "registration": {
+  "status": "DERIVED",
+  "frames": [
+   {
+    "frame": "LO5/5076MR",
+    "east_m": 304,
+    "north_m": -312,
+    "control": "matched to 5076HR, NCC 0.53"
+   },
+   {
+    "frame": "LO5/5076HR",
+    "east_m": 330,
+    "north_m": -310,
+    "control": "West crater, IAU position"
+   }
+  ],
+  "wac_check": {
+   "east_m": 150.0,
+   "north_m": -400.0,
+   "ncc_peak": 0.333,
+   "note": "independent 50 m check against the LROC WAC mosaic"
+  }
+ },
+ "display": "Tone evened for display: dark ground lifted, large slopes flattened, close image matched to the wide one. Positions unchanged."
+}

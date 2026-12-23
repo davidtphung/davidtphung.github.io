@@ -1,0 +1,38 @@
+{
+ "id": "a17",
+ "lat": 20.1911,
+ "lon": 30.7723,
+ "dem": "LROC NAC stereo DTM (1.5 m), Haase et al. 2018",
+ "image": "LROC NAC orthomosaic (0.5 m), Haase et al. 2018",
+ "dem_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Apollo17/APOLLO17_DTM_150CM.TIFF",
+ "image_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Apollo17/APOLLO17_ORTHOMOSAIC_50CM.TIFF",
+ "levels": [
+  {
+   "name": "outer",
+   "half": 6000,
+   "n": 513,
+   "z0": -2925.0,
+   "scale": 0.1,
+   "min": -2924.195556640625,
+   "max": -1132.9356689453125,
+   "dem_native_m": 1.5,
+   "img_native_m": 0.5,
+   "dem_cover": 0.78,
+   "img_cover": 0.787
+  },
+  {
+   "name": "inner",
+   "half": 1500,
+   "n": 385,
+   "z0": -2728.0,
+   "scale": 0.1,
+   "min": -2727.203125,
+   "max": -2586.657958984375,
+   "dem_native_m": 1.5,
+   "img_native_m": 0.5,
+   "dem_cover": 1.0,
+   "img_cover": 1.0
+  }
+ ],
+ "display": "Tone evened for display: dark ground lifted, large slopes flattened, close image matched to the wide one. Positions unchanged."
+}

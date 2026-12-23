@@ -1,0 +1,61 @@
+{
+ "id": "a12",
+ "lat": -3.0128,
+ "lon": -23.4219,
+ "dem": "LRO LOLA DEM 256 ppd (118 m)",
+ "image": "Lunar Orbiter III frame 3154, February 1967",
+ "dem_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/wms_basemaps/Moon/LRO_LOLA_DEM_Global_256ppd_v06_16bit.tif",
+ "image_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/pigpen/moon/lunar_orbiter/Frames/GeoJpeg2000/LO3/3154HR_equi.jp2",
+ "levels": [
+  {
+   "name": "outer",
+   "half": 4000,
+   "n": 513,
+   "z0": -1472.0,
+   "scale": 0.1,
+   "min": -1471.798583984375,
+   "max": -1366.49560546875,
+   "dem_native_m": 118.45,
+   "img_native_m": 0.57,
+   "dem_cover": 1.0,
+   "img_cover": 1.0
+  },
+  {
+   "name": "inner",
+   "half": 800,
+   "n": 385,
+   "z0": -1442.0,
+   "scale": 0.1,
+   "min": -1441.41552734375,
+   "max": -1415.6756591796875,
+   "dem_native_m": 118.45,
+   "img_native_m": 0.57,
+   "dem_cover": 1.0,
+   "img_cover": 1.0
+  }
+ ],
+ "registration": {
+  "status": "DERIVED",
+  "frames": [
+   {
+    "frame": "LO3/3154MR",
+    "east_m": 1256,
+    "north_m": 332,
+    "control": "matched to 3154HR, NCC 0.51"
+   },
+   {
+    "frame": "LO3/3154HR",
+    "east_m": 1250,
+    "north_m": 325,
+    "control": "Middle Crescent crater, IAU position, checked against the Head and Surveyor crater pair"
+   }
+  ],
+  "wac_check": {
+   "east_m": 1100.0,
+   "north_m": 300.0,
+   "ncc_peak": 0.333,
+   "note": "independent 50 m check against the LROC WAC mosaic"
+  }
+ },
+ "display": "Tone evened for display: dark ground lifted, large slopes flattened, close image matched to the wide one. Positions unchanged."
+}

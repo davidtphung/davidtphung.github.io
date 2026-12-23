@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apollo Atlas</title>
+<meta name="description" content="Every Apollo mission in space and time: solved flight paths, the lunar globe with 12,414 mapped photographs, six walkable landing sites, and the web of parts, people and documents behind them.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Apollo Atlas">
+<meta property="og:title" content="Apollo Atlas">
+<meta property="og:description" content="Fly the solved paths, find the photographs, walk the sites, trace the parts.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="/apollo-atlas/mission/manifest.webmanifest">
+<link rel="icon" href="/apollo-atlas/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apollo-atlas/touch.png">
+<link rel="preload" href="/apollo-atlas/mission/fonts/jost-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <script type="module" crossorigin src="/apollo-atlas/mission/assets/index-Cb4XC8US.js"></script>
+  <link rel="modulepreload" crossorigin href="/apollo-atlas/mission/assets/three-BOZcLp2A.js">
+  <link rel="stylesheet" crossorigin href="/apollo-atlas/mission/assets/index-V4VCIYZ-.css">
+</head>
+<body class="loading">
+<a class="skip" href="#side" id="skip">Skip to the list</a>
+<header id="bar">
+  <div class="cluster"><button id="mbtn" class="glass" aria-haspopup="dialog"><i class="acc" aria-hidden="true"></i><span id="mname">Apollo Atlas</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  <div class="cluster end"><a href="../" class="glass" id="atlasHome">Atlas</a><button id="sbtn" class="glass icon" aria-label="Search the atlas" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></button><button id="shbtn" class="glass icon" aria-label="Share a link to this view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M8 7l4-4 4 4M6.500 11H5v9.500h14V11h-1.500"/></svg></button></div>
+</header>
+<nav id="tabs" aria-label="Views"></nav>
+<main id="main">
+  <div id="stage"><canvas id="c" tabindex="0" aria-label="3D view"></canvas><div id="labels"></div></div>
+  <div id="opts" role="toolbar" aria-label="View options"></div>
+  <div id="page" tabindex="-1" hidden></div>
+</main>
+<div id="sheet">
+  <button id="grab" aria-label="Expand the panel" aria-expanded="false"><i aria-hidden="true"></i></button>
+  <section id="time" aria-label="Mission clock"></section>
+  <aside id="side" tabindex="-1" aria-label="Contents"></aside>
+  <aside id="insp" tabindex="-1" aria-label="Details" hidden></aside>
+</div>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="notice" class="vh" role="status" aria-live="polite"></div>
+<div id="tip" hidden></div>
+<noscript><p class="nojs">Apollo Atlas draws its maps with JavaScript. Turn it on to use the atlas, or read the source records in the <a href="https://github.com/davidtphung/el-nino-2026/tree/main/apollo-atlas">repository</a>.</p></noscript>
+</body>
+</html>

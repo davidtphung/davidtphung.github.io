@@ -1,0 +1,38 @@
+{
+ "id": "a15",
+ "lat": 26.13239,
+ "lon": 3.6333,
+ "dem": "LROC NAC stereo DEM (1.5 m), LMMP",
+ "image": "LROC NAC mosaic (0.5 m), LMMP",
+ "dem_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/pigpen/moon/LROC/nac_stereo/Apollo_A15/LRO_NAC_DEM_26N004E_150cmp.tif",
+ "image_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/pigpen/moon/LROC/nac_stereo/Apollo_A15/Apollo15_A15.zip",
+ "levels": [
+  {
+   "name": "outer",
+   "half": 6000,
+   "n": 513,
+   "z0": -2242.0,
+   "scale": 0.1,
+   "min": -2241.0830078125,
+   "max": -1230.4727783203125,
+   "dem_native_m": 1.5,
+   "img_native_m": 0.5,
+   "dem_cover": 0.979,
+   "img_cover": 0.999
+  },
+  {
+   "name": "inner",
+   "half": 1500,
+   "n": 385,
+   "z0": -2130.0,
+   "scale": 0.1,
+   "min": -2129.0029296875,
+   "max": -1890.8094482421875,
+   "dem_native_m": 1.5,
+   "img_native_m": 0.5,
+   "dem_cover": 1.0,
+   "img_cover": 1.0
+  }
+ ],
+ "display": "Tone evened for display: dark ground lifted, large slopes flattened, close image matched to the wide one. Positions unchanged."
+}

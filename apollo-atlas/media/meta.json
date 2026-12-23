@@ -1,0 +1,40 @@
+{
+ "near_height": {
+  "size_m": 4096.0,
+  "px": 2048,
+  "min_m": -1979.294468230839,
+  "max_m": -1875.771443386369,
+  "m_per_px_source": 2.0,
+  "source": "LROC NAC DTM APOLLO11 (ASU/LROC, 2 m/px, v1.9) blended with SLDEM2015 (LOLA+Kaguya, 512 ppd) outside valid extent",
+  "lm_px": [
+   1024.0,
+   1024.0
+  ],
+  "lm_elev_m": -1927.4331300292413,
+  "valid_extent_m": {
+   "west_m": -2047.0,
+   "east_m": 1105.0,
+   "south_m": -2047.0,
+   "north_m": 2047.0,
+   "valid_fraction": 0.7682445049285889,
+   "full_weight_fraction": 0.7383475303649902,
+   "feather_m": 125.0,
+   "note": "north_m positive = north; outside the valid extent (strip east of east_m) heights come from SLDEM2015 level-matched to the NAC DTM"
+  },
+  "elevation_ref": "metres above 1737.4 km sphere (as DTM/SLDEM); raster 0..65535 -> min_m..max_m linear"
+ },
+ "far_height": {
+  "size_m": 120000.0,
+  "px": 2048,
+  "min_m": -2797.4834753294917,
+  "max_m": -586.546917290663,
+  "m_per_px_source": 59.2,
+  "source": "SLDEM2015 512 ppd (LOLA+Kaguya TC), PDS Geosciences / imbrium.mit.edu tiles",
+  "lm_px": [
+   1024.0,
+   1024.0
+  ],
+  "lm_elev_m": -1930.6804602808606,
+  "elevation_ref": "metres above 1737.4 km sphere"
+ }
+}

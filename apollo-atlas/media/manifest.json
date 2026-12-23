@@ -1,0 +1,193 @@
+{
+ "files": [
+  {
+   "file": "terrain/near_height.png",
+   "bytes": 4699117,
+   "source": "https://pds.lroc.im-ldi.com / https://wms.lroc.asu.edu (LROC NAC DTM APOLLO11, ASU) + SLDEM2015 https://imbrium.mit.edu/DATA/SLDEM2015/TILES/FLOAT_IMG/ (east strip)",
+   "licence": "NASA/LROC(ASU)/LOLA-Kaguya public domain",
+   "transfer_mapping": "16-bit grey, linear min_m..max_m (meta.json), 2 m/px, 4096 m square, LM at centre, row0=N col0=W; equirect(lat_ts 1deg) treated as local metric",
+   "pixels": [
+    2048,
+    2048
+   ],
+   "mode": "I;16"
+  },
+  {
+   "file": "terrain/near_ortho.jpg",
+   "bytes": 4640273,
+   "source": "LROC NAC orthoimage NAC_DTM_APOLLO11_M150361817_50CM.TIF (ASU)",
+   "licence": "NASA/LROC(ASU) public domain",
+   "transfer_mapping": "8-bit grey, 1 m/px (2x2 mean of 0.5 m), 4096 m square, LM at centre; missing area = mean grey, feathered; sun baked in from WEST (shadows toward east)",
+   "pixels": [
+    4096,
+    4096
+   ],
+   "mode": "L"
+  },
+  {
+   "file": "terrain/far_height.png",
+   "bytes": 5592307,
+   "source": "SLDEM2015 512ppd https://imbrium.mit.edu/DATA/SLDEM2015/TILES/FLOAT_IMG/ (PDS Geosciences)",
+   "licence": "NASA/LOLA+JAXA Kaguya TC merge, public domain",
+   "transfer_mapping": "16-bit grey, linear min_m..max_m, 58.6 m/px, 120 km square, bicubic from 59.2 m/px",
+   "pixels": [
+    2048,
+    2048
+   ],
+   "mode": "I;16"
+  },
+  {
+   "file": "terrain/far_albedo.jpg",
+   "bytes": 386319,
+   "source": "LROC WAC global mosaic via USGS Astropedia WMS https://planetarymaps.usgs.gov/cgi-bin/mapserv?map=/maps/earth/moon_simp_cyl.map (layer LROC_WAC)",
+   "licence": "NASA/LROC(ASU)/USGS public domain",
+   "transfer_mapping": "8-bit grey, 120 km square (+-1.9787 deg lat, lon scaled by 1/cos(lat)), server-resampled to 2048 px from ~100 m/px; equirect ~ local metric",
+   "pixels": [
+    2048,
+    2048
+   ],
+   "mode": "L"
+  },
+  {
+   "file": "terrain/meta.json",
+   "bytes": 1189,
+   "source": "generated",
+   "licence": "n/a",
+   "transfer_mapping": "see keys near_height/far_height"
+  },
+  {
+   "file": "terrain/near_height.u16",
+   "bytes": 8388608,
+   "source": "tools/make_bins.py",
+   "licence": "derived",
+   "transfer_mapping": "raw little-endian uint16 copy of near_height.png"
+  },
+  {
+   "file": "terrain/far_height.u16",
+   "bytes": 8388608,
+   "source": "tools/make_bins.py",
+   "licence": "derived",
+   "transfer_mapping": "raw little-endian uint16 copy of far_height.png"
+  },
+  {
+   "file": "terrain/bins.json",
+   "bytes": 284,
+   "source": "tools/make_bins.py",
+   "licence": "derived",
+   "transfer_mapping": "elevation mapping + LM height"
+  },
+  {
+   "file": "earth/day.jpg",
+   "bytes": 4427882,
+   "source": "NASA Blue Marble Next Generation July w/ topo+bathy (raw day_july_21600.jpg), https://visibleearth.nasa.gov/collection/1484/blue-marble",
+   "licence": "NASA public domain",
+   "transfer_mapping": "8192x4096 equirect, lon -180 left, sRGB, LANCZOS downsample of 21600x10800",
+   "pixels": [
+    8192,
+    4096
+   ],
+   "mode": "RGB"
+  },
+  {
+   "file": "earth/night.jpg",
+   "bytes": 2180978,
+   "source": "NASA Black Marble 2016 (night_2016_3km.jpg), https://earthobservatory.nasa.gov/features/NightLights",
+   "licence": "NASA public domain",
+   "transfer_mapping": "8192x4096 equirect, LANCZOS downsample of native 13500x6750",
+   "pixels": [
+    8192,
+    4096
+   ],
+   "mode": "RGB"
+  },
+  {
+   "file": "earth/clouds.jpg",
+   "bytes": 8424169,
+   "source": "NASA Blue Marble cloud_combined_8192.tif",
+   "licence": "NASA public domain",
+   "transfer_mapping": "8192x4096 grey (mean of RGB), equirect",
+   "pixels": [
+    8192,
+    4096
+   ],
+   "mode": "L"
+  },
+  {
+   "file": "earth/water.png",
+   "bytes": 56558,
+   "source": "derived: GEBCO 08 rev_elev (NASA NEO) elevation<=0 AND water-coloured in Blue Marble; plus dark-blue inland lakes",
+   "licence": "derived from NASA/GEBCO (public)",
+   "transfer_mapping": "4096x2048 8-bit, 255=water",
+   "pixels": [
+    4096,
+    2048
+   ],
+   "mode": "L"
+  },
+  {
+   "file": "earth/topo.jpg",
+   "bytes": 412754,
+   "source": "GEBCO 08 rev_elev 21600x10800 (NASA NEO), 8-bit source",
+   "licence": "public domain (NASA NEO derived from GEBCO_08)",
+   "transfer_mapping": "4096x2048 grey; 0 = sea level/below, 255 = highest source DN (252, ~Everest); linear",
+   "pixels": [
+    4096,
+    2048
+   ],
+   "mode": "L"
+  },
+  {
+   "file": "sky/milkyway.jpg",
+   "bytes": 12402407,
+   "source": "NASA SVS Deep Star Maps 2020 https://svs.gsfc.nasa.gov/4851 milkyway_2020_8k.exr",
+   "licence": "NASA public domain",
+   "transfer_mapping": "v=clamp((lin*3.4)^(1/2.2)); RA/Dec equirect, RA increases left, RA 0 at centre",
+   "pixels": [
+    8192,
+    4096
+   ],
+   "mode": "RGB"
+  },
+  {
+   "file": "sky/stars_only.jpg",
+   "bytes": 9545315,
+   "source": "NASA SVS Deep Star Maps 2020 hiptyc_2020_8k.exr",
+   "licence": "NASA public domain",
+   "transfer_mapping": "v=clamp((lin*3.0)^(1/2.2)); same projection",
+   "pixels": [
+    8192,
+    4096
+   ],
+   "mode": "RGB"
+  },
+  {
+   "file": "sky/meta.json",
+   "bytes": 1052,
+   "source": "generated",
+   "licence": "n/a",
+   "transfer_mapping": "K values, orientation"
+  },
+  {
+   "file": "models/lm.glb",
+   "bytes": 1984716,
+   "source": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Apollo%20Lunar%20Module (Apollo Lunar Module.glb)",
+   "licence": "NASA, not subject to copyright (NASA 3D Resources)",
+   "transfer_mapping": "Draco+WebP decompressed with trimesh into plain GLB; metres, +Y up, ladder/porch faces +Z"
+  },
+  {
+   "file": "audio/landing.mp3",
+   "bytes": 452780,
+   "source": "archive.org Apollo11AudioHighlights / Apollo11Highlights.ogg (NASA JSC Houston ACR), https://archive.org/details/Apollo11AudioHighlights",
+   "licence": "Public domain (NASA)",
+   "transfer_mapping": "source offset 1290.0-1346.5 s; 32 kHz mono 64 kbps"
+  },
+  {
+   "file": "audio/onesmallstep.mp3",
+   "bytes": 494252,
+   "source": "same",
+   "licence": "Public domain (NASA)",
+   "transfer_mapping": "source offset 1590.3-1652.0 s; 32 kHz mono 64 kbps"
+  }
+ ],
+ "total_bytes": 72479568
+}
