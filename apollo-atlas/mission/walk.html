@@ -1,16 +1,36 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<title>Photo walks · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="Moonwalks · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./icon.svg"><link rel="apple-touch-icon" href="./icon-180.png">  <script type="module" crossorigin src="/apollo-atlas/mission/assets/walk-CDjxXyBI.js"></script>
+<title>Photo walks · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="Moonwalks · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./icon.svg"><link rel="apple-touch-icon" href="./icon-180.png">  <script type="module" crossorigin src="/apollo-atlas/mission/assets/walk-BizffBUK.js"></script>
   <link rel="modulepreload" crossorigin href="/apollo-atlas/mission/assets/three-Amk-uqoq.js">
-  <link rel="modulepreload" crossorigin href="/apollo-atlas/mission/assets/sites-D8bsYH1h.js">
-  <link rel="stylesheet" crossorigin href="/apollo-atlas/mission/assets/walk-BA0OOyZK.css">
+  <link rel="modulepreload" crossorigin href="/apollo-atlas/mission/assets/sites-CfstG7Ki.js">
+  <link rel="stylesheet" crossorigin href="/apollo-atlas/mission/assets/walk-Bl5240tE.css">
 </head>
 <body><header><a href="../" class="home"><img src="./icon.svg" alt=""><span>Apollo Atlas<small>NLT143 RESEARCH</small></span></a>
 <div id="chooser"><select id="mission" aria-label="Landing site"></select><select id="station" aria-label="Panorama station"></select></div>
 <a class="link" href="../photos.html#pans=">All walks</a></header>
 <main><canvas id="walk" tabindex="0" aria-label="360 degree panorama. Drag or use arrows to look, plus and minus to zoom. In Terrain use WASD to move."></canvas><div id="labels" hidden></div>
-<div id="switch"><button id="photo">Panorama</button><button id="stitch">Stitch</button><button id="terrain">Terrain</button><button id="info">Info</button></div>
+<div id="switch"><button id="photo">Panorama</button><button id="stitch">Stitch</button><button id="terrain">Terrain</button><button id="route">EVA tour</button><button id="info">Info</button></div>
 <div id="dpad" hidden><button data-key="w" aria-label="Forward">↑</button><button data-key="a" aria-label="Left">←</button><button data-key="s" aria-label="Backward">↓</button><button data-key="d" aria-label="Right">→</button></div>
+<div id="offMesh" hidden>Beyond the terrain tile<br><small>The route continues on the map.</small></div>
+<svg id="inset" viewBox="0 0 130 130" role="img" aria-label="EVA route, north up. Orange shows the observer. Blue circles mark photo stations." hidden>
+ <polyline fill="none" stroke="#9ad5ff" stroke-width="1.4" id="trace"/>
+ <g id="stops"></g>
+ <circle id="observer" r="4" stroke="#09111d" stroke-width="1.6" fill="#ffb65d"/>
+ <text x="7" y="14" fill="#d7ecff" font-size="10">N ↑</text>
+</svg>
+<button id="blend" aria-pressed="false">Show terrain</button>
 <div id="head"></div><div id="notice" role="status">Loading USGS panorama…</div></main>
-<footer><div id="step"><button id="prev" aria-label="Previous viewpoint">←</button><div id="caption"></div><button id="next" aria-label="Next viewpoint">→</button></div>
+<footer>
+<section id="trip" aria-label="Guided EVA replay" hidden>
+ <div id="bar">
+  <select id="eva" aria-label="Surface traverse"></select>
+  <button id="go" aria-label="Play traverse">▶</button>
+  <div id="timing">
+   <div><span id="clock"></span><span id="distance"></span></div>
+   <input type="range" id="cursor" min="0" max="10000" step="1" aria-label="Traverse time">
+  </div>
+  <select id="speed" aria-label="Playback speed"><option>1×</option><option>30×</option><option selected>120×</option><option>300×</option><option>600×</option></select>
+ </div>
+ <div id="stations"></div>
+</section><div id="step"><button id="prev" aria-label="Previous viewpoint">←</button><div id="caption"></div><button id="next" aria-label="Next viewpoint">→</button></div>
 <div id="strip"></div></footer>
 <dialog><button id="close">Close ×</button><article></article></dialog></body></html>

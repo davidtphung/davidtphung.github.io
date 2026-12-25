@@ -1,13 +1,15 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Flight profiles · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="Apollo and Artemis flight profiles"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
-<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/profiles-BdsUHwJJ.js"></script>
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/profiles-a01Qo9CW.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/three.module-BmAYVc7s.js">
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CGrObhaW.js">
-  <link rel="modulepreload" crossorigin href="./assets/util-DUD0HDZh.js">
-  <link rel="modulepreload" crossorigin href="./assets/orbit-BW3JjLIa.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-BU_kViqv.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-B0kYdOj3.js">
   <link rel="modulepreload" crossorigin href="./assets/clock-9o4ljmHe.js">
-  <link rel="stylesheet" crossorigin href="./assets/profiles-C5Wh50qI.css">
+  <link rel="modulepreload" crossorigin href="./assets/frame-context-D7JD99if.js">
+  <link rel="stylesheet" crossorigin href="./assets/frame-context-Dkb8B-ft.css">
+  <link rel="stylesheet" crossorigin href="./assets/profiles-KSMrlG34.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
   <link rel="stylesheet" crossorigin href="./assets/collection-aqpiZeci.css">
 </head>
@@ -18,10 +20,21 @@
 <main>
 <aside><h2>Mission profiles</h2><div id="missions"></div></aside>
 <section id="viewer">
-<div id="plot"><canvas id="sky" tabindex="0" aria-label="Orbit flight path. Drag or use arrow keys to rotate. Pinch or press plus and minus to zoom."></canvas><div id="labels"></div><div id="plan" hidden></div>
+<div id="plot"><canvas id="sky" tabindex="0" aria-label="Orbit flight path. Drag or use arrow keys to rotate. Pinch or press plus and minus to zoom."></canvas><canvas id="exposures" aria-hidden="true" hidden></canvas><div id="labels"></div><div id="plan" hidden></div>
 <div id="title"></div><button id="reset">Reset view</button>
-<div id="legend"><i></i> Travelled <i></i> Remaining</div>
+<button id="openFrame" hidden></button><button id="pinsToggle" aria-pressed="true" hidden>Photo marks</button><div id="legend"><i></i> Travelled <i></i> Remaining</div>
 </div>
-<div id="playback"><button id="start" aria-label="Play trajectory">▶</button><div><div id="reading"></div><input type="range" min="0" max="10000" id="scrub" aria-label="Position on flight path"></div><button id="frame">Moon fixed</button></div>
-<section id="about"></section>
-</section></main></body></html>
+<div id="playback"><button id="start" aria-label="Play trajectory">▶</button><div><div id="reading"></div><canvas id="density" title="Timed photo density. Select a time to open the nearest frame." aria-hidden="true" hidden></canvas><input type="range" min="0" max="10000" id="scrub" aria-label="Position on flight path"></div><button id="frame">Moon fixed</button></div>
+<section id="rollPanel" hidden aria-label="Frame timeline">
+<div class="sceneTime"><h2>Photo timeline</h2><span id="photoClock"></span></div>
+<div class="rollHead"><span id="rollStats"></span><button id="followFrames">Nearest frame</button></div>
+<div class="rollControls">
+<input type="search" id="frameSearch" placeholder="Find a frame" aria-label="Search by photo ID, scan number or caption">
+<select id="frameFilter" aria-label="Photo availability"><option value="">All frames</option><option value="scan">Originals</option><option value="timed">Timed</option><option value="window">Intervals</option><option value="other">No time</option></select>
+<button id="priorFrame" aria-label="Previous frame">←</button><select id="frameSelect" aria-label="Choose a frame"></select><button id="nextFrame" aria-label="Next frame">→</button>
+</div>
+<div id="frameDetails" aria-live="polite"></div>
+<details><summary>Reading photo marks</summary>Gold points mark time cues. The selected cue has a ring. A gold band shows an interval when only a phase, magazine or EVA is known. The bars show timed photo counts, and the white line follows the playback clock. Tap a point to select a nearby cue. Surface observations follow the Moon and use the landing area. Ground and undated photos have no spacecraft marker. Distances and the moving marker describe the modeled spacecraft. T+ measures elapsed time. Apollo 17 GET includes the historical clock correction. <a href="frame-map.json">Frame evidence ↗</a></details>
+</section><section id="about"></section>
+</section></main>
+<dialog id="flightScan" aria-label="Flight photograph"><div class="scanTop"><strong></strong><a href="./photos.html">Photo details →</a><button>Close ×</button></div><div id="scanPanel"></div></dialog></body></html>

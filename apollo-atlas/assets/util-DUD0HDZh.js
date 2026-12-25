@@ -1,1 +1,0 @@
-const c=t=>String(t??"").replace(/[&<>"']/g,s=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[s]),e=(t,s,a)=>Math.min(a,Math.max(s,t)),n=Math.PI/180;function r(t){if(!t)return NaN;const s=t.startsWith("-")?-1:1,a=t.replace(/^-/,"").split(":").map(Number);return s*(a[0]*3600+(a[1]||0)*60+(a[2]||0))}export{n as D,e as c,c as e,r as s};
