@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Seismic network · Apollo Atlas</title><meta name="theme-color" content="#05090f">
+<meta property="og:title" content="Moonquakes · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/science-C-2Q4T_Z.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-BmAYVc7s.js">
+  <link rel="stylesheet" crossorigin href="./assets/science-4hnLWe5h.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+  <link rel="stylesheet" crossorigin href="./assets/collection-aqpiZeci.css">
+</head>
+<body>
+<header><a href="./" class="home"><img src="./mark.svg" alt=""><span>Apollo Atlas<small>NLT143 RESEARCH</small></span></a>
+<nav aria-label="Programs"><a href="./profiles.html#a11" aria-current="page">Apollo</a><a href="./profiles.html#art2">Artemis</a></nav>
+<a href="./photos.html" class="link">Photos</a></header>
+<main>
+<div class="kicker">APOLLO &nbsp; / &nbsp; GEOPHYSICS &nbsp; / &nbsp; 1969–1977</div>
+<h1>Seismic network</h1>
+<div id="type" aria-label="Source catalog"></div>
+<section id="viewer">
+<div id="space"><canvas id="moon" aria-hidden="true"></canvas><canvas id="plot" tabindex="0" aria-label="Seismic source globe. Drag or press arrow keys to rotate, plus and minus to zoom. Select every point from the source list."></canvas>
+<div id="zoom"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset">Center</button></div>
+<div class="legend"><i></i> Source <i></i> Receiver</div>
+<div id="readout"></div>
+</div>
+<aside>
+<label for="pick">Selected source</label>
+<select id="pick"></select>
+<div id="detail" aria-live="polite"></div>
+<div id="playback"><div class="times"><span>Arrival replay · 10×</span><output id="elapsed"></output></div>
+<div class="player"><button id="play" aria-label="Play arrival sequence">▶</button><input type="range" min="0" value="0" step="0.1" id="cursor" aria-label="Elapsed seconds"></div>
+<div id="picks"></div><p id="hint"></p></div>
+<div id="record"></div>
+</aside></section>
+<section class="log"><h2>Seismic log</h2><h3 id="count">Loading observations…</h3>
+<p id="summary"></p>
+<div id="hist" role="group" aria-label="Filter by year"></div>
+<div id="tools"><input type="search" id="filter" placeholder="Date or code, e.g. 1972-12 or A8" aria-label="Filter by date or catalog class"><button id="clear">Show all</button><a id="data" href="./science.json" download>JSON ↓</a></div>
+<div class="scroll"><table><thead><tr><th>Date</th><th>S</th><th>E</th><th>T1 / N1</th><th>T2 / N2</th><th>Grade</th><th>Source row</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="pages"><button id="prev">← Previous</button><span id="range" role="status"></span><button id="next">Next →</button></div>
+</section>
+<details id="refs"><summary>Methods, limitations &amp; sources</summary>
+<p>DERIVED · The globe shows published location estimates, with landing sites as approximate receiver positions. Surface connectors show directions between points. They do not trace seismic rays through the Moon. All identifiers and measurements come from the cited PDS tables via a public mirror. Confidence in this transcription is medium.</p>
+<p>The replay uses travel times from Nakamura’s impact table (T) or the reported arrival times of compressional (P) and shear (S) waves for deep moonquake nests. Missing picks stay blank. The animation highlights each site when its catalog time passes. There is no waveform synthesis.</p>
+<p>INFERRED · An A code in the T2 field links to the corresponding numbered deep moonquake nest when that ID exists in the location table. A nest is a recurring source region. The log preserves both sets of class and number codes, grade and the start and end fields (S and E). Dates are computed from year and ordinal day. Observation counts depend on instrument coverage and classification.</p>
+<p id="warnings"></p><div id="sources"></div>
+<a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html">Mean lunar radius ↗</a> · <a href="./moon-license.txt">Moon texture license ↗</a> · <a href="https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html">Landing site coordinates ↗</a>
+</details></main></body></html>

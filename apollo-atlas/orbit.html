@@ -1,0 +1,44 @@
+<!doctype html><html lang="en" data-mission-assets><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lunar atlas · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="The Moon from Apollo orbit"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/orbit-C0pOxMOy.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-BmAYVc7s.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CGrObhaW.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-DUD0HDZh.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-BW3JjLIa.js">
+  <link rel="modulepreload" crossorigin href="./assets/clock-9o4ljmHe.js">
+  <link rel="stylesheet" crossorigin href="./assets/orbit-BYsZLJdV.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+  <link rel="stylesheet" crossorigin href="./assets/collection-aqpiZeci.css">
+</head>
+<body>
+<header><a href="./" class="home"><img src="./mark.svg" alt=""><span>Apollo Atlas<small>NLT143 RESEARCH</small></span></a>
+<nav aria-label="Programs"><a id="apollo" href="./profiles.html#a11" aria-current="page">Apollo</a><a href="./profiles.html#art2">Artemis</a></nav>
+<a href="./photos.html" class="link">Photos</a></header>
+<main>
+<div id="display">
+<div id="space"><canvas id="scene" tabindex="0" aria-label="Moon globe. Drag to turn, pinch or scroll to zoom. Arrow keys turn, plus and minus zoom. Select a feature to focus it."></canvas>
+<div id="pins"></div><a id="sitePin" hidden></a><div id="mode"><button id="map" aria-pressed="true">Globe</button><button id="window">Earthrise</button><button id="track">Overflight</button></div>
+<div id="tools"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset" aria-label="Reset view">⟲</button></div>
+<div id="telemetry"><span id="geo"></span><span id="height"></span></div><div id="flag">DERIVED · Model</div>
+</div>
+<div id="clock"><button id="run" aria-label="Play">▶</button><div><div id="time"><output id="get"></output><span id="visibility"></span></div>
+<input type="range" id="seek" min="0" max="10000" aria-label="Position in trajectory"></div>
+<select id="speed" aria-label="Playback speed"><option>1×</option><option>10×</option><option selected>60×</option><option>300×</option><option>1200×</option></select></div>
+</div>
+<aside>
+<div id="program"><select id="mission" aria-label="Apollo mission"></select><button id="method" aria-label="Sources and uncertainty">Sources</button></div>
+<div id="passTools" hidden><button id="fly"></button><a class="btn" id="siteWalk">Walk ↗</a></div><div id="globePane">
+<h1>Lunar atlas</h1><p class="help">Search a name or tap the globe to find nearby features.</p>
+<div class="inputs"><select id="layer" aria-label="Moon layer"><option value="lroc-color-4k">LROC color</option><option value="lola-shaded">LOLA relief</option><option value="lola-topo-natural">LOLA terrain tint</option></select><button id="sun" aria-pressed="false">Sunlight</button></div>
+<input id="query" type="search" aria-label="Search lunar landmarks" placeholder="Search 9,202 features">
+<select id="filter" aria-label="Landmark type"><option value="all">Approved landmarks</option><option>Astronaut-named features</option><option>Crater</option><option>Mare</option><option>Mons</option><option>Rima</option><option>Satellite Feature</option><option value="historic">Dropped or unapproved</option></select>
+<div id="feature"></div><div id="count"></div><div id="places"></div><button id="more">Show more</button></div>
+<div id="skyPane" hidden>
+<h1 id="heading">Earthrise</h1><p id="summary"></p>
+<div class="inputs"><button id="previous">← Previous</button><button id="next">Next rise →</button></div>
+<div id="stats"></div><div id="beneath"></div><div id="compare"></div>
+<p class="help">Positions are approximate. The simulation uses mean lunar radius and a simplified orbit. The Earth texture is illustrative.</p>
+</div>
+<div id="actions"></div>
+</aside></main>
+<dialog id="methods"><button id="close">Close ×</button><h3>Sources and limits</h3><div id="citations"></div></dialog></body></html>

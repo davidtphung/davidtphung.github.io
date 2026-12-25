@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mission replay · Apollo Atlas</title><meta name="theme-color" content="#05090f">
+<meta property="og:title" content="Mission replay · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/replay-B0wojl0O.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/clock-9o4ljmHe.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-DUD0HDZh.js">
+  <link rel="stylesheet" crossorigin href="./assets/replay-GAn6W9jN.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+  <link rel="stylesheet" crossorigin href="./assets/collection-aqpiZeci.css">
+</head>
+<body><header><a href="./" class="home"><img src="./mark.svg" alt=""><span>Apollo Atlas<small>NLT143 RESEARCH</small></span></a>
+<nav aria-label="Programs"><a id="profile" href="./profiles.html#a11" aria-current="page">Apollo</a><a href="./profiles.html#art2">Artemis</a></nav>
+<a href="./photos.html" class="link">Photos</a></header>
+<main>
+<div class="top"><h1>Mission replay</h1><select id="mission" aria-label="Mission"><option value="11">Apollo 11</option><option value="13">Apollo 13</option><option value="17">Apollo 17</option></select></div>
+<p id="loading" role="status">Loading the mission index…</p>
+<section id="clock" hidden>
+<div class="top"><div><button id="get" aria-label="Jump to ground elapsed time" title="Jump to ground elapsed time"></button><small id="utc"></small></div><div class="controls"><button id="play">Play</button><select id="speed" aria-label="Clock speed"><option value="1">1×</option><option value="10" selected>10×</option><option value="120">120×</option><option value="1800">1800×</option></select></div></div>
+<div id="range"><canvas id="density" aria-hidden="true"></canvas><input type="range" id="seek" min="0" step="1" aria-label="Mission elapsed time"></div>
+<div class="top axis"><span>Launch</span><span>Transcript entries per interval</span><span>Return</span></div>
+<div class="top event"><div><h2 id="stage"></h2><a id="source" target="_blank" rel="noopener"></a></div><a id="listen" class="btn" target="_blank" rel="noopener">Listen at GET</a></div>
+</section>
+<div id="columns" hidden><section class="frame"><div class="top"><h2>Nearest local photo</h2><span id="offset"></span></div>
+<a id="shot"><img id="img" alt=""><span id="frame"></span></a>
+<div class="top"><button id="prev" aria-label="Previous local photograph">←</button><button id="goPhoto">Set clock to photo</button><button id="next" aria-label="Next local photograph">→</button></div>
+<div id="measure"></div><div id="clips" hidden><h2>NASA · Apollo 11 highlights</h2><button data-audio="landing">Landing</button><button data-audio="onesmallstep">First step</button><audio id="audio" hidden controls preload="none"></audio></div>
+</section><section class="stream"><div id="tabs"><button data-tab="voices">Voices</button><button data-tab="photos">Photos</button><button data-tab="events">Events</button></div>
+<div id="filter"><select id="who" aria-label="Speaker"></select><select id="term" aria-label="Indexed term"></select></div>
+<p id="count"></p><div id="list"></div>
+<div class="top"><button id="back">Earlier</button><button id="center">Follow clock</button><button id="forward">Later</button></div></section></div>
+<details><summary>Evidence and timing</summary>
+<p>DERIVED · Timing, speaker codes and selected word matches come from Ben Feist’s Apollo in Real Time indexes. Each bar counts attributed transcript entries in one of 160 equal flight intervals. Choose a row to set the clock, then use Listen at GET to open the project’s recordings. The clock here runs silently. Apollo 11 highlights play separately.</p>
+<p>Matches include simple plurals. An indexed word can have several meanings. Times reflect catalog associations, including estimates. The nearest picture may be hours away. Telemetry reports the last available sample and retains the publisher’s units. The Apollo 17 clock advances 160 minutes at 065:00:00 GET. Links and playback preserve that correction.</p>
+<div id="refs"></div></details></main>
+<dialog id="jump"><form id="form"><h2>Ground elapsed time</h2><label for="stamp">Hours, minutes, seconds</label><input id="stamp" autocomplete="off" required placeholder="109:24:26" maxlength="9"><p id="error" role="status"></p><button id="cancel" type="button">Cancel</button> <button type="submit">Jump</button></form></dialog></body></html>
