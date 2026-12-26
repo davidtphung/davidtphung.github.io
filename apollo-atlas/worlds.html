@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lunar worlds · Apollo Atlas</title>
+<meta name="theme-color" content="#030506"><meta property="og:title" content="Explore six lunar worlds · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">
+  <script type="module" crossorigin src="./assets/worlds-_og3Uc_o.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-yDrl9mMQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-BE5FFIW8.js">
+  <link rel="modulepreload" crossorigin href="./assets/sites-DxQnmrUp.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-DVq9c97d.js">
+  <link rel="stylesheet" crossorigin href="./assets/worlds-CDmeoUMY.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+</head>
+<body>
+<main>
+<canvas id="space" tabindex="0" aria-label="Lunar surface. Drag or use arrow keys to look, WASD to walk, Space to jump and F to see photos."></canvas>
+<div class="vignette"></div>
+<div id="boot"><img src="./mark.svg" alt=""><strong>Lunar worlds</strong><span id="load" role="status">Loading surface survey…</span><a href="./photos.html#pans=a11">Photo walks →</a><a href="./lunar-walk.mp4">Watch the Apollo 11 preview →</a></div>
+<div id="hud" hidden>
+<header>
+<a href="./" id="brand" aria-label="Return to Apollo Atlas"><img src="./mark.svg" alt=""><span>Apollo Atlas<small>NLT143 RESEARCH</small></span></a>
+<select id="mission" aria-label="Landing mission"></select>
+<button id="guide"><svg viewBox="0 0 24 24"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>Field guide</button>
+<button id="help" title="Controls" aria-label="Controls and sources">?</button>
+</header>
+<section id="title"><h1></h1><span id="date"></span></section>
+<div id="reticle" aria-hidden="true"></div>
+<div id="pin" hidden></div>
+<div id="task">
+<div id="course"><div><small id="progress"></small><b id="target"></b></div><button id="go">Walk to</button></div>
+<div id="meter"></div>
+</div>
+<div id="motion">
+<div id="keys"><kbd>W A S D</kbd> Walk &nbsp; <kbd>Drag</kbd> Look &nbsp; <kbd>Space</kbd> Jump</div>
+<div id="stick" aria-hidden="true"><span></span></div>
+<button id="hop">Jump</button>
+</div>
+<div id="tools">
+<button id="film" class="primary"><svg viewBox="0 0 24 24" class="play"><path d="M6 3v18l15-9Z"/></svg>Play tour</button>
+<button id="photos"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg>Photos</button>
+<button id="map"><svg viewBox="0 0 24 24"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15"/></svg>Map</button>
+<button id="view" aria-label="Hide controls" title="Hide controls (H)"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button>
+</div>
+<div id="comparison" hidden>
+<div><button id="prev" aria-label="Previous photograph">‹</button><div><small id="photoType"></small><a id="archive"></a></div><button id="next" aria-label="Next photograph">›</button></div>
+<label for="wipe"><span>3D</span><input id="wipe" type="range" min="0" max="100" value="65" aria-label="Percent archival image"><span>Film</span></label>
+<p id="caption"></p>
+<button id="exitPhoto">Walk here</button>
+</div>
+<div id="cinema" hidden>
+<small id="shot"></small>
+<div><button id="pause">Pause</button><input type="range" id="tape" aria-label="Tour position" value="0" min="0" max="48" step=".05"><output id="counter"></output><button id="end">Exit tour</button></div>
+</div>
+<button id="restore" hidden>Show controls</button>
+<div id="toast" role="status"></div>
+</div>
+</main>
+<dialog aria-labelledby="heading">
+<div id="dtop"><h2 id="heading"></h2><button id="close">Close ×</button></div>
+<div id="tabs"></div><div id="content"></div>
+</dialog>
+</body></html>
