@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Compare missions · Apollo Atlas</title><meta name="theme-color" content="#05090f">
+<meta property="og:title" content="Compare Apollo missions"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">
+  <script type="module" crossorigin src="./assets/compare-DxFQ-Up9.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-D8j-0gGK.js">
+  <link rel="stylesheet" crossorigin href="./assets/compare-CxxK-ja2.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+  <link rel="stylesheet" crossorigin href="./assets/collection-aqpiZeci.css">
+</head>
+<body>
+<header><a href="./" class="home"><img src="./mark.svg" alt=""><span>Apollo Atlas<small>NLT143 RESEARCH</small></span></a>
+<nav aria-label="Programs"><a id="apollo" href="./profiles.html#a11" aria-current="page">Apollo</a><a href="./profiles.html#art2">Artemis</a></nav>
+<a href="./photos.html" class="link">Photos</a></header>
+<main>
+<div class="headline"><div><h1>Compare missions</h1><p id="coverage">Loading mission tables…</p></div>
+<div class="units" role="group" aria-label="Display units"><button id="metric" aria-pressed="true">Metric</button><button id="original" aria-pressed="false">Original units</button></div></div>
+<section id="explorer" hidden aria-label="Comparison">
+<div class="pair">
+<div class="left"><label for="a">A</label><select id="a" aria-label="First mission"></select><a id="linkA">Flight →</a></div>
+<button id="swap" aria-label="Swap missions" title="Swap missions">⇄</button>
+<div class="right"><label for="b">B</label><select id="b" aria-label="Second mission"></select><a id="linkB">Flight →</a></div>
+</div>
+<div class="graph">
+<div class="top"><select id="measure" aria-label="Chart measure"></select><span class="tag">DERIVED</span></div>
+<div id="readings" role="status"></div>
+<div id="bars" role="group" aria-label="Compare a flight with the first mission"></div>
+<div class="hints"><span>Choose a bar to change mission B.</span><span id="difference"></span></div>
+<p id="note"></p>
+</div>
+<div class="sections"><h2>Mission data</h2><select id="group" aria-label="Metric group"></select></div>
+<div class="tablebox">
+<table aria-label="Mission comparison"><thead id="cols"></thead><tbody id="metrics"></tbody></table>
+</div>
+<p class="hint">Select a measure to chart it. A dash means the source has no applicable value. Times use hours, minutes and seconds.</p>
+<section id="recovery" aria-label="Recovery ships and locations"></section>
+<details id="sources"><summary>Method and sources</summary><div id="credits"></div></details>
+</section>
+</main>
+</body></html>

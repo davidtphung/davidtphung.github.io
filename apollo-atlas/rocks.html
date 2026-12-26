@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lunar samples · Apollo Atlas</title><meta name="theme-color" content="#05090f">
+<meta property="og:title" content="Lunar samples · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
+<meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">
+  <script type="module" crossorigin src="./assets/rocks-D7a1SJ64.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-D8j-0gGK.js">
+  <link rel="stylesheet" crossorigin href="./assets/rocks-MSO0_hBQ.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+  <link rel="stylesheet" crossorigin href="./assets/collection-aqpiZeci.css">
+</head>
+<body>
+<header><a href="./" class="home"><img src="./mark.svg" alt=""><span>Apollo Atlas<small>NLT143 RESEARCH</small></span></a>
+<nav aria-label="Programs"><a id="apollo" href="./profiles.html#a17" aria-current="page">Apollo</a><a href="./profiles.html#art2">Artemis</a></nav>
+<a href="./photos.html" class="link" id="photos">Photos</a></header>
+<main>
+<div class="top"><div><h1>Lunar samples</h1><p id="summary" role="status">Loading the collection…</p></div>
+<div><button id="browse" aria-expanded="false" aria-controls="catalog">Browse</button> <button id="sources">Sources</button></div></div>
+<div id="explorer" hidden>
+<aside id="catalog" aria-label="Sample catalog">
+<div class="filters">
+<input type="search" id="search" aria-label="Search lunar samples" placeholder="Sample ID, rock or landmark">
+<select id="mission" aria-label="Mission"><option value="">All missions</option></select>
+<select id="material" aria-label="Material"><option value="">All materials</option></select>
+<select id="feature" aria-label="Available data"><option value="">All records</option>
+<option value="spectra">Lab spectra</option><option value="model">3D models</option><option value="point">Mapped stations</option>
+<option value="get">Collection times</option><option value="frames">Flight photos</option><option value="pdf">Compendium PDFs</option>
+<option value="thin">Thin sections</option><option value="papers">Paper mentions</option></select>
+<button id="clear">Reset</button>
+</div>
+<div id="matches" role="status"></div><div id="results" tabindex="0" aria-label="Search results"></div>
+</aside>
+<article tabindex="-1" id="sample" aria-label="Sample record"></article>
+</div>
+<footer>DERIVED · NASA Johnson Space Center via Jon Keegan. Coverage adapted from <a id="credit">Richard Barker, ares-curation</a> and NASA PDS under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://x.com/davidtphung">Built by @davidtphung</a></footer>
+</main>
+<dialog aria-labelledby="about"><form method="dialog"><button>Close ×</button></form><h2 id="about">Sources &amp; method</h2><div id="method"></div></dialog>
+</body></html>
