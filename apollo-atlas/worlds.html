@@ -5,18 +5,19 @@
 <title>Lunar worlds · Apollo Atlas</title>
 <meta name="theme-color" content="#030506"><meta property="og:title" content="Explore six lunar worlds · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
 <link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">
-  <script type="module" crossorigin src="./assets/worlds-_og3Uc_o.js"></script>
+  <script type="module" crossorigin src="./assets/worlds-Np_0A_f-.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/util-yDrl9mMQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-BE5FFIW8.js">
-  <link rel="modulepreload" crossorigin href="./assets/sites-DxQnmrUp.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-DZzF59hN.js">
+  <link rel="modulepreload" crossorigin href="./assets/sites-DQK7R5lD.js">
   <link rel="modulepreload" crossorigin href="./assets/data-DVq9c97d.js">
-  <link rel="stylesheet" crossorigin href="./assets/worlds-CDmeoUMY.css">
+  <link rel="modulepreload" crossorigin href="./assets/links-only-PCa1T69J.js">
+  <link rel="stylesheet" crossorigin href="./assets/worlds-C3wGRTKJ.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
 </head>
 <body>
 <main>
-<canvas id="space" tabindex="0" aria-label="Lunar surface. Drag or use arrow keys to look, WASD to walk, Space to jump and F to see photos."></canvas>
+<canvas id="space" tabindex="0" aria-label="Lunar surface. Drag or use arrow keys to look, WASD to walk, Space to jump, V to change camera, R for astronaut paths, and F to see photos."></canvas>
 <div class="vignette"></div>
 <div id="boot"><img src="./mark.svg" alt=""><strong>Lunar worlds</strong><span id="load" role="status">Loading surface survey…</span><a href="./photos.html#pans=a11">Photo walks →</a><a href="./lunar-walk.mp4">Watch the Apollo 11 preview →</a></div>
 <div id="hud" hidden>
@@ -27,6 +28,29 @@
 <button id="help" title="Controls" aria-label="Controls and sources">?</button>
 </header>
 <section id="title"><h1></h1><span id="date"></span></section>
+<div id="gearBar">
+<button id="paths"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="3"/><circle cx="19" cy="18" r="3"/><path d="M8 6h8a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h8"/></svg>EVA paths</button>
+<div id="perspective" role="group" aria-label="Viewpoint">
+<button id="first" title="First person (V)" aria-label="First person"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>1st</button>
+<button id="third" title="Third person (V)" aria-label="Third person"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0Z"/></svg>3rd</button>
+</div>
+</div>
+<div id="trailCard" hidden>
+<button id="radar" aria-label="See EVA map"></button>
+<div id="trailInfo">
+<small id="trailLabel"></small>
+<button id="station"><img id="samplePhoto" alt=""><span><b id="stopName"></b><small id="stopRange"></small></span></button>
+</div>
+</div>
+<div id="pathPlayer" hidden>
+<div><small id="travelled"></small><input id="metres" type="range" aria-label="Distance along EVA route in metres" min="0" step="any"><small id="remaining"></small></div>
+<div>
+<button id="follow" class="primary">Follow</button>
+<select id="rate" aria-label="Simulation speed"><option value="1">1×</option><option value="5">5×</option><option value="25">25×</option><option value="100">100×</option></select>
+<button id="prevStop" title="Previous stop" aria-label="Previous stop">‹</button><button id="nextStop" title="Next stop" aria-label="Next stop">›</button>
+<button id="leave">Exit path</button>
+</div>
+</div>
 <div id="reticle" aria-hidden="true"></div>
 <div id="pin" hidden></div>
 <div id="task">
@@ -48,7 +72,8 @@
 <div><button id="prev" aria-label="Previous photograph">‹</button><div><small id="photoType"></small><a id="archive"></a></div><button id="next" aria-label="Next photograph">›</button></div>
 <label for="wipe"><span>3D</span><input id="wipe" type="range" min="0" max="100" value="65" aria-label="Percent archival image"><span>Film</span></label>
 <p id="caption"></p>
-<button id="exitPhoto">Walk here</button>
+<nav id="pieces" aria-label="Photographs in the reconstruction" hidden></nav>
+<div id="compareButtons"><button id="mosaic" hidden></button><button id="exitPhoto">Walk here</button></div>
 </div>
 <div id="cinema" hidden>
 <small id="shot"></small>
