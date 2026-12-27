@@ -1422,7 +1422,7 @@
    "rights": "NASA mission communication · US public domain",
    "label": "DERIVED",
    "confidence": "medium",
-   "timing": "The reel index credits Armstrong and Collins. The transcript assigns both lines to the commander."
+   "timing": "The reel index and GOSS transcript credit Armstrong and Collins. The Replay index assigns both lines to the commander."
   },
   {
    "get": 710,
@@ -2177,8 +2177,8 @@
    "key": "undock",
    "m": 11,
    "title": "Undocking",
-   "caption": "Armstrong confirms that Eagle has undocked.",
-   "voice": "Armstrong",
+   "caption": "The crew confirms that Eagle has undocked.",
+   "voice": "Eagle crew",
    "reel": "a11_1001400.mp3",
    "archiveTime": "100:18:01",
    "offset": [
@@ -2260,8 +2260,8 @@
    "key": "wings",
    "m": 11,
    "title": "Eagle takes flight",
-   "caption": "Armstrong announces that Eagle has wings.",
-   "voice": "Armstrong",
+   "caption": "The crew announces that Eagle has wings.",
+   "voice": "Eagle crew",
    "reel": "a11_1001400.mp3",
    "archiveTime": "100:18:04",
    "offset": [
@@ -2592,7 +2592,7 @@
    "key": "alarm",
    "m": 11,
    "title": "Program alarm",
-   "caption": "Armstrong reports a program alarm. The crew calls out 1202.",
+   "caption": "Eagle reports a program alarm. The crew calls out 1202.",
    "voice": "Eagle & Houston",
    "reel": "a11a1023114-4746.mp3",
    "archiveTime": "102:38:26",
@@ -5593,8 +5593,8 @@
    "key": "tei",
    "m": 11,
    "title": "Earthbound",
-   "caption": "Collins reports a successful burn to Houston.",
-   "voice": "Collins",
+   "caption": "The crew reports a successful burn to Houston.",
+   "voice": "Apollo 11 crew",
    "reel": "a11_1353310.mp3",
    "archiveTime": "135:36:28",
    "offset": [
@@ -14761,8 +14761,8 @@
    "key": "taurus",
    "m": 17,
    "title": "Taurus–Littrow",
-   "voice": "Cernan & Fullerton",
-   "caption": "Cernan asks Houston to pass along the news. Houston agrees.",
+   "voice": "Challenger & Houston",
+   "caption": "The crew asks Houston to pass along the news. Houston agrees.",
    "source": "https://www.apollojournals.org/alsj/a17/a17.landing.html",
    "mirror": "https://github.com/vanguar/moon-rover/blob/459eb50e8193f20991610f42b24f612c421281c4/public/data/apollo17/a17_descent.mp3",
    "offset": [

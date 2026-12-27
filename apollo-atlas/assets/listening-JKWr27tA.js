@@ -1,1 +1,0 @@
-let e;function s(){return e??=fetch("./sound/radio/lines.json").then(n=>{if(!n.ok)throw Error("Listening index unavailable");return n.json()}).catch(n=>{throw e=void 0,n})}const a=(n,t)=>n.reduce((i,o,r)=>t>=o[0]?r:i,-1);export{a,s as l};

@@ -1,23 +1,28 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Flight profiles · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="Apollo and Artemis flight profiles"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
-<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/profiles-TAofDRRf.js"></script>
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/profiles-SJPYkZVk.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
-  <link rel="modulepreload" crossorigin href="./assets/util-B9wKE_wx.js">
-  <link rel="modulepreload" crossorigin href="./assets/clock-BB2nS9aJ.js">
-  <link rel="modulepreload" crossorigin href="./assets/surface-radio-COVcigwt.js">
-  <link rel="modulepreload" crossorigin href="./assets/mission-radio-C81mY6gp.js">
-  <link rel="modulepreload" crossorigin href="./assets/observation-links-DPSLU1ta.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-p_pfSDdP.js">
-  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-DTihA3Dk.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-DVq9c97d.js">
-  <link rel="modulepreload" crossorigin href="./assets/orbit-2i2zLIHn.js">
-  <link rel="modulepreload" crossorigin href="./assets/local-scans-3imJWA4k.js">
-  <link rel="modulepreload" crossorigin href="./assets/frame-context-Cn9VYXjO.js">
-  <link rel="stylesheet" crossorigin href="./assets/mission-radio-CKv4ydDw.css">
+  <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-WTBqUTpI.js">
+  <link rel="modulepreload" crossorigin href="./assets/field-film-a7YFcExB.js">
+  <link rel="modulepreload" crossorigin href="./assets/local-scans-CZShSFZc.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-ULZXHqcU.js">
+  <link rel="modulepreload" crossorigin href="./assets/stereo8-DvmouOzj.js">
+  <link rel="modulepreload" crossorigin href="./assets/leo-context-DhKgzpx1.js">
+  <link rel="modulepreload" crossorigin href="./assets/flight-plates-BQc14Y5T.js">
+  <link rel="modulepreload" crossorigin href="./assets/frame-context-U8ixGzWx.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module--7FZ5kN_.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-DvTNvwlc.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-3d9jf5S3.js">
+  <link rel="modulepreload" crossorigin href="./assets/mission-radio-pages-BfQ_tCHY.js">
+  <link rel="modulepreload" crossorigin href="./assets/mission-radio-DS0Ce_xf.js">
+  <link rel="modulepreload" crossorigin href="./assets/observation-links-BYVfOq7R.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CUXcBqNd.js">
+  <link rel="stylesheet" crossorigin href="./assets/frame-context-BCeeM8-o.css">
+  <link rel="stylesheet" crossorigin href="./assets/mission-radio-6Jm7JSCh.css">
   <link rel="stylesheet" crossorigin href="./assets/observation-links-FVKFl5vY.css">
-  <link rel="stylesheet" crossorigin href="./assets/frame-context-Dkb8B-ft.css">
-  <link rel="stylesheet" crossorigin href="./assets/profiles-COxGXx39.css">
+  <link rel="stylesheet" crossorigin href="./assets/profiles-CtZDBGBv.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
   <link rel="stylesheet" crossorigin href="./assets/collection-dQ1t6H8f.css">
 </head>
@@ -28,11 +33,17 @@
 <main>
 <aside><h2>Mission profiles</h2><div id="missions"></div></aside>
 <section id="viewer">
-<div id="plot"><canvas id="sky" tabindex="0" aria-label="Orbit flight path. Drag or use arrow keys to rotate. Pinch or press plus and minus to zoom."></canvas><canvas id="exposures" aria-hidden="true" hidden></canvas><div id="labels"></div><div id="plan" hidden></div>
+<div id="plot"><div id="vault"><canvas id="sky" tabindex="0" aria-label="Orbit flight path. Drag or use arrow keys to rotate. Pinch or press plus and minus to zoom."></canvas><canvas id="exposures" aria-hidden="true" hidden></canvas><div id="labels"></div></div><div id="plan" hidden></div>
 <div id="title"></div><button id="reset">Reset view</button>
 <button id="openFrame" hidden></button><button id="pinsToggle" aria-pressed="true" hidden>Photo marks</button><div id="legend"><i></i> Travelled <i></i> Remaining</div>
 </div>
 <div id="playback"><button id="start" aria-label="Play trajectory"></button><div><div id="reading"></div><canvas id="density" title="Timed photo density. Select a time to open the nearest frame." aria-hidden="true" hidden></canvas><input type="range" min="0" max="10000" id="scrub" aria-label="Position on flight path"></div><button id="frame">Moon fixed</button></div>
+<section id="moments" hidden aria-label="Flight events">
+<div class="seqPick"><button id="rewindEvent" aria-label="Previous flight event">←</button><select id="seqEvent" aria-label="Choose a flight event"></select><button id="advanceEvent" aria-label="Next flight event">→</button>
+<select id="seqTime" aria-label="Flight playback rate"><option value="0">Overview</option><option value="1">1× speed</option><option value="10">10× speed</option><option value="60">60× speed</option><option value="600">600× speed</option></select></div>
+<div class="seqInfo"><span id="seqStamp"></span><a id="seqSource" rel="noopener" target="_blank"></a><button id="seqShare">Copy time link</button></div>
+</section>
+<section id="early" aria-label="Flight reconstruction evidence" hidden></section>
 <section id="orion" class="mission-radio" aria-label="Orion crew recordings and mission transcript" hidden></section>
 <div id="radio" class="mission-radio" role="region" aria-label="Mission radio" hidden></div>
 <div id="watchLinks" role="group" aria-label="Crew observations" hidden></div>
@@ -45,7 +56,7 @@
 <button id="priorFrame" aria-label="Previous frame">←</button><select id="frameSelect" aria-label="Choose a frame"></select><button id="nextFrame" aria-label="Next frame">→</button>
 </div>
 <div id="frameDetails" aria-live="polite"></div>
-<details><summary>Reading photo marks</summary>Gold points mark time cues. The selected cue has a ring. A gold band shows an interval when only a phase, magazine or EVA is known. The bars show timed photo counts, and the white line follows the playback clock. Tap a point to select a nearby cue. Surface observations follow the Moon and use the landing area. Ground and undated photos have no spacecraft marker. Distances and the moving marker describe the modeled spacecraft. T+ measures elapsed time. Apollo 17 GET includes the historical clock correction. <a href="frame-map.json">Frame evidence ↗</a></details>
+<details><summary>Reading photo marks</summary>Gold points mark time cues. The selected cue has a ring. A gold band shows an interval when only a phase, magazine or EVA is known. The bars show timed photo counts, and the white line follows the playback clock. Tap a point to select a nearby cue. Surface observations follow the Moon and use the landing area. Ground and undated photos have no spacecraft marker. Distances and the moving marker describe the modeled spacecraft. T+ measures elapsed time. Apollo 17 GET includes the historical clock correction. <a href="./frame-map.json.gz" download>Frame evidence (JSON.gz) ↓</a></details>
 </section><section id="about"></section>
 </section></main>
 <dialog id="flightScan" aria-label="Flight photograph"><div class="scanTop"><strong></strong><a href="./photos.html">Photo details →</a><button>Close ×</button></div><div id="scanPanel"></div></dialog></body></html>

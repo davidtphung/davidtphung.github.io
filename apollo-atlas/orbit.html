@@ -1,15 +1,19 @@
 <!doctype html><html lang="en" data-mission-assets><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lunar atlas · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="The Moon from Apollo orbit"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/orbit-s0DkFa89.js"></script>
+<title>Lunar atlas · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="The Moon from Apollo orbit"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/orbit-DJvsDSAi.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-p_pfSDdP.js">
-  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-DTihA3Dk.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-DVq9c97d.js">
-  <link rel="modulepreload" crossorigin href="./assets/util-B9wKE_wx.js">
-  <link rel="modulepreload" crossorigin href="./assets/orbit-2i2zLIHn.js">
-  <link rel="modulepreload" crossorigin href="./assets/orbit-model-DX4T-bgU.js">
-  <link rel="modulepreload" crossorigin href="./assets/earth-material-DHdm_crM.js">
-  <link rel="modulepreload" crossorigin href="./assets/clock-BB2nS9aJ.js">
-  <link rel="stylesheet" crossorigin href="./assets/orbit-CWggrCs3.css">
+  <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-WTBqUTpI.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module--7FZ5kN_.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-ULZXHqcU.js">
+  <link rel="modulepreload" crossorigin href="./assets/leo-context-DhKgzpx1.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-DvTNvwlc.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-3d9jf5S3.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-model-3ovEW5MT.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CUXcBqNd.js">
+  <link rel="modulepreload" crossorigin href="./assets/earth-material-ClTZ17pL.js">
+  <link rel="modulepreload" crossorigin href="./assets/flight-plates-BQc14Y5T.js">
+  <link rel="modulepreload" crossorigin href="./assets/flight-plates-DFtkOY2w.js">
+  <link rel="stylesheet" crossorigin href="./assets/orbit-CbbHdGNI.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
   <link rel="stylesheet" crossorigin href="./assets/collection-dQ1t6H8f.css">
 </head>
@@ -20,11 +24,11 @@
 <main>
 <div id="display">
 <div id="space"><canvas id="scene" tabindex="0" aria-label="Moon globe. Drag to turn, pinch or scroll to zoom. Arrow keys turn, plus and minus zoom. Select a feature to focus it."></canvas>
-<div id="pins"></div><a id="sitePin" hidden></a><div id="mode"><button id="map" aria-pressed="true">Globe</button><button id="window">Earthrise</button><button id="track">Overflight</button></div>
+<div id="pins"></div><span id="filmTarget" hidden aria-hidden="true"></span><a id="sitePin" hidden></a><div id="mode"><button id="map" aria-pressed="true">Globe</button><button id="window">Earthrise</button><button id="track">Overflight</button><button id="film" hidden>Film</button></div>
 <div id="tools"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset" aria-label="Reset view">⟲</button></div>
 <div id="telemetry"><span id="geo"></span><span id="height"></span></div><div id="provenance"><span id="flag" role="status">DERIVED · Model</span><a id="evidence">Flight evidence →</a></div>
 </div>
-<div id="clock"><button id="run" aria-label="Play">▶</button><div><div id="time"><output id="get"></output><span id="visibility"></span></div>
+<div id="clock"><button id="run" aria-label="Play">▶︎</button><div><div id="time"><output id="get"></output><span id="visibility"></span></div>
 <input type="range" id="seek" min="0" max="10000" aria-label="Position in trajectory"></div>
 <select id="speed" aria-label="Playback speed"><option>1×</option><option>10×</option><option selected>60×</option><option>300×</option><option>1200×</option></select></div>
 </div>
@@ -36,6 +40,18 @@
 <input id="query" type="search" aria-label="Search lunar landmarks" placeholder="Search 9,202 features">
 <select id="filter" aria-label="Landmark type"><option value="all">Approved landmarks</option><option>Astronaut-named features</option><option>Crater</option><option>Mare</option><option>Mons</option><option>Rima</option><option>Satellite Feature</option><option value="historic">Dropped or unapproved</option></select>
 <div id="feature"></div><div id="count"></div><div id="places"></div><button id="more">Show more</button></div>
+<section id="footPane" hidden aria-label="Film from lunar orbit">
+ <p id="footReadout" role="status"></p>
+ <div id="filmControls" hidden>
+ <div class="film-row"><select id="cameraFamily" aria-label="Camera"></select><button id="filmCenter" aria-label="Recenter the selected footprint">Recenter</button></div>
+ <div class="film-row"><button id="footPrev" aria-label="Previous outline">←</button><select id="filmOutline" aria-label="Map outline"></select><button id="footNext" aria-label="Next outline">→</button></div>
+ <select id="footID" hidden aria-label="Photo within the mapped range"></select><select id="footTime" hidden aria-label="Test pass"></select>
+ <div class="film-row"><button id="goFilmView" aria-pressed="false">Look at center</button><button id="footReturn">Cue time</button></div>
+ <p id="filmRange"></p>
+ <div id="filmDetails"></div>
+ <form id="footForm"><input id="footInput" type="search" maxlength="32" placeholder="Frame number or ID" aria-label="Frame number or catalog ID"><button>Find</button></form>
+ <p>Choose an outline or tap near its center. A dot after the number indicates a camera solution.</p>
+ </div></section>
 <div id="skyPane" hidden>
 <h1 id="heading">Earthrise</h1><p id="summary"></p>
 <div class="inputs"><button id="previous">← Previous</button><button id="next">Next rise →</button></div>

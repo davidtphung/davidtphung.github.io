@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the film · Earth lab · Apollo Atlas</title>
+<meta name="theme-color" content="#080f19">
+<meta name="description" content="How Apollo Atlas compares 26 photographs with spacecraft trajectories, lunar relief and modern coastlines. Read the measurements and their limits.">
+<link rel="icon" href="../mark.svg">
+<style>
+:root{color-scheme:dark;--ink:#edf6ff;--muted:#bdd0df;--blue:#89dcff;--line:#283949;--gold:#ffca8e;--lime:#c5f695;font:17px/1.6 system-ui,-apple-system,sans-serif;background:#080f19;color:var(--ink)}
+*{box-sizing:border-box}
+body{padding:0;margin:auto;max-width:52rem}
+main,header,footer{padding:1.2rem clamp(1rem,5vw,3rem)}
+header,footer,nav,.links{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.1rem}
+header,footer{justify-content:space-between;border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);border-bottom:none}
+a{color:var(--blue);text-decoration-thickness:.07em;text-underline-offset:.23em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:.25rem;border-radius:2px}
+p,li{color:var(--muted);max-width:68ch}
+h1,h2,h3{line-height:1.08;letter-spacing:-.04em;text-wrap:balance;margin:.45em 0;font-weight:650}
+h1{font-size:clamp(2.9rem,7vw,5rem)}
+h2{font-size:clamp(1.7rem,4.3vw,2.7rem)}
+h3{font-size:1.35rem}
+section{padding:1.7rem 0 1rem;border-top:1px solid var(--line);margin-top:1.8rem;scroll-margin-top:1rem}
+small,b,.tag{font:600 .74rem/1.42 ui-monospace,monospace;letter-spacing:.04em;color:var(--blue)}
+b{margin-right:.5em}
+.v{color:var(--lime)}.i{color:var(--gold)}
+header a,footer a,nav a,.links a{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:550}
+nav a,.links a{background:#152334;text-decoration:none;padding:.5rem .8rem;border-radius:.65rem}
+nav,.links{gap:.5rem}
+nav small{flex-basis:100%;margin-top:.7rem}
+nav small:first-child{margin-top:0}
+nav a:hover,.links a:hover{background:#224055}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.9rem}
+caption{text-align:left;color:var(--muted);padding:.9rem 0}
+th,td{text-align:right;padding:.55rem .45rem;border-bottom:1px solid var(--line)}th:first-child{text-align:left}
+td{font-family:ui-monospace,monospace}
+strong{color:var(--ink)}
+details{border-top:1px solid var(--line);padding-top:.7rem}
+summary{min-height:44px;cursor:pointer;color:var(--blue)}
+@media(max-width:420px){table{font-size:.79rem}td,th{padding:.42rem .18rem}td a,th a{font-size:.8rem}header{padding-block:.6rem}}
+</style>
+</head>
+<body>
+<header><a href="../earth.html">← Earth lab</a><small>NLT143 RESEARCH</small></header>
+<main>
+<small>APOLLO ATLAS &nbsp; / &nbsp; PHOTOGRAPHY</small>
+<h1>Reading the film</h1>
+<p>As the spacecraft circles the Moon, the lunar skyline changes. As Earth turns, different continents come into view. Those motions help us date a photograph. Sometimes they give different answers.</p>
+<nav aria-label="Studies">
+<small>26 PHOTOGRAPHS</small>
+<a href="#portraits">Earth portraits</a><a href="#skyline">Earthrise</a><a href="#flash">Apollo 8 · Flash</a>
+<a href="#3890">Apollo 10 · Earthrise</a><a href="#5013">Apollo 10 · Departure</a><a href="#cues">Apollo 11 · Eagle</a>
+<a href="#6667">Apollo 11 · Whole Moon</a><a href="#6891">Apollo 12 · Intrepid</a><a href="#8588">Apollo 13 · Out or back?</a>
+<small>HOW TO READ THE RESULTS</small>
+<a href="#terrain">Surface</a><a href="#stereo">Stereo</a><a href="#orbit">Orbit</a><a href="#coasts">Coasts</a><a href="#editions">Scan alignment</a><a href="#sources">Sources</a>
+</nav>
+<p><b class="v">VERIFIED</b> Source records identify the photographs and describe the mission. <b>DERIVED</b> Measurements use those records, the hosted scans and reconstructed flight paths. <b class="i">INFERRED</b> The exposure times and camera locations are hypotheses. Elapsed time starts at launch. Seconds in the calculations do not establish how precisely we can date the shutter.</p>
+<section id="portraits">
+<small>APOLLO 8, 11 AND 17 &nbsp; / &nbsp; EARTH</small>
+<h2>Which way is north?</h2>
+<p><b class="v">VERIFIED</b> NASA image IDs identify the film. The lab keeps the <a href="files.json">scan list</a>, <a href="../photos.html">photo index</a> and <a href="records.json">camera measurements</a> separate.</p>
+<p><b>DERIVED</b> On 2593 we trace Earth’s edge and hold back every fifth ray. The median error on 78 test rays is 0.58 px. Starting near a <a href="https://github.com/aaronsb/view1108/blob/6f9ec8289919795590f601b6897b91787a82aa4a/data/photos.tsv#L24">journal estimate</a>, we search all whole-degree image rotations, then adjust latitude, longitude and rotation by up to 1.2° each using training coastlines. The remaining portraits use the <a href="https://github.com/boxabirds/apollo11/blob/15eb9accf2d259b0a583d3d2105518f39d50b771/docs/audit/blue-marble.md">published registration estimates</a>. We test all seven against inland and offshore colour samples.</p>
+<table>
+<caption>Elapsed times and <a href="#coasts">coast scores</a>. A check passes if the central score exceeds 0.5 and all four shifted scores.</caption>
+<thead><tr><th>Frame</th><th>Model</th><th>Score</th><th>Check</th></tr></thead>
+<tbody>
+<tr><th><a href="../earth.html#AS08-16-2593">AS08 · 2593</a></th><td>004:36:00</td><td>6.09</td><td>Pass</td></tr>
+<tr><th><a href="../earth.html#AS11-36-5337">AS11 · 5337</a></th><td>010:00:12</td><td>1.46</td><td>Pass</td></tr>
+<tr><th><a href="../earth.html#AS11-36-5355">AS11 · 5355</a></th><td>023:02:50</td><td>8.12</td><td>Pass</td></tr>
+<tr><th><a href="../earth.html#AS11-36-5361">AS11 · 5361</a></th><td>028:06:35</td><td>4.60</td><td>Pass</td></tr>
+<tr><th><a href="../earth.html#AS11-36-5362">AS11 · 5362</a></th><td>029:32:42</td><td>3.16</td><td>Pass</td></tr>
+<tr><th><a href="../earth.html#AS11-36-5375">AS11 · 5375</a></th><td>036:49:14</td><td>−0.10</td><td class="i">Fail</td></tr>
+<tr><th><a href="../earth.html#AS17-148-22727">AS17 · 22727</a></th><td>005:06:00</td><td>8.29</td><td>Pass</td></tr>
+</tbody></table>
+<p><b class="i">INFERRED</b> The negative score on 5375 leaves orientation uncertain. The controls use the same photographs as the published estimates and some of the same geography. They test image alignment, with no independent confirmation of shutter time. On nearly full Earth images, clear coastlines can constrain orientation better than the Sun’s direction.</p>
+<p><b class="i">INFERRED</b> For <a href="https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~orig.jpg">The Blue Marble</a>, 005:06 is an approximate identification. The <a href="https://www.apollojournals.org/afj/ap17fj/03_day01_tde.html#0050838">journal</a> describes a sequence. The <a href="https://github.com/bfeist/apolloinrealtime.org/blob/a6d51c20f9bc529bb36b8fa2c1c25da28a97757d/public/17/indexes/photoData.csv#L131">photo index</a> gives 005:47:45. The closest modeled direction occurs at 004:42:40. A line of sight alone leaves the range unresolved.</p>
+</section>
+<section id="skyline">
+<small>APOLLO 8 AND 11 &nbsp; / &nbsp; LUNAR ORBIT</small>
+<h2>Which orbit is in the picture?</h2>
+<p><b class="v">VERIFIED</b> NASA’s <a href="https://svs.gsfc.nasa.gov/4129/">Earthrise reconstruction</a> describes the Apollo 8 sequence. Our <a href="https://github.com/aaronsb/view1108/blob/6f9ec8289919795590f601b6897b91787a82aa4a/data/photos.tsv">secondary table of journal cues</a> includes estimates, some for a whole sequence. For 6634 and 6642 the comparison times are search starting points close to radio reacquisition.</p>
+<p><b>DERIVED</b> In each trial we adjust time and camera tilt against the <a href="#orbit">modeled skyline</a>. We repeat the fit on other passes. Errors below are vertical differences at withheld columns. The right column gives the best median on the other passes tested. The smallest number need not identify the right orbit.</p>
+<table>
+<caption>Horizon fits, with the surface below the sky</caption>
+<thead><tr><th>Frame</th><th>Elapsed</th><th>Fit px</th><th>Other px</th></tr></thead>
+<tbody>
+<tr><th><a href="../earth.html#AS08-13-2329">AS08 · 2329</a></th><td>075:47:43</td><td>1.49</td><td>2.20</td></tr>
+<tr><th><a href="../earth.html#AS08-14-2383">AS08 · 2383</a></th><td>075:48:40</td><td>1.39</td><td>2.12</td></tr>
+<tr><th><a href="../earth.html#AS08-14-2384">AS08 · 2384</a></th><td>075:49:05</td><td>1.25</td><td>2.29</td></tr>
+<tr><th><a href="../earth.html#AS08-14-2392">AS08 · 2392</a></th><td>081:43:29</td><td>2.58</td><td>1.27</td></tr>
+<tr><th><a href="../earth.html#AS11-44-6550">AS11 · 6550</a></th><td>086:28:40</td><td>1.05</td><td>0.74</td></tr>
+<tr><th><a href="../earth.html#AS11-44-6552">AS11 · 6552</a></th><td>086:28:57</td><td>1.31</td><td>0.84</td></tr>
+<tr><th><a href="../earth.html#AS11-44-6634">AS11 · 6634</a></th><td>127:51:29</td><td>1.23</td><td>1.19</td></tr>
+<tr><th><a href="../earth.html#AS11-44-6642">AS11 · 6642</a></th><td>127:52:36</td><td>0.64</td><td>0.61</td></tr>
+</tbody></table>
+<p><b class="i">INFERRED</b> On 2383 and 2384 the selected passes also give the strongest coastal contrast. Monochrome 2329 has no colour test. The wider 2392 is ambiguous. For 6550 and 6552 the skyline alone favours other passes, yet the coast and foreground comparisons favour both selected fits. The <a href="https://github.com/bfeist/AIRT-data-processing/blob/6e6f5db6411e65a600952d7a98a25a73e1c019a8/MISSION_DATA/11/A11_photos.csv#L1359-L1361">photo sequence</a> places them nearly 12 hours later. Earth is partly hidden in 6634 and 6642, weakening those tests.</p>
+<p><b>DERIVED</b> On the separate 6552 Earth crop, a full rotation search estimates north at −24.50°. The upright skyline fit predicts −24.42° in that crop orientation. The <a href="https://github.com/boxabirds/apollo11/blob/15eb9accf2d259b0a583d3d2105518f39d50b771/scripts/data/coast-photos.json">published crop value</a> was −33.50°. Switch models on 6552 to compare them.</p>
+</section>
+<section id="flash">
+<small>AS08-16-2650 TO 2652 &nbsp; / &nbsp; RETURN</small>
+<h2>A point on Earth</h2>
+<p><b class="v">VERIFIED</b> The <a href="https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&amp;roll=16&amp;frame=2650">JSC catalog</a> identifies the frame. The three local scans are each 4,400 × 4,600 px. The lab uses a <a href="https://github.com/ankitpanda/Apollo8CHIC8/blob/07299c4a12e444fb25c6f2de58ebd1729f8ae8d0/METHODS.md">published camera analysis</a> and the <a href="https://github.com/ankitpanda/Apollo8CHIC8/blob/07299c4a12e444fb25c6f2de58ebd1729f8ae8d0/reference/frame_comparison.csv">alignment of the other exposures</a>.</p>
+<p><b>DERIVED</b> The projection of five Australian salt lakes on 2650 differs from the published control pixels by 0.417 px RMS. These are calibration points. Coastal scores on a separate set of 1,080 land and ocean pairs range from 1.32 to 1.42 for the three frames.</p>
+<p><b class="i">INFERRED</b> The camera epoch is 138:39:24 elapsed, or 27 December 1968 at 07:30:24 UTC, for 2650. The next two scans inherit that epoch for alignment only. The <a href="https://github.com/vbklgd/apollo8-chinese-nuclear-test/blob/800a9516bd943483047f7915e7e53eb833923262/data/film_timeline.csv#L33">separate timeline estimate</a> is later. The marker follows a film position. Projecting it onto a zero-height ellipsoid cannot establish source height, physical size or cause. The identification with a test near Lop Nur remains an interpretation.</p>
+<div class="links"><a href="../earth.html#AS08-16-2650">2650</a><a href="../earth.html#AS08-16-2651">2651</a><a href="../earth.html#AS08-16-2652">2652</a><a href="../evidence.html?id=flash-study">Compare the sequence →</a></div>
+</section>
+<section id="3890">
+<small>AS10-27-3890 &nbsp; / &nbsp; 1,600 × 1,600</small>
+<h2>Which spacecraft took this picture?</h2>
+<p><b class="v">VERIFIED</b> The <a href="https://github.com/rmluck/NASA-Media-Explorer/blob/269cdbf8608c1cca7f97b19bea8b7b51b0cff64e/data/nasa_full_corpus/nasa_data_1969.json#L400">JSC catalog entry</a> names the lunar module near 105° east longitude. Its date field is 18 May 1969. The caption spans 18–26 May. <a href="https://github.com/rudycazabon/orbital/blob/103477a3764ea0b041cbdbf51edc151a1fc64b57/docs/Apollo%20By%20The%20Numbers.pdf#page=85">NASA SP-2000-4029, PDF page 85</a> identifies the photograph without a shutter time.</p>
+<p><b class="v">VERIFIED</b> The <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo10/json/day6_part25_photos_landmarks_and_fuel_cells.json#L1772-L1802">Flight Journal text</a> groups Earthrise photographs near revolution 24 based on Paul White’s weather comparison. The text mirror omits the image links. The journal describes <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo10/json/day5_part19_we_is_down_among_them.json#L446-L569">camera trouble on the descent pass</a> and <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo10/json/day5_part20_a_surprise_at_staging.json#L550-L572">at staging</a>. Cernan described <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo10/json/day5_part22_snoopy_and_charlie_brown_are_hugging_each_other.json#L2645-L2659">transferring film and cameras back to the command module</a>.</p>
+<p><b>DERIVED</b> The command module on pass 24 gives the strongest coastal contrast and lowest training error among 36 trials. Pass 23 fits more closely on the withheld ridge and the independent foreground check. Lower ridge errors and higher coastal and surface scores are better.</p>
+<table>
+<caption>Selected comparisons in <a href="sequence.json">the pass register</a></caption>
+<thead><tr><th>Pass</th><th>Ridge px</th><th>Coast</th><th>Surface r</th></tr></thead>
+<tbody>
+<tr><th><a href="../earth.html#AS10-27-3890">CSM 24</a></th><td>1.016</td><td>1.689</td><td>0.350</td></tr>
+<tr><th><a href="../earth.html#AS10-27-3890&amp;fit=csm23">CSM 23</a></th><td>0.773</td><td>0.332</td><td>0.452</td></tr>
+<tr><th><a href="../earth.html#AS10-27-3890&amp;fit=lm15">LM 15</a></th><td>1.854</td><td>0.396</td><td>0.195</td></tr>
+</tbody></table>
+<p><b class="i">INFERRED</b> The lab opens at 122:06:20 elapsed, 23 May at 18:55:20 UTC. The description and geometry leave more than one possibility. Five lunar module trials and nearby command module passes are available under Model.</p>
+<div class="links"><a href="../earth.html#AS10-27-3890&amp;layers=rim,samples,coast">Compare the fits →</a><a href="../flights/pages/apollo10-page-050.png">Mission report · 6-II</a></div>
+</section>
+<section id="5013">
+<small>AS10-34-5013 &nbsp; / &nbsp; 640 × 640</small>
+<h2>How far from Earth?</h2>
+<p><b class="v">VERIFIED</b> The <a href="https://github.com/rmluck/NASA-Media-Explorer/blob/269cdbf8608c1cca7f97b19bea8b7b51b0cff64e/data/nasa_full_corpus/nasa_data_1969.json#L187">NASA caption</a> gives 36,000 nautical miles and a date of 18 May 1969. A <a href="https://github.com/jsread/astr101-online/blob/7277d7fd55fdbde873327f23ecc88f3710a8bfda/docs/modules/cosmic_address.md#L29-L30">teaching page</a> uses 100,000 miles. A different frame, <a href="https://github.com/rmluck/NASA-Media-Explorer/blob/269cdbf8608c1cca7f97b19bea8b7b51b0cff64e/data/nasa_full_corpus/nasa_data_1969.json#L817">AS10-34-5026</a>, has its own reference to 100,000 miles.</p>
+<p><b>DERIVED</b> Earth’s bright arc and the coast of Mexico place the spacecraft about 48,490 km from Earth’s centre. Fifteen test variants put the exposure between 005:18:50 and 005:21:46. Changing whether the two published distances refer to altitude or centre distance gives four other camera positions. The closest of these is 12.69° from the fitted viewing direction. The others would put the exposure on 19 May UTC.</p>
+<p><b class="v">VERIFIED</b> <a href="https://github.com/rudycazabon/orbital/blob/103477a3764ea0b041cbdbf51edc151a1fc64b57/docs/Apollo%20By%20The%20Numbers.pdf#page=96">The NASA timeline, PDF page 96</a>, records two television windows around the competing times. During the first, <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo10/json/day1_part5_lm_extraction_and_s-ivb_sep.json#L3274-L3386">Duke reported seeing all of Earth</a> at 005:18:50. During the second, <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo10/json/day1_part6_housekeeping_and_tv_transmission.json#L2123-L2158">Apollo Control reported about 36,300 nautical miles of altitude</a>.</p>
+<p><b class="i">INFERRED</b> The earlier broadcast fits the coastal evidence. The later one better matches the distance in the caption. Neither broadcast identifies the shutter. The window measures sensitivity to image choices. Orbit reconstruction, camera distortion, clouds and exact film framing add uncertainty.</p>
+<div class="links"><a href="../earth.html#AS10-34-5013">Coastal fit →</a><a href="../earth.html#AS10-34-5013&amp;fit=range1&amp;layers=coast,daylight">36,000 nmi altitude →</a></div>
+</section>
+<section id="cues">
+<small>APOLLO 11 &nbsp; / &nbsp; COLUMBIA AND EAGLE</small>
+<h2>What time can tell us</h2>
+<p><b class="v">VERIFIED</b> The NASA scans show window structure in <a href="../earth.html#AS11-37-5437">5437</a> and the lunar module’s extended landing gear in <a href="../earth.html#AS11-44-6574">6574</a> and <a href="../earth.html#AS11-44-6581">6581</a>. The photographs alone leave the spacecraft’s attitude and camera-to-subject distance open.</p>
+<p><b class="i">INFERRED</b> For 5437 the <a href="https://github.com/aaronsb/view1108/blob/6f9ec8289919795590f601b6897b91787a82aa4a/data/photos.tsv#L33">journal-based table</a> gives 082:56:25. The <a href="https://github.com/bfeist/AIRT-data-processing/blob/6e6f5db6411e65a600952d7a98a25a73e1c019a8/MISSION_DATA/11/A11_photos.csv#L244">photo index</a> places it at 098:41:23. Both options are available. For the inspection, <a href="https://github.com/bfeist/AIRT-data-processing/blob/6e6f5db6411e65a600952d7a98a25a73e1c019a8/MISSION_DATA/11/A11_photos.csv#L1383-L1390">index times</a> of 100:18:45 and 100:20:24 fall inside the <a href="https://github.com/aaronsb/view1108/blob/6f9ec8289919795590f601b6897b91787a82aa4a/data/photos.tsv#L27-L28">100:12:00–100:39:53 bracket</a>.</p>
+<p><b>DERIVED</b> At each elapsed time, Earth lab follows the command module trajectory. The coordinates give the point on the Moon below Columbia. A camera position does not establish where the lens points. For a separate comparison of the lunar module with the 3D model, open the descent study.</p>
+<div class="links"><a href="../descent.html?plate=6574">Inspection · 6574</a><a href="../descent.html?plate=6581">Inspection · 6581</a></div>
+</section>
+<section id="6667">
+<small>AS11-44-6667 &nbsp; / &nbsp; RETURN</small>
+<h2>Looking back at the Moon</h2>
+<p><b class="v">VERIFIED</b> The <a href="https://apollojournals.org/afj/ap11fj/photos/44-v/as11-44-6667.jpg">journal scan</a> shows the lunar disc. The dark maria provide patterns that can be compared with a <a href="https://svs.gsfc.nasa.gov/4720/">modern LROC map</a>. The <a href="https://github.com/bfeist/AIRT-data-processing/blob/6e6f5db6411e65a600952d7a98a25a73e1c019a8/MISSION_DATA/11/A11_photos.csv#L1476">photo index</a> describes a 250 mm lens. A <a href="https://github.com/aaronsb/view1108/blob/6f9ec8289919795590f601b6897b91787a82aa4a/data/photos.tsv#L31">separate table</a> suggests 80 mm.</p>
+<p><b>DERIVED</b> We fit the Moon’s edge, then adjust time, image centre, radius and rotation against a sphere textured with the LROC map. The search starts at intervals of 600 seconds and 4° and refines the best solution at three scales. Blurring and differencing suppress film grain and broad illumination differences. The comparison excludes the outer 14.5% of the lunar radius. One in three 108-pixel blocks supplies test data.</p>
+<p><b>DERIVED</b> On 9,878 held samples, correlation is 0.896 at 136:31:24 and 0.374 at the index time of 136:42:46. Lens trials keep the apparent radius and change spacecraft range along the trajectory. Assuming 55.5 mm spans 2,048 pixels, 80 mm gives a correlation of 0.721 and 250 mm gives −0.110. Nine catalog landmarks appear as projected checks. They played no part in finding the optimum.</p>
+<p><b class="i">INFERRED</b> The best map fit implies about 83 mm under the full-width assumption. The scan crop, true focal length and orbit errors limit this interpretation. Nearby samples share texture, so the sample count overstates the independent evidence.</p>
+<div class="links"><a href="../earth.html#AS11-44-6667">Map fit →</a><a href="../earth.html#AS11-44-6667&amp;fit=lens80">80 mm</a><a href="../earth.html#AS11-44-6667&amp;fit=lens250">250 mm</a></div>
+</section>
+<section id="6891">
+<small>AS12-47-6891 &nbsp; / &nbsp; 1,600 × 1,592</small>
+<h2>Earth over Pasteur</h2>
+<p><b class="v">VERIFIED</b> <a href="https://github.com/rmluck/NASA-Media-Explorer/blob/269cdbf8608c1cca7f97b19bea8b7b51b0cff64e/data/nasa_full_corpus/nasa_data_1969.json#L487">JSC identifies a lunar orbit view</a> and dates the record 19 November 1969. <a href="https://github.com/rudycazabon/orbital/blob/103477a3764ea0b041cbdbf51edc151a1fc64b57/docs/Apollo%20By%20The%20Numbers.pdf#page=125">NASA SP-2000-4029, PDF page 125</a> identifies this Earthrise. The <a href="https://archive.org/details/AS12-47-6891">archive catalog</a> names the lunar module and an 80 mm lens. The magazine includes later surface views.</p>
+<p><b class="v">VERIFIED</b> The <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo12/json/surface_02_a_visit_to_the_snowman.json#L94-L235">landing transcript</a> places Bean’s report of taking pictures at 109:44:11. The crew later <a href="https://github.com/charlesreid1/apollo/blob/2dcbd61a3507dc972252cc0174358ead116b8474/apollo12/json/day7_part1_revolutions_36_to_43.json#L2121-L2130">recalled Earthrise between descent orbit insertion and powered descent</a>.</p>
+<p><b>DERIVED</b> Intrepid on pass 14 gives the smallest withheld ridge error among 46 trials, 0.56 px. Yankee Clipper’s corresponding pass gives 2.64 px. The independent landscape correlation is 0.360 for Intrepid and 0.015 for Yankee Clipper. Earth is a thin crescent. Its coastline signal is weak.</p>
+<p><b class="i">INFERRED</b> The preferred model places the camera over 9.32° S, 110.26° E at 109:44:44 elapsed, on 19 November at 06:06:44 UTC. Four alternate orbit propagations shift that time by less than a second. Greater camera uncertainty remains. The flight page follows Yankee Clipper at the same time.</p>
+<details><summary>Lens, film grid and neighbouring frame</summary>
+<p><b>DERIVED</b> Ten cross marks yield 313.9 px spacing. Seven determine a two-dimensional affine grid. The remaining three have a 0.36 px median error. A <a href="https://github.com/jdahiya/apollo-11-splats/blob/3e891bed6d3685b789145660c071c0dd618dc5b0/README.md">10 mm pitch assumption</a> suggests a focal length of about 65 mm. Holding the measured Earth centre fixed, assumed 60 and 80 mm lenses give median ridge errors of 0.61 and 1.79 px. This check alone cannot establish the lens.</p>
+<p><b class="i">INFERRED</b> Comparison with <a href="https://archive.org/details/AS12-47-6890">frame 6890</a> assumes the same scale and varied the centre, brightness and radius on both 180-pixel previews. The growing gap suggests an interval of 5.3 to 7.9 seconds. A precise cadence is unresolved.</p>
+</details>
+<div class="links"><a href="../earth.html#AS12-47-6891&amp;focus=ground">Explore Intrepid’s view →</a><a href="../flights/pages/apollo12-page-087.png">Mission report · 5-III</a></div>
+</section>
+<section id="8588">
+<small>AS13-60-8588 &nbsp; / &nbsp; ODYSSEY</small>
+<h2>On the way out or coming home?</h2>
+<p><b class="v">VERIFIED</b> The <a href="https://www.nasa.gov/image-article/photograph-of-earth-during-apollo-13-trans-earth-journey/">NASA article</a> describes the return flight. The <a href="https://github.com/rmluck/NASA-Media-Explorer/blob/269cdbf8608c1cca7f97b19bea8b7b51b0cff64e/data/nasa_full_corpus/nasa_data_1970.json">NASA media record</a> carries the date 14 April 1970. The <a href="https://github.com/bfeist/AIRT-data-processing/blob/6e6f5db6411e65a600952d7a98a25a73e1c019a8/MISSION_DATA/13/A13_photos.csv#L141-L143">photo index</a> places this exposure outbound at 004:21:41, between views of the spent rocket stage.</p>
+<p><b>DERIVED</b> The median error of the fitted Earth edge is 0.74 px on 214 withheld samples. Within 97% of the disc radius, we compare 288,000 evenly weighted samples to four brightness thresholds, 10, 20, 30 and 40 on a 0–255 scale. The measured bright fraction spans 66.5–70.6%.</p>
+<p><b>DERIVED</b> With a spherical Earth and a point Sun, we predict the fraction of the same image area facing the Sun. At the outbound cue the result is 74.6%. Across 4,066 return samples from the lunar encounter to atmospheric entry, the maximum is 36.8%. Even counting the Sun up to 10° below the horizon raises this to just 48.3%. The time step is one minute, reducing to two seconds near entry.</p>
+<p><b>DERIVED</b> A second test starts from the outbound cue and varies latitude and longitude up to 2° and rotation up to 8°. The central map score is 1.48 on 893 held coastal pairs. The nearest direction on the return is 11.70° away.</p>
+<p><b class="i">INFERRED</b> The geometry favours the outbound leg. The coastline search is anchored to the outbound cue and cannot independently date the exposure. Shadows, haze, film response and scan brightness affect the comparison. The measured brightness fraction and predicted daylight fraction need not be equal.</p>
+<div class="links"><a href="../earth.html#AS13-60-8588">Outbound →</a><a href="../earth.html#AS13-60-8588&amp;fit=inbound&amp;layers=daylight">Brightest return</a><a href="../earth.html#AS13-60-8588&amp;fit=best&amp;layers=coast,daylight">Nearest return</a></div>
+</section>
+<section id="orbit">
+<small>GEOMETRY &nbsp; / &nbsp; DERIVED</small>
+<h2>Testing the orbital pass</h2>
+<p>We start from the <a href="../flights.html#m=10">mission report trajectories</a>. A crossing occurs as Earth’s centre comes above a mean lunar sphere of radius 1,737.4 km. We count command module crossings after lunar insertion. Lunar module tests take the number of the closest command module crossing.</p>
+<p>Five short arcs for Apollo 10 and one for Apollo 12 use separate lunar module state vectors. The solver adjusts departure velocity to approach the next report state under lunar gravity and perturbations. Endpoint position differences range from 0.41 to 7.59 km. Unmodeled maneuvers, control inputs and table rounding limit the comparison.</p>
+<p>A circle fitted to the upper bright limb of Earth fixes a scale from the spacecraft’s distance. The fit excludes every fourth sample for testing. The Moon fit excludes Earth and every third 45-pixel band. The search varies time and camera tilt against a skyline computed from <a href="https://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/LDEM_64.IMG">LOLA elevations</a>. We measure vertical error at the withheld columns.</p>
+<p>Positions use the mean Earth and polar axis frame of the Moon and east-positive longitude. The <a href="sequence.json">archived orbit trials</a> also contain the lunar module’s Moon-relative J2000 positions in kilometres and velocities in kilometres per second. A radio timestamp in Model is a check on the sequence. It need not agree with the image time.</p>
+</section>
+<section id="coasts">
+<small>EARTH &nbsp; / &nbsp; DERIVED</small>
+<h2>Testing the coastline</h2>
+<p>The projection uses an Earth ellipsoid and <a href="https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_land.geojson">Natural Earth land outlines</a>. A colour score compares matched pixels inland and offshore. The signal is 100 × (red − blue) / (red + blue + 48). A positive difference indicates relatively redder land. Seven-degree geographic blocks split training and test sites. Clouds and adjacent samples make the results correlated.</p>
+<p>For 5013 the search spans 3.75 to 7.5 elapsed hours and all whole-degree rotations. The training fit uses the same sunlit sites at each time. The main search starts within 45° of the estimated light direction. Six of fifteen unrestricted trials rotated Earth by over 90° relative to the daylight choices. A local refinement then adjusts time and roll. Separate tests vary the held areas, coastal offset or brightness threshold. Longitude shifts by ±3° and ±6° are the controls.</p>
+</section>
+<section id="terrain">
+<small>MOON &nbsp; / &nbsp; DERIVED</small>
+<h2>Below the ridge</h2>
+<p>The lab samples 3D terrain through seven photographs. Choose Moon, then tap a feature or move the image with the arrow keys and press Enter. Each distance runs from the modeled camera to the visible lunar surface. The label is approximate. Crater centres are <a href="https://planetarynames.wr.usgs.gov/Feature/11867">IAU catalog coordinates</a> projected by the model.</p>
+<p>We trace rays to the first detected intersection with the LOLA grid. Range samples are 12 to 18 pixels apart. Each cell must also pass five intermediate checks within 1 km. Two new rays in every accepted cell test the interpolation using a finer march. Gaps protect steep ridges and unmeasured areas. The errors below are against that same terrain model and exclude uncertainty in the actual camera pose.</p>
+<table>
+<caption>54,938 withheld rays across seven exposures</caption>
+<thead><tr><th>Frame</th><th>Rays</th><th>90% km</th><th>Surface r</th></tr></thead>
+<tbody>
+<tr><th><a href="../earth.html#AS08-13-2329&amp;focus=ground">AS08 · 2329</a></th><td>8,130</td><td>0.30</td><td>0.221</td></tr>
+<tr><th><a href="../earth.html#AS08-14-2383&amp;focus=ground">AS08 · 2383</a></th><td>3,706</td><td>0.27</td><td>0.357</td></tr>
+<tr><th><a href="../earth.html#AS08-14-2384&amp;focus=ground">AS08 · 2384</a></th><td>1,896</td><td>0.49</td><td>0.278</td></tr>
+<tr><th><a href="../earth.html#AS10-27-3890&amp;focus=ground">AS10 · 3890</a></th><td>10,440</td><td>0.19</td><td>0.350</td></tr>
+<tr><th><a href="../earth.html#AS11-44-6550&amp;focus=ground">AS11 · 6550</a></th><td>11,632</td><td>0.15</td><td>0.372</td></tr>
+<tr><th><a href="../earth.html#AS11-44-6552&amp;focus=ground">AS11 · 6552</a></th><td>10,890</td><td>0.10</td><td>0.401</td></tr>
+<tr><th><a href="../earth.html#AS12-47-6891&amp;focus=ground">AS12 · 6891</a></th><td>8,244</td><td>0.28</td><td>0.360</td></tr>
+</tbody></table>
+<p>The final column compares brightness patterns every 12 pixels in the foreground against a modern <a href="https://svs.gsfc.nasa.gov/4720/">LROC map</a> and estimated sunlight. The comparison uses the current horizon fit unchanged. The light factor is the cosine of incidence divided by the sum of the cosines of incidence and emission. We subtract broad gradients before computing Pearson’s correlation. The <a href="records.json">records</a> include the albedo and incidence checks separately. This approximate model omits local cast shadows, film response and window reflections.</p>
+<div class="links"><a href="../earth.html#AS08-14-2383&amp;focus=mark-11867">Anders’ Earthrise on Apollo 8</a><a href="../earth.html#AS12-47-6891&amp;focus=mark-11867">Same crater on Apollo 12</a></div>
+</section>
+<section id="stereo">
+<small>PHOTOGRAMMETRY &nbsp; / &nbsp; DERIVED</small>
+<h2>One feature, two exposures</h2>
+<p>Follow a point between two photographs using the switch or the B key. The crosshair tracks a feature matched in each original scan. Its motion comes from camera movement and parallax. Each camera uses its own horizon solution. The matching points made no contribution to that fit.</p>
+<p>We retain mutually nearest RootSIFT features that pass a closest to second-closest distance test in both directions. Repeated rounded pixel positions count once. All surviving matches enter the reported errors, including outliers. First, we cast a ray through LOLA and project the terrain hit into the other photograph, averaging both directions. Second, we triangulate the midpoint of the closest points on the two rays without enforcing an elevation. The latter check compares that height with LOLA.</p>
+<p><b>DERIVED</b> Apollo 11 yielded 212 candidate matches at a 0.66 descriptor ratio and 188 distinct positions. Median transfer error was 1.77 px, 90th percentile 2.85 px, worst 16.80 px. Simply copying the image position gives a median difference of 218.71 px. The two-ray method gives a median 0.76 px reprojection error and 0.17 km absolute elevation difference. The median angle is only 1.72°, so small orientation errors can move the height substantially.</p>
+<p><b class="i">INFERRED</b> Apollo 8 has a narrow overlap. At a looser ratio of 0.78 only five distinct locations survived. Median transfer error is 0.76 px. This pair is exploratory. Neither pair validates the absolute shutter time.</p>
+<div class="links"><a href="../earth.html#AS11-44-6550&amp;focus=match-0&amp;layers=">Apollo 11 · first point →</a><a href="../earth.html#AS08-14-2383&amp;focus=match-0&amp;layers=">Apollo 8 · first point →</a></div>
+</section>
+<section id="editions">
+<small>FILM SCANS &nbsp; / &nbsp; DERIVED</small>
+<h2>Matching two editions</h2>
+<p>We compare two editions of the same exposure in three cases. The input pixels have their origin at the upper left of the upright first scan. The target is the second file in its stored orientation. A single scale, rotation and horizontal and vertical shift link them.</p>
+<p>The solver identifies local SIFT features. It keeps matches with a nearest to second-nearest distance ratio below 0.73. A repeating set of 55-pixel blocks supplies test data. A robust fit on the training portion uses a 4 px threshold. All test matches enter the reported comparison, including mistakes.</p>
+<table>
+<caption>Test errors in second-file pixels</caption>
+<thead><tr><th>Frame</th><th>Median</th><th>Within 4 px</th><th>RMS</th></tr></thead>
+<tbody>
+<tr><th><a href="../earth.html#AS08-14-2383&amp;scan=1">AS08 · 2383</a></th><td>0.71</td><td>271 / 300</td><td>525.6</td></tr>
+<tr><th><a href="../earth.html#AS11-36-5355&amp;scan=1">AS11 · 5355</a></th><td>0.23</td><td>870 / 872</td><td>40.1</td></tr>
+<tr><th><a href="../earth.html#AS11-44-6552&amp;scan=1">AS11 · 6552</a></th><td>0.83</td><td>275 / 326</td><td>1,912.3</td></tr>
+</tbody></table>
+<p><b class="i">INFERRED</b> False matches can be thousands of pixels apart. In particular the second 6552 scan contains only Earth, and much of the first image has no counterpart. Use the alignment as an aid to comparison. Local film distortion is unmodeled. Switching editions closes the previous full-size bitmap before loading the next one.</p>
+</section>
+<section id="sources">
+<small>CREDITS &nbsp; / &nbsp; VERIFIED</small>
+<h2>Evidence and reuse</h2>
+<p>NASA / Johnson Space Center made the photographs. The 29 local files preserve the JPEG bytes from the indicated mirrors. Some editions are reduced scans or crops. Each plate’s <a href="records.json">record</a> includes a source, mirror, dimensions and SHA-256 hash per file. The original NASA photography is treated as public domain in the United States. External source descriptions and secondary studies retain their own rights.</p>
+<p><b>DERIVED</b> The external <a href="https://github.com/bigbrainw/test/blob/7b420e1101605ef5e88dc077da513dc3dc6be9ff/static/imgs/as10-34-5013.jpg">4,095-pixel copy of 5013</a> matches the 640-pixel edition in this study with a grayscale correlation of 0.997 after reducing both to the smaller size. Its scan history remains uncertain.</p>
+<p>Credit NASA, GSFC, MIT and ASU for LOLA and LROC. The <a href="https://github.com/hustcc/3d-moon-map/tree/ded5db7e8e4c4979585ebb03deaa1d97e014b69f/public">lunar map mirror</a> includes IAU / USGS names and a colour map. Natural Earth provides public-domain geography. The camera results use the <a href="../flights.html">Atlas flight reconstructions</a> and their cited mission reports. A precise historical shutter time requires additional evidence.</p>
+<div class="links"><a href="records.json">Plate measurements</a><a href="sequence.json">Trial and stereo data</a><a href="files.json">File ledger</a><a href="../offline.html">Offline packs</a></div>
+</section>
+</main>
+<footer><a href="../earth.html">← Earth lab</a><a href="https://x.com/davidtphung">Built by @davidtphung</a></footer>
+</body>
+</html>
