@@ -1,0 +1,87 @@
+{
+ "m": 11,
+ "label": "DERIVED",
+ "confidence": "medium",
+ "origin": [
+  0.67416,
+  23.47314
+ ],
+ "product": "SLDEM2015 at 512 pixels per degree",
+ "credit": "NASA/GSFC LOLA and JAXA/SELENE Terrain Camera. SLDEM2015, Barker et al. (2016), PDS LRO-L-LOLA-4-GDR-V1.0.",
+ "tiles": [
+  {
+   "file": "relief-approach.bin",
+   "width": 706,
+   "height": 60,
+   "step": 60,
+   "x0": -8220,
+   "z0": -1740,
+   "edge": 600,
+   "min": -2188.1,
+   "max": -1762.85,
+   "zRef": -1975.5,
+   "scale": 0.1,
+   "sha256": "a58b6c38825d923c12066dbacee60be00744ac3a8dcbfe059171144b0ef2d955",
+   "source": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/sldem2015/tiles/float_img/sldem2015_512_00n_30n_000_045_float.img",
+   "label": "DERIVED",
+   "confidence": "medium"
+  }
+ ],
+ "coordinates": "Local azimuthal equidistant, east and south in metres. Heights relative to the 1,737,400 m sphere. Gzip little-endian int16 row differences. First column relative to zRef.",
+ "rights": "Publicly released numerical terrain. Credit NASA/GSFC and JAXA/SELENE as specified in the mirror notice. No software or game artwork imported.",
+ "notice": "https://github.com/scomofo/apollo-csm-sim/blob/7e751219aa1eb67522434482e0e8794854e25e21/NOTICE#L26-L44",
+ "generator": "https://github.com/scomofo/apollo-csm-sim/blob/7e751219aa1eb67522434482e0e8794854e25e21/tools/terrain/build_terrain.py",
+ "inputs": [
+  {
+   "mirror": "https://github.com/scomofo/apollo-csm-sim/blob/7e751219aa1eb67522434482e0e8794854e25e21/data/terrain/near.bin",
+   "sha256": "435a208103a21104d37caa796c9b2325d233e550fd3b2ebdb84e22f3dedb7bfe"
+  },
+  {
+   "mirror": "https://github.com/scomofo/apollo-csm-sim/blob/7e751219aa1eb67522434482e0e8794854e25e21/data/terrain/terrain.json",
+   "sha256": "a2feb876197e4b592e1cef5667cf71ab1f90876dcef6623ec3a4967440543164"
+  }
+ ],
+ "method": "Bilinear interpolation within measured cell centers. Native resolution about 59 m north to south. All comparisons use co-located overlapping samples before edge blending. The products share some source measurements. Disagreements include datum, resolution, interpolation and registration differences.",
+ "differences": [
+  {
+   "file": "outer.bin",
+   "sha256": "bc2eedd560ca59cb6ef01093b967ec84b0b048802c22ab3ffe2384e886351ef6",
+   "samples": 7980,
+   "medianM": -0.39,
+   "medianAbsM": 1.809,
+   "p95AbsM": 7.272,
+   "maxAbsM": 37.018,
+   "correlation": 0.993
+  },
+  {
+   "file": "relief-horizon.bin",
+   "sha256": "bc0c25591ba03bd642d6e015291e2d415665ed92c93592581a08278a8c6d66c4",
+   "samples": 32280,
+   "medianM": -0.36,
+   "medianAbsM": 2.725,
+   "p95AbsM": 14.425,
+   "maxAbsM": 97.725,
+   "correlation": 0.993
+  },
+  {
+   "file": "relief-site.bin",
+   "sha256": "19f2dbbb3af972f7437c97f9d45ad5f875c42d8740c7b88de64a83bbc16f5b5b",
+   "samples": 1188,
+   "medianM": 0.899,
+   "medianAbsM": 1.559,
+   "p95AbsM": 8.616,
+   "maxAbsM": 25.748,
+   "correlation": 0.948
+  },
+  {
+   "file": "relief-far.bin",
+   "sha256": "767a124a673bf7b3b23a6c114b2d8335a5101a8b5607f67987d5997a91a08782",
+   "samples": 42360,
+   "medianM": -0.484,
+   "medianAbsM": 2.905,
+   "p95AbsM": 16.419,
+   "maxAbsM": 97.2,
+   "correlation": 0.995
+  }
+ ]
+}
