@@ -5,19 +5,31 @@
 <title>Lunar worlds · Apollo Atlas</title>
 <meta name="theme-color" content="#030506"><meta property="og:title" content="Explore six lunar worlds · Apollo Atlas"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
 <link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">
-  <script type="module" crossorigin src="./assets/worlds-CcqVjzc-.js"></script>
+  <script type="module" crossorigin src="./assets/worlds-yGu2ZF_a.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/util-yDrl9mMQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-DZzF59hN.js">
-  <link rel="modulepreload" crossorigin href="./assets/sites-DQK7R5lD.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-B9wKE_wx.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-p_pfSDdP.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CAR-CXUx.js">
   <link rel="modulepreload" crossorigin href="./assets/data-DVq9c97d.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-2i2zLIHn.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-model-DX4T-bgU.js">
+  <link rel="modulepreload" crossorigin href="./assets/earth-material-DHdm_crM.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-BVOKNN0A.js">
+  <link rel="modulepreload" crossorigin href="./assets/surveyor-projection-Dj33im5h.js">
+  <link rel="modulepreload" crossorigin href="./assets/local-scans-3imJWA4k.js">
+  <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
+  <link rel="modulepreload" crossorigin href="./assets/clock-BB2nS9aJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/listening-JKWr27tA.js">
+  <link rel="modulepreload" crossorigin href="./assets/surface-radio-COVcigwt.js">
   <link rel="modulepreload" crossorigin href="./assets/links-only-PCa1T69J.js">
-  <link rel="stylesheet" crossorigin href="./assets/worlds-DE8MxyD0.css">
+  <link rel="modulepreload" crossorigin href="./assets/photo-model-DNDotG2h.js">
+  <link rel="stylesheet" crossorigin href="./assets/worlds-I7dEc0Z2.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
 </head>
 <body>
 <main>
-<canvas id="space" tabindex="0" aria-label="Lunar surface. Drag or use arrow keys to look, WASD to walk, Space to jump, V to change camera, R for astronaut paths, and F to see photos."></canvas>
+<canvas id="space" tabindex="0" aria-label="Lunar surface. Drag or use arrow keys to look, WASD to walk, Space to jump, E for gear, C for camera, G for rover, L for ladder, V to change camera, R for astronaut paths, and F to see photos."></canvas>
 <div class="vignette"></div>
 <div id="boot"><img src="./mark.svg" alt=""><strong>Lunar worlds</strong><span id="load" role="status">Loading surface survey…</span><a href="./photos.html#pans=a11">Photo walks →</a><a href="./lunar-walk.mp4">Watch the Apollo 11 preview →</a></div>
 <div id="hud" hidden>
@@ -25,7 +37,8 @@
 <a href="./" id="brand" aria-label="Return to Apollo Atlas"><img src="./mark.svg" alt=""><span>Apollo Atlas<small><strong class="studio">NLT143 RESEARCH</strong></small></span></a>
 <div id="walkCredit"><strong class="studio">NLT143 RESEARCH</strong><a class="maker" href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer" aria-label="Built by @davidtphung on X"><span>Built by </span><b>@davidtphung</b></a></div>
 <select id="mission" aria-label="Landing mission"></select>
-<button id="guide"><svg viewBox="0 0 24 24"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>Field guide</button>
+<button id="sound" aria-label="Turn sound on" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="audible" d="M15 8q4 4 0 8M18 5q7 7 0 14"/><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg></button>
+<button id="guide" aria-label="Field guide"><svg viewBox="0 0 24 24"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>Field guide</button>
 <button id="help" title="Controls" aria-label="Controls and sources">?</button>
 </header>
 <section id="title"><h1></h1><span id="date"></span></section>
@@ -36,11 +49,32 @@
 <button id="third" title="Third person (V)" aria-label="Third person"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0Z"/></svg>3rd</button>
 </div>
 </div>
+<div id="kit">
+<button id="oxygen" aria-label="Suit oxygen and equipment"><span class="dial"><span>O₂</span></span><span><small>Suit · Sim</small><b id="o2">100%</b></span></button>
+<button id="equipment" aria-label="Expedition gear" title="Expedition controls (E)"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="15" rx="3"/><path d="M8 6V3h8v3M3 12h18M12 10v4"/></svg>Gear</button>
+<button id="mixer" aria-label="Sound and communications" title="Sound and communications"><svg viewBox="0 0 24 24"><path d="M3 9v6M8 5v14M13 2v20M18 6v12M22 9v6"/></svg><span>Radio</span></button>
+</div>
+<div id="actions">
+<button id="board" aria-label="Rover" title="Rover (G)"><svg viewBox="0 0 24 24"><path d="M3 16V9h3l4 5h6l2-4h3v6M8 18h8M8 6l3 5h3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/></svg><span>Rover</span></button>
+<button id="climb" aria-label="Ladder" title="Lander ladder (L)"><svg viewBox="0 0 24 24"><path d="M6 2v20M18 2v20M6 5h12M6 10h12M6 15h12M6 20h12"/></svg><span>Ladder</span></button>
+<button id="shoot" aria-label="Hasselblad camera" title="Hasselblad (C)"><svg viewBox="0 0 24 24"><path d="M3 6h5l2-3h5l2 3h4v14H3Z"/><circle cx="12" cy="13" r="4.5"/></svg><span>Camera</span></button>
+</div>
+<button id="talk" hidden title="Hold to talk (T)">Talk</button>
+<button id="transmission" hidden title="Stop NASA recording"><span><small id="radioWho"></small><span id="radioWords" role="status" aria-live="polite"></span></span><span>×</span></button>
+<div id="vehicle" hidden>
+<div id="vehicleInfo"><small id="vehicleTag"></small><b id="vehicleState"></b></div>
+<div id="vehicleActions"></div>
+</div>
+<div id="finder" hidden>
+<div id="focusBox"></div>
+<div id="finderTop"><small id="finderLabel"></small><b id="match" hidden></b></div>
+<div id="exposure"><button id="lens"></button><button id="compensate"></button><button id="shutter" aria-label="Take photograph"></button><button id="lightBox">Roll</button><button id="endFinder" aria-label="Put camera away">×</button></div>
+</div>
 <div id="trailCard" hidden>
 <button id="radar" aria-label="See EVA map"></button>
 <div id="trailInfo">
 <small id="trailLabel"></small>
-<button id="station"><img id="samplePhoto" alt=""><span><b id="stopName"></b><small id="stopRange"></small></span></button>
+<select id="pathSeat" hidden aria-label="Switch surface viewpoint"></select><button id="station"><img id="samplePhoto" alt=""><span><b id="stopName"></b><small id="stopRange"></small></span></button>
 </div>
 </div>
 <div id="pathPlayer" hidden>
@@ -64,6 +98,7 @@
 <button id="hop">Jump</button>
 </div>
 <div id="tools">
+<button id="negative" class="primary" hidden>Compare</button>
 <button id="film" class="primary"><svg viewBox="0 0 24 24" class="play"><path d="M6 3v18l15-9Z"/></svg>Play tour</button>
 <button id="photos"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg>Photos</button>
 <button id="map"><svg viewBox="0 0 24 24"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15"/></svg>Map</button>
@@ -74,7 +109,7 @@
 <label for="wipe"><span>3D</span><input id="wipe" type="range" min="0" max="100" value="65" aria-label="Percent archival image"><span>Film</span></label>
 <p id="caption"></p>
 <nav id="pieces" aria-label="Photographs in the reconstruction" hidden></nav>
-<div id="compareButtons"><button id="mosaic" hidden></button><button id="exitPhoto">Walk here</button></div>
+<div id="compareButtons"><button id="mosaic" hidden></button><button id="modelInfo" hidden>Evidence</button><button id="exitPhoto">Walk here</button></div>
 </div>
 <div id="cinema" hidden>
 <small id="shot"></small>

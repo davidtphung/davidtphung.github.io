@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Earth lab · Apollo Atlas</title>
+<meta name="description" content="Revisit Earthrise and the Blue Marble. Measure the Moon's horizon, coastlines and exposure timing on Apollo photographs and Artemis II flyby stills.">
+<meta name="theme-color" content="#070b11">
+<meta property="og:title" content="Earth lab · Apollo Atlas">
+<meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
+<meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png"><link rel="manifest" href="./atlas.webmanifest">
+  <script type="module" crossorigin src="./assets/earth-BH2cnng7.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
+  <link rel="stylesheet" crossorigin href="./assets/earth-D691mZRl.css">
+  <link rel="stylesheet" crossorigin href="./assets/latin-400-Db0sd-jq.css">
+  <link rel="stylesheet" crossorigin href="./assets/latin-600-ClmoejHs.css">
+  <link rel="stylesheet" crossorigin href="./assets/evidence-BN05Ejc1.css">
+</head>
+<body>
+<a class="skip" href="#analysis">Skip to measurements</a>
+<header class="bar">
+ <a class="home" href="./"><img src="./mark.svg" width="42" height="42" alt=""><span>Apollo Atlas<small><strong class="studio">NLT143 RESEARCH</strong></small></span></a>
+ <nav aria-label="Atlas"><a href="./flights.html" id="flights">Flights</a><a href="./photos.html#type=earth">Photos</a><a href="./earth.html#AS08-14-2383" id="apolloLab" aria-current="page">Apollo</a><a href="./earth.html#art2" id="orionLab">Artemis II</a></nav>
+ <div class="utility"><a class="maker" href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer" aria-label="Built by @davidtphung on X"><span>Built by </span><b>@davidtphung</b></a><button id="share" aria-label="Share this view" title="Share this view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10H4v12h16V10h-4M12 15V2m-5 5 5-5"/></svg></button></div>
+</header>
+<main id="lab">
+ <div id="left">
+  <div id="navscan">
+   <button aria-label="All frames" id="collection" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>All frames</span></button>
+   <button id="back" aria-label="Previous frame" title="Previous frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+   <select id="frame" aria-label="Selected photograph"><option>Reading frames…</option></select>
+   <button id="next" aria-label="Next frame" title="Next frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+   <span id="number"></span>
+   <button id="immersive" aria-label="Expand photograph" aria-pressed="false" title="Expand photograph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+  </div>
+  <section id="reader" aria-label="Interactive scan">
+   <canvas id="plane" tabindex="0" aria-label="Scan viewer" aria-describedby="use"></canvas>
+   <div id="tag"><strong id="code"></strong><span id="mode"></span></div>
+   <div id="loading" role="status">Opening film…</div>
+   <div id="point"><span id="zoom"></span><span id="coord"></span></div>
+   <div class="dock">
+    <button id="larger" aria-label="Zoom in" title="Zoom in">+</button>
+    <button id="smaller" aria-label="Zoom out" title="Zoom out">−</button>
+    <button id="home" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2-5l-2 2M4 4v5h5"/></svg></button>
+   </div>
+   <div id="focus"></div>
+  </section>
+  <div class="controls">
+   <div id="layers" role="group" aria-label="Map layers"></div>
+   <button id="help" aria-label="Controls and methods" title="Controls and methods">?</button>
+  </div>
+  <nav id="strip" aria-label="Filmstrip"></nav>
+ </div>
+ <article id="analysis" tabindex="-1" aria-labelledby="headline">
+  <div id="abstract"></div>
+  <div id="pick"><label for="model">Model</label><select id="model"></select></div>
+  <div id="detail"></div>
+  <div id="sources"></div>
+  <div class="end"><strong class="studio">NLT143 RESEARCH</strong> · <a class="maker" href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer" aria-label="Built by @davidtphung on X"><span>Built by </span><b>@davidtphung</b></a></div>
+ </article>
+</main>
+<p id="use" class="assist">Drag to move. Pinch or scroll to zoom. With the photograph focused, use arrows to pan, plus and minus to zoom, Enter to read coordinates at centre, and Home to reset.</p>
+<dialog id="dialog" aria-labelledby="title"><div class="panel"><h2 id="title"></h2><button id="close" aria-label="Close">×</button></div><div id="contents"></div></dialog>
+<output id="notice" role="status"></output>
+</body>
+</html>

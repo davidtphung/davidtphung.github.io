@@ -1,0 +1,82 @@
+{
+ "label": "DERIVED",
+ "confidence": "medium",
+ "product": "LDEM_64",
+ "source": "https://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/LDEM_64.IMG",
+ "mirror": "https://github.com/SoapyDog6149/cislunar/blob/1b8e21c35c164dbbb70bcb36b880dfcccd9e1e40/assets/lunar/global/ldem_64.manifest.json",
+ "rights": "NASA data, public domain in the US",
+ "credit": "NASA GSFC / MIT LOLA",
+ "inputs": [
+  {
+   "file": "ldem_64/ldem_64.img.part02",
+   "index": 2,
+   "byte_offset": 176947200,
+   "byte_length": 88473600,
+   "sha256": "d4a6071561a936ddfa6d7a9b83108157ba2269884d41f5dcf2be43748d02251c"
+  },
+  {
+   "file": "ldem_64/ldem_64.img.part03",
+   "index": 3,
+   "byte_offset": 265420800,
+   "byte_length": 88473600,
+   "sha256": "9c0117689d5e2984370452b137cf54db26b26281b5b667e917a6730a27059912"
+  }
+ ],
+ "file": "corridor.bin",
+ "width": 2496,
+ "height": 1280,
+ "westDeg": 12,
+ "northDeg": 10,
+ "ppd": 64,
+ "minimumM": -4327.0,
+ "maximumM": 3431.5,
+ "scale": 0.5,
+ "sha256": "e3cf8ce9cec134193623ae12eddcb1bf7dd64fa1b99cd8e2763de983fd1b709d",
+ "method": "Source cell centres, north to south. Gzipped LE int16 horizontal differences in half metres.",
+ "nearSource": "https://data.lroc.im-ldi.com/lroc/view_rdr_product/NAC_DTM_APOLLO11",
+ "nearSHA256": "19f2dbbb3af972f7437c97f9d45ad5f875c42d8740c7b88de64a83bbc16f5b5b",
+ "landing": [
+  0.67416,
+  23.47314
+ ],
+ "heightM": -1927.438,
+ "craterMethod": "Depth minima of the NAC grid within search boxes [east m, south m, half-width cells]. Approximate diameters from the IAU gazetteer.",
+ "craters": [
+  {
+   "name": "West",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "units": "east m, south m, relative elevation m",
+   "search": [
+    500,
+    100,
+    90
+   ],
+   "floor": [
+    554,
+    106,
+    -29.92
+   ],
+   "approximateDiameterM": 190,
+   "catalog": "https://planetarynames.wr.usgs.gov/Feature/6525"
+  },
+  {
+   "name": "Little West",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "units": "east m, south m, relative elevation m",
+   "search": [
+    66,
+    20,
+    15
+   ],
+   "floor": [
+    70,
+    -8,
+    -4.69
+   ],
+   "approximateDiameterM": 40,
+   "catalog": "https://planetarynames.wr.usgs.gov/Feature/15615"
+  }
+ ]
+}

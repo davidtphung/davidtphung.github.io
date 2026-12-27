@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#06090d">
+ <meta name="description" content="Replay Apollo 11’s powered descent with NASA audio. Take Eagle’s controls in an independent lunar landing simulator.">
+ <meta property="og:title" content="Eagle · Apollo 11 descent | Apollo Atlas">
+ <meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
+ <meta name="twitter:card" content="summary">
+ <meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
+ <link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">
+ <link rel="manifest" href="./atlas.webmanifest">
+ <title>Eagle · Apollo 11 descent | Apollo Atlas</title>
+  <script type="module" crossorigin src="./assets/descent-B2xhbOaL.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-p_pfSDdP.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CAR-CXUx.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-DVq9c97d.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-BVOKNN0A.js">
+  <link rel="modulepreload" crossorigin href="./assets/earth-material-DHdm_crM.js">
+  <link rel="stylesheet" crossorigin href="./assets/descent-PHXM5hJ4.css">
+  <link rel="stylesheet" crossorigin href="./assets/latin-600-ClmoejHs.css">
+</head>
+<body>
+ <a class="skip" href="#play">Skip to controls</a>
+ <svg aria-hidden="true" style="display:none">
+  <defs>
+   <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor" stroke="none"/></symbol>
+   <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5V19M16 5V19"/></symbol>
+   <symbol id="i-restart" viewBox="0 0 24 24"><path d="M4 5v6h6M4.6 10a8 8 0 1 1 .8 6"/></symbol>
+   <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M7 10H4v12h16V10h-3"/></symbol>
+   <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3M16 8q4 4 0 8M19 4q7 8 0 16"/></symbol>
+   <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3M17 10l5 5m0-5-5 5"/></symbol>
+   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+   <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5l-6 6m6-6 6 6"/></symbol>
+   <symbol id="i-guide" viewBox="0 0 24 24"><path d="M12 6Q7 2 2 4v15q5-2 10 2 5-4 10-2V4Q17 2 12 6v15"/></symbol>
+   <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></symbol>
+   <symbol id="i-enter" viewBox="0 0 24 24"><path d="M5 12h14l-6-6m6 6-6 6"/></symbol>
+   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+   <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+   <symbol id="i-zoom" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+   <symbol id="i-film" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M6.5 4v16M17.5 4v16M3 9h3M3 15h3M18 9h3M18 15h3"/></symbol>
+   <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 20 4m-5 8a3 3 0 1 1-3-3m6 3a6 6 0 1 1-6-6"/></symbol>
+  </defs>
+ </svg>
+ <header>
+  <a href="./" class="identity" aria-label="Apollo Atlas home"><img src="./mark.svg" alt="" width="40" height="40"><span>Apollo Atlas<strong>NLT143 RESEARCH</strong></span></a>
+  <nav aria-label="Mission"><a href="./flights.html#m=11&amp;id=mr19">Flights</a><a href="./descent.html" aria-current="page">Descent</a><a href="./worlds.html?m=11">Surface</a></nav>
+  <div class="tools">
+   <span class="credit">Built by <a href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer">@davidtphung</a></span>
+   <button id="share" aria-label="Share this view" title="Share this view"><svg><use href="#i-share"/></svg></button>
+   <button data-guide="controls" aria-label="Flight guide, controls and sources" title="Flight guide"><svg><use href="#i-guide"/></svg><span>Flight guide</span></button>
+  </div>
+ </header>
+ <main id="descent" tabindex="-1">
+  <section id="visual" aria-label="Apollo 11 landing reconstruction">
+   <canvas id="view" tabindex="0" aria-label="Eagle above the Moon. Drag to orbit, scroll to zoom or select a view. Use W A S D to tilt in training."></canvas>
+   <div id="shade"></div>
+   <div id="targets" aria-hidden="true">
+    <span id="target" hidden>Tranquility Base</span>
+    <span id="west" hidden>West</span>
+    <span id="little" hidden>Little West</span>
+   </div>
+   <div id="visor" hidden aria-hidden="true"><div id="angles"></div><i></i><span id="lpdMark" hidden></span><span id="siteMark" hidden></span></div>
+   <div id="loading" role="status">Preparing the approach…</div>
+   <div id="heading">
+    <div class="eyebrow"><i></i><span id="modeLabel">Derived replay</span></div>
+    <h1>Apollo 11 <span>/</span> Eagle</h1>
+    <div class="clock"><span id="clockLabel">GET</span> <strong id="get">102:43:22</strong></div>
+    <div id="event">
+     <button id="eventButton" data-guide="events" aria-label="Open descent timeline"><span id="eventCode">P66</span><span id="eventName">Manual approach</span><svg><use href="#i-enter"/></svg></button>
+     <p id="eventText"></p>
+     <button hidden id="lpdRead" data-guide="designator" title="Landing point designator · Compare window angles">LPD · Compare</button>
+    </div>
+    <div id="trainingEvent" hidden>
+     <strong id="assistName">Guided landing</strong>
+     <span id="assistText">Move the stick to take control.</span>
+     <button id="back">← Return to replay</button>
+    </div>
+   </div>
+   <aside id="instruments" aria-label="Computed flight instruments">
+    <button id="openData" data-guide="data"><span id="panelLabel">Flight data</span><svg><use href="#i-info"/></svg></button>
+    <div class="readouts">
+     <div><label for="height" id="heightLabel">Site height</label><div><output id="height">—</output><small data-unit="height">ft</small></div></div>
+     <div><label for="vertical">Vertical</label><div><output id="vertical">—</output><small data-unit="speed">ft/s</small></div></div>
+     <div><label for="speed">Horizontal</label><div><output id="speed">—</output><small data-unit="speed">ft/s</small></div></div>
+     <div class="wide"><label for="range">To site</label><div><output id="range">—</output><small id="rangeUnit">ft</small></div></div>
+    </div>
+    <div id="gauges">
+     <div class="gauge"><div><label for="fuel">Usable prop.</label><span><output id="fuel">—</output> <small data-unit="weight">lb</small></span></div><div class="meter"><i id="remaining"></i></div></div>
+     <div class="gauge"><div><label for="force">Thrust</label><span><output id="force">—</output> <small>kN</small></span></div><div class="meter"><i id="power"></i></div></div>
+    </div>
+    <div id="profile" class="wide">
+     <div><span>Height</span><span>Elapsed</span></div>
+     <svg role="img" aria-label="Descent profile. Height above the site versus elapsed time." viewBox="0 0 250 74">
+      <defs><linearGradient id="wash" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#77dbc8" stop-opacity=".28"/><stop offset="1" stop-color="#77dbc8" stop-opacity=".02"/></linearGradient></defs>
+      <path class="grid" d="M5 6H245M5 37H245M5 68H245M5 6V68M85 6V68M165 6V68M245 6V68"/>
+      <path id="curveFill" fill="url(#wash)" stroke="none"/><path id="curve"/>
+      <path id="tick"/><circle id="dot" r="4"/>
+     </svg>
+    </div>
+    <div id="trainingPlot" hidden>
+     <div class="planTitle"><span>West up</span><label for="distance">Offset</label></div>
+     <div><svg role="img" aria-label="West up. The cross is the goal, the arrow is Eagle’s velocity." viewBox="0 0 126 126">
+      <circle class="grid" cx="63" cy="63" r="55"/><circle class="grid" cx="63" cy="63" r="28"/><path class="grid" d="M63 4v118M4 63h118"/>
+      <circle id="zone" cx="63" cy="63" r="5"/><path id="cross" d="M63 58v10M58 63h10"/>
+      <path id="velocityLine"/><circle id="pilotDot" r="4"/>
+     </svg><div><output id="distance">—</output><label for="drift">Drift</label><output id="drift">—</output><label for="tilt">Tilt</label><output id="tilt">—</output></div></div>
+    </div>
+   </aside>
+   <div id="bottomLeft">
+    <div class="camera" role="group" aria-label="Camera view">
+     <button data-camera="follow" aria-pressed="true" title="1 · Exterior camera">Chase</button>
+     <button data-camera="window" aria-pressed="false" title="2 · Window sight">Window</button>
+     <button data-camera="down" aria-pressed="false" title="3 · Overhead camera">Above</button>
+     <button data-camera="earth" aria-pressed="false" title="4 · Look towards Earth">Earth</button>
+     <button id="film" data-plate="6574" title="Compare the 3D module with NASA film" aria-label="Compare Eagle to NASA photographs"><svg><use href="#i-film"/></svg><span>Film</span></button>
+     <button id="radar" data-guide="radar" title="Compare radar returns and surface relief" aria-label="Compare landing radar with terrain"><svg><use href="#i-radar"/></svg><span>Radar</span></button>
+    </div>
+    <div id="capture"><button id="minusZoom" aria-label="Zoom out"><svg><use href="#i-minus"/></svg></button><button id="recenter" aria-label="Reset camera" title="Reset camera"><svg><use href="#i-target"/></svg></button><button id="plusZoom" aria-label="Zoom in"><svg><use href="#i-plus"/></svg></button></div>
+   </div>
+   <div id="notice" role="status" hidden></div>
+   <div id="words" hidden><b id="speaker"></b> <span id="quote"></span></div>
+   <div id="takeControl">
+    <button id="fly">Fly the approach <svg><use href="#i-enter"/></svg></button>
+    <small>Independent simulation</small>
+   </div>
+   <div id="contact" role="status" hidden></div>
+   <div id="trainerHint" hidden></div>
+  </section>
+  <section id="console" aria-label="Flight controls">
+   <div id="transport">
+    <button id="play" aria-label="Play" title="Play or pause · Space"><svg><use href="#i-play"/></svg><span class="sr">Play</span></button>
+    <button id="reset" aria-label="Restart replay" title="Restart"><svg><use href="#i-restart"/></svg></button>
+    <button id="audio" aria-label="NASA radio" aria-pressed="false" title="NASA mission radio"><svg><use href="#i-mute"/></svg><span>Radio</span></button>
+    <button id="cc" aria-label="Mission radio captions" aria-pressed="false" title="Mission radio captions · C">CC</button>
+    <label class="rateLabel"><span class="sr">Time scale</span><select id="rate" aria-label="Time scale"><option value=".5">½×</option><option value="1" selected>1×</option><option value="5">5×</option><option value="20">20×</option></select></label>
+    <button id="units" aria-label="Switch between feet and metric units">ft</button>
+    <button id="details" data-guide="data"><svg><use href="#i-info"/></svg><span>Data</span></button>
+    <span id="sourceNote">DERIVED · Reconstruction</span>
+    <button class="wide" id="listen" data-guide="radio">Radio log</button>
+    <button class="wide" id="sources" data-guide="sources">Sources</button>
+    <a class="surface" href="./worlds.html?m=11">Surface <svg><use href="#i-enter"/></svg></a>
+   </div>
+   <div id="replay">
+    <div id="timeline"><div class="bars" aria-hidden="true"></div>
+     <input id="time" type="range" min="369185.2" step=".1" max="369972" value="369802" aria-label="Mission elapsed time">
+    </div>
+    <div id="chapters" role="group" aria-label="Descent chapters">
+     <button data-get="369185.2"><span>PDI</span> <i>Ignition</i></button>
+     <button data-get="369502"><span>1202</span> <i>Alarm</i></button>
+     <button data-get="369692"><span>P64</span> <i>High gate</i></button>
+     <button data-get="369802"><span>P66</span> <i>Approach</i></button>
+     <button data-get="369931"><span>Landing</span></button>
+    </div>
+   </div>
+   <div id="trainer" hidden>
+    <div id="selectMode" role="group" aria-label="Control law">
+     <button data-mode="guide" aria-pressed="true">Auto</button>
+     <button data-mode="rate" aria-pressed="false">Rate</button>
+     <button data-mode="direct" aria-pressed="false">Thrust</button>
+    </div>
+    <div id="pad" aria-label="Attitude controls" role="group">
+     <button data-dir="w" aria-label="Tilt forward, west"><svg><use href="#i-up"/></svg></button>
+     <button data-dir="a" aria-label="Tilt left, south"><svg><use href="#i-up"/></svg></button>
+     <button id="level" title="Level the lander" aria-label="Level lander"><svg><use href="#i-target"/></svg></button>
+     <button data-dir="d" aria-label="Tilt right, north"><svg><use href="#i-up"/></svg></button>
+     <button data-dir="s" aria-label="Tilt aft, east"><svg><use href="#i-up"/></svg></button>
+    </div>
+    <div id="demand">
+     <label for="setpoint" id="demandLabel">Target rate</label>
+     <div><button id="less" title="Decrease rate or thrust" aria-label="Decrease rate or thrust"><svg><use href="#i-minus"/></svg></button><output id="setpoint"></output><button id="more" title="Increase rate or thrust" aria-label="Increase rate or thrust"><svg><use href="#i-plus"/></svg></button></div>
+    </div>
+    <div id="actions"><button id="stopDrift">Brake</button><button id="cut">Cut engine</button></div>
+   </div>
+  </section>
+ </main>
+ <dialog id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheetBar"><h2 id="sheetTitle">Flight guide</h2><button id="close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+  <div id="tabs">
+   <button data-guide="controls">Pilot</button><button data-guide="events">Events</button>
+   <button data-guide="data">Data</button><button data-guide="radio">Radio</button><button data-guide="sources">Sources</button>
+  </div>
+  <div id="paper"></div>
+ </dialog>
+ <noscript>JavaScript is required to fly Eagle. <a href="https://ntrs.nasa.gov/citations/19700014995">Read the postflight reconstruction.</a></noscript>
+</body>
+</html>

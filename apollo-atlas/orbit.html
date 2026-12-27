@@ -1,13 +1,15 @@
 <!doctype html><html lang="en" data-mission-assets><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lunar atlas · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="The Moon from Apollo orbit"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/orbit-Cvxq_eCe.js"></script>
+<title>Lunar atlas · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="The Moon from Apollo orbit"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/orbit-s0DkFa89.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-DZzF59hN.js">
-  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-BWm1r45K.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-p_pfSDdP.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-DTihA3Dk.js">
   <link rel="modulepreload" crossorigin href="./assets/data-DVq9c97d.js">
-  <link rel="modulepreload" crossorigin href="./assets/util-yDrl9mMQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/orbit-DfQt8a5a.js">
-  <link rel="modulepreload" crossorigin href="./assets/clock-9o4ljmHe.js">
-  <link rel="stylesheet" crossorigin href="./assets/orbit-BYsZLJdV.css">
+  <link rel="modulepreload" crossorigin href="./assets/util-B9wKE_wx.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-2i2zLIHn.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-model-DX4T-bgU.js">
+  <link rel="modulepreload" crossorigin href="./assets/earth-material-DHdm_crM.js">
+  <link rel="modulepreload" crossorigin href="./assets/clock-BB2nS9aJ.js">
+  <link rel="stylesheet" crossorigin href="./assets/orbit-CWggrCs3.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
   <link rel="stylesheet" crossorigin href="./assets/collection-dQ1t6H8f.css">
 </head>
@@ -20,7 +22,7 @@
 <div id="space"><canvas id="scene" tabindex="0" aria-label="Moon globe. Drag to turn, pinch or scroll to zoom. Arrow keys turn, plus and minus zoom. Select a feature to focus it."></canvas>
 <div id="pins"></div><a id="sitePin" hidden></a><div id="mode"><button id="map" aria-pressed="true">Globe</button><button id="window">Earthrise</button><button id="track">Overflight</button></div>
 <div id="tools"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset" aria-label="Reset view">⟲</button></div>
-<div id="telemetry"><span id="geo"></span><span id="height"></span></div><div id="flag">DERIVED · Model</div>
+<div id="telemetry"><span id="geo"></span><span id="height"></span></div><div id="provenance"><span id="flag" role="status">DERIVED · Model</span><a id="evidence">Flight evidence →</a></div>
 </div>
 <div id="clock"><button id="run" aria-label="Play">▶</button><div><div id="time"><output id="get"></output><span id="visibility"></span></div>
 <input type="range" id="seek" min="0" max="10000" aria-label="Position in trajectory"></div>
@@ -38,7 +40,7 @@
 <h1 id="heading">Earthrise</h1><p id="summary"></p>
 <div class="inputs"><button id="previous">← Previous</button><button id="next">Next rise →</button></div>
 <div id="stats"></div><div id="beneath"></div><div id="compare"></div>
-<p class="help">Positions are approximate. The simulation uses mean lunar radius and a simplified orbit. The Earth texture is illustrative.</p>
+<p class="help">The track is reconstructed. Altitude and Earth visibility use the Moon’s mean radius. Historical cloud cover is unavailable.</p>
 </div>
 <div id="actions"></div>
 </aside></main>

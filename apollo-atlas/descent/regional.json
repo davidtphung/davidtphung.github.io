@@ -1,0 +1,72 @@
+{
+ "label": "DERIVED",
+ "confidence": "medium",
+ "origin": [
+  0.67416,
+  23.47314
+ ],
+ "coordinates": "Equirectangular. Metres east and south, north to south rows, pixel centres. Elevation above 1,737,400 m sphere.",
+ "product": "SLDEM2015 · LOLA + Kaguya Terrain Camera, 512 samples/degree",
+ "source": "https://imbrium.mit.edu/DATA/SLDEM2015/TILES/FLOAT_IMG/",
+ "credit": "NASA GSFC / MIT LOLA, JAXA Kaguya TC. Crop from the numerical extraction by Erik Sterneberg.",
+ "rights": "Public domain terrain data per upstream manifest. No game code or authored artwork.",
+ "mirror": "https://github.com/eriksterneberg/apollo11-hd/blob/c4acc5533676d30f6670acd53ad36a86802a5eeb/assets/terrain/far_height.u16",
+ "inputSHA256": "489a87041a46ab75b85035c6c6b088068a7046685120f03efd83542e78de1b20",
+ "mirrorManifest": "https://github.com/eriksterneberg/apollo11-hd/blob/c4acc5533676d30f6670acd53ad36a86802a5eeb/assets/manifest.json",
+ "samplingScript": "https://github.com/eriksterneberg/apollo11-hd/blob/c4acc5533676d30f6670acd53ad36a86802a5eeb/tools/make_terrain.py",
+ "wac": {
+  "label": "DERIVED",
+  "confidence": "medium",
+  "file": "region.jpg",
+  "sha256": "18ba2a9a4297d3d722e525d8ca699694898395bf6290cf705176ea7f82f2f27c",
+  "product": "LROC WAC global mosaic · USGS Astropedia WMS LROC_WAC",
+  "credit": "NASA / ASU LROC / USGS",
+  "rights": "US public domain per upstream manifest",
+  "source": "https://planetarymaps.usgs.gov/cgi-bin/mapserv?map=/maps/earth/moon_simp_cyl.map",
+  "mirror": "https://github.com/eriksterneberg/apollo11-hd/blob/c4acc5533676d30f6670acd53ad36a86802a5eeb/assets/terrain/far_albedo.jpg",
+  "mapping": "Unmodified 2048 px square, centred on the LM, 120 km width. Resampled from about 100 m per pixel. Brightness modulation only."
+ },
+ "file": "relief-regional.bin",
+ "width": 992,
+ "height": 608,
+ "x0": -16845.703125,
+ "z0": -17783.203125,
+ "step": 58.59375,
+ "edge": 3200,
+ "zRef": -2797.4834753294917,
+ "scale": 0.033736729351321104,
+ "min": -2204.72914062678,
+ "max": -1568.9604760011337,
+ "sha256": "843b3d2308d5ea52f320d164726c96ec5ee3e0128989c3cecfb08cf4f547011c",
+ "encoding": "Gzipped horizontal int16 differences, little endian. Start each row at unsigned value 32768 and accumulate. Elevation = zRef + scale × result.",
+ "crop": [
+  736,
+  720,
+  992,
+  608
+ ],
+ "cropSHA256": "fd4c6e1ff491ad8a1eaae42575abb65ccca54fc0cbf140dcb1e86ea98dc2d6b5",
+ "method": "Bicubic resampling by the mirror from native ~59.2 m to 58.59375 m grid. This crop retains every 16-bit source count. The sample spacing is not the measurement accuracy.",
+ "lmGridMeanM": -1929.581,
+ "comparisons": [
+  {
+   "reference": "relief-site.bin",
+   "sha256": "19f2dbbb3af972f7437c97f9d45ad5f875c42d8740c7b88de64a83bbc16f5b5b",
+   "count": 1260,
+   "medianM": 0.842,
+   "medianAbsM": 1.668,
+   "p95AbsM": 8.974,
+   "maxAbsM": 26.213
+  },
+  {
+   "reference": "relief-far.bin",
+   "sha256": "767a124a673bf7b3b23a6c114b2d8335a5101a8b5607f67987d5997a91a08782",
+   "count": 603136,
+   "medianM": -0.554,
+   "medianAbsM": 3.16,
+   "p95AbsM": 15.524,
+   "maxAbsM": 139.89
+  }
+ ],
+ "comparisonMethod": "SLDEM2015 minus bilinearly sampled atlas elevations at every interior overlapping SLDEM centre, before feathering. The disparity includes different resolutions, registrations and datums."
+}

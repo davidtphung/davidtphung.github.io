@@ -1,0 +1,59 @@
+{
+ "m": 12,
+ "label": "DERIVED",
+ "confidence": "medium",
+ "origin": [
+  -3.0128,
+  -23.4219
+ ],
+ "height": -1422.198,
+ "tiles": [
+  {
+   "file": "relief-horizon.bin",
+   "sha256": "8c62314bace846919cb8c4513b9b25c0be55b16408656e30ab50af509766eaf6",
+   "width": 193,
+   "height": 193,
+   "x0": -24000.0,
+   "z0": -24000.0,
+   "step": 250.0,
+   "min": -1683.12,
+   "max": -1282.77,
+   "zRef": -1482.9,
+   "scale": 0.01,
+   "edge": 500,
+   "source": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/img/ldem_64.img",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "product": "LOLA LDEM_64 (64 px/deg, ~474 m/px)"
+  },
+  {
+   "file": "relief-site.bin",
+   "sha256": "4a2b190fff241ecf0ecb02a194552904656324554aafb263013179db81313606",
+   "width": 1304,
+   "height": 801,
+   "x0": -1500.0,
+   "z0": -800.0,
+   "step": 2.0,
+   "min": -1446.71,
+   "max": -1411.74,
+   "zRef": -1429.2,
+   "scale": 0.01,
+   "edge": 120,
+   "source": "https://pds.mcp.nasa.gov/data/store/img/lunar_reconnaissance_orbiter/pds4/lroc/lro-l-lroc-5-rdr/LROLRC_2001/DATA/SDP/NAC_DTM/APOLLO12/NAC_DTM_APOLLO12.TIF",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "product": "NAC_DTM_APOLLO12",
+   "catalog": "https://data.lroc.im-ldi.com/lroc/view_rdr_product/NAC_DTM_APOLLO12"
+  }
+ ],
+ "inputs": {
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-12.json": "5e056bd7f765a85b133406b0603811c2f308c55c1ef21df118a3513de2168ffa",
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-12.bin": "a780bb43907eaec552f9fcdacaba510418e310d59a5d0d6ebe99da1e4ed7d6bc",
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-12.horizon.json": "1ef6687e94ed73dd475d013b9b28271c824c94994053a9fbdf170e5e77ce44ff",
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-12.horizon.bin": "e524bc2b303df06ec82a82697bc2d43af2ddcbd01d953e7b4ebe15abc9f8acff"
+ },
+ "registration": {},
+ "credit": "NASA / GSFC / Arizona State University, USGS, LOLA and Kaguya teams. Local numerical extracts. Agneay Community Hub data packaging under MIT, see elevation-license.txt.",
+ "rights": "Public US government elevation data. Credits and numerical mirror hashes included. No third-party game media.",
+ "method": "East and south metres. Gzip int16 LE horizontal differences. Rectangular crops exclude empty NAC columns. Outer and local measurements feather at tile edges. Regional heights use LDEM 64 with a finer SLDEM2015 layer at Apollo 15 and 17. The near 3D model adds illustrative sub-grid relief."
+}

@@ -1,0 +1,106 @@
+{
+ "m": 15,
+ "label": "DERIVED",
+ "confidence": "medium",
+ "origin": [
+  26.13239,
+  3.6333
+ ],
+ "height": -1923.296,
+ "tiles": [
+  {
+   "file": "relief-horizon.bin",
+   "sha256": "813926b9c5ba67d75e26bab9b429f55d0afe3965282a0f9db50d1a82d76d3eac",
+   "width": 193,
+   "height": 193,
+   "x0": -24000.0,
+   "z0": -24000.0,
+   "step": 250.0,
+   "min": -2935.13,
+   "max": 2044.8,
+   "zRef": -445.2,
+   "scale": 0.1,
+   "edge": 500,
+   "source": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/img/ldem_64.img",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "product": "LOLA LDEM_64 (64 px/deg, ~474 m/px)"
+  },
+  {
+   "file": "relief-site.bin",
+   "sha256": "c2677df51fafe8493b7dbb7795c4b95f2c2584bfd62e93280d4501b1d554e418",
+   "width": 1523,
+   "height": 801,
+   "x0": -1800.0,
+   "z0": -800.0,
+   "step": 2.0,
+   "min": -2071.14,
+   "max": -1890.02,
+   "zRef": -1980.6,
+   "scale": 0.01,
+   "edge": 120,
+   "source": "https://pds.mcp.nasa.gov/data/store/img/lunar_reconnaissance_orbiter/pds4/lroc/lro-l-lroc-5-rdr/LROLRC_2001/DATA/SDP/NAC_DTM/APOLLO15/NAC_DTM_APOLLO15.TIF",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "product": "NAC_DTM_APOLLO15",
+   "catalog": "https://data.lroc.im-ldi.com/lroc/view_rdr_product/NAC_DTM_APOLLO15"
+  },
+  {
+   "file": "relief-regional.bin",
+   "sha256": "e9fb05f8a829abf991f62cd27a83d83013e9488f0bde926a55c5e05b4dae9c29",
+   "width": 501,
+   "height": 501,
+   "x0": -28641.153138524514,
+   "z0": -26442.380609697466,
+   "step": 112.0,
+   "min": -2966.31,
+   "max": 2173.65,
+   "zRef": -396.3,
+   "scale": 0.1,
+   "edge": 650,
+   "source": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/sldem2015/tiles/float_img/sldem2015_512_00n_30n_000_045_float.img",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "product": "SLDEM2015 (LOLA + SELENE TC), 512 px/deg",
+   "offset": 1.7064228659087348,
+   "preparation": "https://github.com/vanguar/moon-rover/blob/459eb50e8193f20991610f42b24f612c421281c4/tools/prepare_far.py"
+  },
+  {
+   "file": "relief-hadley.bin",
+   "sha256": "a7e78a26dcbf90db4adefe83565c03e1545306f7e8e890fa4fcd9ea35d88ddde",
+   "width": 693,
+   "height": 1193,
+   "x0": -2170,
+   "z0": -460,
+   "step": 4,
+   "min": -2236.63,
+   "max": -1665.95,
+   "zRef": -1951.3,
+   "scale": 0.01,
+   "edge": 150,
+   "source": "https://data.lroc.im-ldi.com/lroc/view_rdr_product/NAC_DTM_APOLLO15",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "product": "NAC_DTM_APOLLO15"
+  }
+ ],
+ "inputs": {
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-15.json": "a93e17aeb4f5d351914d22600bc8a3ea3cdaf37280fce271d7b8bf423ccd7b99",
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-15.bin": "e0fb24c19ebce09a4c9161679fa5d27ffa94a6710a00b2a5a23df49ed2c7ab07",
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-15.horizon.json": "52d9d4cc5b60680d043befdfa6bc4930ffc2221f0523231c6d7703ca6161cc29",
+  "https://github.com/Agneay-Community-Hub/Invictus/blob/bab01d661d7cb5fd4f86bf162b124f14363fed8d/atlas/public/assets/terrain/apollo-15.horizon.bin": "340886b2a0d9231c1fe5da11386c1e18acee7783bcea9414fa99c3c2c522bbd2",
+  "https://github.com/vanguar/moon-rover/blob/459eb50e8193f20991610f42b24f612c421281c4/public/data/terrain.json": "55f16088cb0abcb94a76cc93ea9531861164c9d14aa56360f62957b5105f0898",
+  "https://github.com/vanguar/moon-rover/blob/459eb50e8193f20991610f42b24f612c421281c4/public/data/heightmap.bin": "73e1965266b54874aad7645043fa0b169efade1e6ce192253d6611dcbcee841f",
+  "https://github.com/vanguar/moon-rover/blob/459eb50e8193f20991610f42b24f612c421281c4/public/data/far_height.png": "1fe52669d391a1557325b55012ffd3279ae3a9501edbc2cf27d3105d1591b816",
+  "https://github.com/vanguar/moon-rover/blob/459eb50e8193f20991610f42b24f612c421281c4/public/data/dtm_weight.png": "38a58a4b2efbb89ba7291242e60bb5c1b0ed6a0d70d4239c9ee9d6195d503b83"
+ },
+ "registration": {
+  "translation": [
+   0.122,
+   0.851
+  ]
+ },
+ "credit": "NASA / GSFC / Arizona State University, USGS, LOLA and Kaguya teams. Local numerical extracts. Agneay Community Hub data packaging under MIT, see elevation-license.txt.",
+ "rights": "Public US government elevation data. Credits and numerical mirror hashes included. No third-party game media.",
+ "method": "East and south metres. Gzip int16 LE horizontal differences. Rectangular crops exclude empty NAC columns. Outer and local measurements feather at tile edges. Regional heights use LDEM 64 with a finer SLDEM2015 layer at Apollo 15 and 17. The near 3D model adds illustrative sub-grid relief."
+}

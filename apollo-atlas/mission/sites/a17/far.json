@@ -1,0 +1,66 @@
+{
+ "m": 17,
+ "origin": [
+  20.1911,
+  30.7723
+ ],
+ "label": "DERIVED",
+ "confidence": "medium",
+ "product": "LDEM_64",
+ "source": "https://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/LDEM_64.IMG",
+ "credit": "NASA / GSFC / MIT LOLA",
+ "rights": "NASA data · public domain in the US",
+ "mirror": "https://github.com/SoapyDog6149/cislunar/blob/1b8e21c35c164dbbb70bcb36b880dfcccd9e1e40/assets/lunar/global/ldem_64.manifest.json",
+ "inputs": [
+  {
+   "file": "ldem_64/ldem_64.img.part01",
+   "index": 1,
+   "byte_offset": 88473600,
+   "byte_length": 88473600,
+   "sha256": "98dae87b589cdab4abe10ff47e03a4f7e2229944e981196080b04bc48fa9365d"
+  },
+  {
+   "file": "ldem_64/ldem_64.img.part02",
+   "index": 2,
+   "byte_offset": 176947200,
+   "byte_length": 88473600,
+   "sha256": "d4a6071561a936ddfa6d7a9b83108157ba2269884d41f5dcf2be43748d02251c"
+  },
+  {
+   "file": "ldem_64/ldem_64.img.part03",
+   "index": 3,
+   "byte_offset": 265420800,
+   "byte_length": 88473600,
+   "sha256": "9c0117689d5e2984370452b137cf54db26b26281b5b667e917a6730a27059912"
+  },
+  {
+   "file": "ldem_64/ldem_64.img.part04",
+   "index": 4,
+   "byte_offset": 353894400,
+   "byte_length": 88473600,
+   "sha256": "1e0f495697d89b6c547bb0e7afeddf3248e06cc655ec17a89036d0536784dcf7"
+  }
+ ],
+ "tiles": [
+  {
+   "file": "relief-far.bin",
+   "sha256": "9406ce156c2bacebe37b50be3b5f5550829c9483d91d07cdc84688f52f71fe3d",
+   "width": 513,
+   "height": 513,
+   "x0": -60000,
+   "z0": -60000,
+   "step": 234.375,
+   "min": -3764.43,
+   "max": 447.67,
+   "zRef": -1658.4,
+   "scale": 0.2,
+   "edge": 1000,
+   "source": "https://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/LDEM_64.IMG",
+   "label": "DERIVED",
+   "confidence": "medium",
+   "product": "LDEM_64"
+  }
+ ],
+ "projection": "Azimuthal equidistant · east, south in metres from LM · lunar mean Earth frame · 1,737,400 m sphere",
+ "resolution": "Bilinear from 64 samples per degree (474 m at equator). Local grid spacing 234.375 m, quantized to 0.2 m. Resampling adds no detail."
+}
