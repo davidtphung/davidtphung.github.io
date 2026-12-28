@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1985962,
-    "sha256": "95785bda2b67a39081ca0f61ed04ac1c732261ffbabab80674b4fb13e6b586f6"
+    "bytes": 1441269,
+    "sha256": "45374a1c1a24747361f5d3c16ed0ce545a18a35e0b532341408dce083eb218f9"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4566,6 +4566,17 @@
           "path": "movie-clocks-0.4483eb7c66e49899d97d.bin",
           "length": 1516805,
           "sha256": "4483eb7c66e49899d97d852d0e2209c49c51d28590ff7daf9603ea0139873d2c"
+        }
+      ]
+    },
+    "grip-tables": {
+      "bytes": 9849,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "grip-tables-0.0647920e6b1f15b6ef3c.bin",
+          "length": 9849,
+          "sha256": "0647920e6b1f15b6ef3c9e46e81ce946ef122062cbaf953e7b971d615afaa7ed"
         }
       ]
     },
