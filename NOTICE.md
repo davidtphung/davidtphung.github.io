@@ -760,7 +760,7 @@ See [HCP open access terms](https://www.humanconnectome.org/study/hcp-young-adul
 
 **Allen Institute, 2017.** C. Edelson and J. Miller. [Fetal Human Brain Atlas expression data, fetdata](https://github.com/AllenInstitute/fetdata/tree/0f2b6c45b6de9d862106ca9b54ac9bc443e415aa) and [BrainSpan expression data, brspdata](https://github.com/AllenInstitute/brspdata/tree/1f0df525b6339f6c5cfb31ef123b5ea30cb8a91d), each package version 0.0.0.9000, GNU GPL version 2. [Original project](https://www.brainspan.org/). [Contributing reference on developmental transcriptomics](https://doi.org/10.1038/nature10523). [Prenatal atlas reference](https://doi.org/10.1038/nature13185).
 
-Brainweave, NLT143 RESEARCH, 2026-12-28. We grouped normalized numerical profiles by age or tissue, calculated means, dispersion and coverage, compared directions across assays, encoded separate compressed matrices, and preserved gaps. We did not publish subject identifiers, individual-level tables, diagnoses or personal histories. The data adapters and adaptations of the two Allen package tables are distributed under **GNU GPL version 2**, without warranty. The growth browser has a download of the corresponding adapter source, build instructions, full license, exact upstream open-source file URLs and input checksums. The source registry gives versions and limits. This notice does not relicense independent materials in the collection.
+Brainweave, NLT143 RESEARCH, 2026-12-28. We grouped normalized numerical profiles by age or tissue, calculated means, dispersion and coverage, compared directions across assays, checked those directions after leaving out each shared age, estimated the agreement and coverage of a selective prediction rule, encoded separate compressed matrices, and preserved gaps. We did not publish subject identifiers, individual-level tables, diagnoses or personal histories. The data adapters and adaptations of the two Allen package tables are distributed under **GNU GPL version 2**, without warranty. The growth browser has a download of the corresponding adapter source, build instructions, full license, exact upstream open-source file URLs and input checksums. The source registry gives versions and limits. This notice does not relicense independent materials in the collection.
 
 **UTHealth-Data-Science, 2023.** [BICAN Specimen Portal Metadata](https://github.com/UTHealth-Data-Science/bican_specimen_portal_metadata/tree/3342433b542442f56813fae38f6df986531271ed), GQGroup at UTHealth and BICAN collaborators. NIH U24MH130988. MIT. We selected the Developmental Human Brain Atlas namespace, joined the two vocabulary lists by ID and retained unambiguous, case-sensitive code matches. Preserve the MIT notice.
 
@@ -1129,6 +1129,30 @@ proprietary programs.  If your program is a subroutine library, you may
 consider it more useful to permit linking proprietary applications with the
 library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.
+```
+
+## CRL-2025 · Group fetal MRI and segmentations
+
+```text
+# CRL fetal brain atlas · research and education
+
+**NLT143 RESEARCH** · 2026-12-28 UTC · Human · Population templates, gestational weeks 21–37
+
+## Source and rights
+
+Computational Radiology Laboratory, Boston Children's Hospital, Gholipour and colleagues. [CRL-2025 T2W Atlas, Harvard Dataverse](https://doi.org/10.7910/DVN/QOO75G). Available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The accompanying data README explicitly licenses these files under CC BY 4.0, requests the deposit DOI and the following two works and identifies the reconstruction method.
+
+- Bagheri M, Velasco-Annis C, Wang J, Faghihpirayesh R, Khan S, Calixto C, Jaimes C, Vasung L, Ouaalam A, Afacan O, Warfield SK (2025). [An MRI Atlas of the Human Fetal Brain. Reference and Segmentation Tools for Fetal Brain MRI Analysis](https://arxiv.org/abs/2508.15034). arXiv 2508.15034.
+- Gholipour A, Rollins CK, Velasco-Annis C et al. (2017). [A normative spatiotemporal MRI atlas of the fetal brain for automatic segmentation and analysis of early brain growth](https://doi.org/10.1038/s41598-017-00525-w). Scientific Reports 7, 476.
+- Schuh et al. (2018). [Unbiased construction of a temporally consistent morphological atlas of neonatal brain development](https://doi.org/10.1101/251512). bioRxiv. MIRTK construct-atlas.
+
+Access used the [pinned public mirror](https://github.com/embryogenesis/crl-2025-fetal-brain-atlas/tree/245700363c524044a40e6aaf527c85e4e609f2ef). See the [source authors' README](https://raw.githubusercontent.com/embryogenesis/crl-2025-fetal-brain-atlas/245700363c524044a40e6aaf527c85e4e609f2ef/data/README.txt) and [manifest](https://raw.githubusercontent.com/embryogenesis/crl-2025-fetal-brain-atlas/245700363c524044a40e6aaf527c85e4e609f2ef/MANIFEST.json). Direct Dataverse API access was unavailable in the build environment. The source files name 194 reconstructed images. The mirror reports 159 contributors. Per-week participant counts and individual trajectories are unknown.
+
+## Changes and limitations
+
+Brainweave uses the supplied weekly T2-weighted templates and discrete segmentation volumes. Visualization, coordinate conversions, label summaries and comparisons are adaptations by NLT143 RESEARCH. All weekly templates are MODELED from group scans. Their voxel dimensions describe sampling. The maps do not measure individual growth, cellular events, brain function, disease or outcomes. No patient scans, service for individual inputs or cross-atlas registration are included.
+
+These materials are supplied for research, without warranty. The original authors, distributors and Brainweave make no guarantees as to accuracy or usefulness and accept no liability for results, damages or derivative use to the extent allowed by law. There is no endorsement and no medical or diagnostic use.
 ```
 
 ## H01 · 104 segments and sampled cutouts

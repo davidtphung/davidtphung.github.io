@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1386856,
-    "sha256": "efdf03cd050b4a314676871367a39c43c126355163d255a664d9fdcfc9ef0642"
+    "bytes": 1507300,
+    "sha256": "5c8710916df8cd716d821d7bdd91221bb950a0095d8fbbd0fd463cd5af17b3c1"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -2507,14 +2507,927 @@
         }
       ]
     },
-    "growth-source": {
-      "bytes": 48137,
+    "growth-removals": {
+      "bytes": 264590,
       "gzip": false,
       "parts": [
         {
-          "path": "growth-source-0.b0f0e7e1e9d130b9769c.bin",
-          "length": 48137,
-          "sha256": "b0f0e7e1e9d130b9769cac31723dfc7fc310722971a8a3a6a9c027f2515ab6fb"
+          "path": "growth-removals-0.c3c162d0cd049da6b600.bin",
+          "length": 264590,
+          "sha256": "c3c162d0cd049da6b600fcd92cd9f8995ed32175ae9d64a10ea98ec2510dd051"
+        }
+      ]
+    },
+    "growth-source": {
+      "bytes": 661682,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "growth-source-0.ce9b630063820c846d5e.bin",
+          "length": 661682,
+          "sha256": "ce9b630063820c846d5e09e722223f0f186113d46c09cf8a90ccf4dbb5f34bf2"
+        }
+      ]
+    },
+    "prenatal-meta": {
+      "bytes": 171850,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-meta-0.80475124d2f0417b1728.bin",
+          "length": 171850,
+          "sha256": "80475124d2f0417b1728ec3106231173db93bd4fd7c2d308e8fe633435d1318f"
+        }
+      ]
+    },
+    "prenatal-forecast": {
+      "bytes": 95028,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-forecast-0.cbfb9f9f45ec5d256340.bin",
+          "length": 95028,
+          "sha256": "cbfb9f9f45ec5d25634054040a88cbd98d5edbfa235db014d86ab26421b1e3fc"
+        }
+      ]
+    },
+    "prenatal-mesh21": {
+      "bytes": 224771,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh21-0.ebffce062fb12dfa3b3a.bin",
+          "length": 224771,
+          "sha256": "ebffce062fb12dfa3b3a0af9ee9b4d0552d934f93ab933cafe30cf90ea662bc1"
+        }
+      ]
+    },
+    "prenatal-week21-atlas": {
+      "bytes": 573206,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week21-atlas-0.4cfa36744b2e6b9be21a.bin",
+          "length": 573206,
+          "sha256": "4cfa36744b2e6b9be21a2a899472428235a6e4043c4f65a56ca2590ae6f599d7"
+        }
+      ]
+    },
+    "prenatal-week21-regional": {
+      "bytes": 60857,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week21-regional-0.7b05daee1abd92380470.bin",
+          "length": 60857,
+          "sha256": "7b05daee1abd92380470b0845f4a78e99adbfdff82697e70c228ec66fcf4b906"
+        }
+      ]
+    },
+    "prenatal-week21-tissue": {
+      "bytes": 39600,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week21-tissue-0.e97beac0fe3e0a2bae3d.bin",
+          "length": 39600,
+          "sha256": "e97beac0fe3e0a2bae3d314b007daeabd345244b46838c5ec9dacaaf45287502"
+        }
+      ]
+    },
+    "prenatal-week21-tissueWMZ": {
+      "bytes": 41119,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week21-tissueWMZ-0.820e0006993a51788725.bin",
+          "length": 41119,
+          "sha256": "820e0006993a51788725fdd22477e8f66d898f93d75255ef58b712d4ceb71a46"
+        }
+      ]
+    },
+    "prenatal-mesh22": {
+      "bytes": 259526,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh22-0.dd35e2246ba4a12259dd.bin",
+          "length": 259526,
+          "sha256": "dd35e2246ba4a12259dd2f7fed61b3aa85fa0dbd4f369b2e47d5709e5c394715"
+        }
+      ]
+    },
+    "prenatal-week22-atlas": {
+      "bytes": 675662,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week22-atlas-0.506d9cd61a3d5ee81628.bin",
+          "length": 675662,
+          "sha256": "506d9cd61a3d5ee816283ae87945b4d466171e4e1ee50ba0a11fd2c7a6291ad1"
+        }
+      ]
+    },
+    "prenatal-week22-regional": {
+      "bytes": 67828,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week22-regional-0.697a03f5b6033e838be8.bin",
+          "length": 67828,
+          "sha256": "697a03f5b6033e838be8ad48369bafdd47da91df2d487cfa90f52065d8802000"
+        }
+      ]
+    },
+    "prenatal-week22-tissue": {
+      "bytes": 43301,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week22-tissue-0.dbcf9a93669a4942f995.bin",
+          "length": 43301,
+          "sha256": "dbcf9a93669a4942f995d9e2e20ad68c4d5e995cbfa489ced7d06186cb3aecac"
+        }
+      ]
+    },
+    "prenatal-week22-tissueWMZ": {
+      "bytes": 45304,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week22-tissueWMZ-0.863309e3b2b54a894d50.bin",
+          "length": 45304,
+          "sha256": "863309e3b2b54a894d50e73d06ae6447fa5ed8a0ed86cbb8eb58d9b7c55fee30"
+        }
+      ]
+    },
+    "prenatal-mesh23": {
+      "bytes": 290604,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh23-0.e06bda8c5dc888699817.bin",
+          "length": 290604,
+          "sha256": "e06bda8c5dc888699817188fab96da0e92e9a22c24e8f923494d74952d860bd6"
+        }
+      ]
+    },
+    "prenatal-week23-atlas": {
+      "bytes": 770384,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week23-atlas-0.600c622e0f57033f0a0f.bin",
+          "length": 770384,
+          "sha256": "600c622e0f57033f0a0f54da84e2389ff16491d137526565ea1cea9dbac7c6b5"
+        }
+      ]
+    },
+    "prenatal-week23-regional": {
+      "bytes": 73022,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week23-regional-0.cf8b42cc6f4664060c15.bin",
+          "length": 73022,
+          "sha256": "cf8b42cc6f4664060c15825847f059c232db2308ba13fbaf6107816534d7a790"
+        }
+      ]
+    },
+    "prenatal-week23-tissue": {
+      "bytes": 47369,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week23-tissue-0.a60cd0dd32f8975feb85.bin",
+          "length": 47369,
+          "sha256": "a60cd0dd32f8975feb854fb0baf84aca88fac52bf0b3c10592e986907c3a42b2"
+        }
+      ]
+    },
+    "prenatal-week23-tissueWMZ": {
+      "bytes": 49891,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week23-tissueWMZ-0.2176b9e8c793af40fec5.bin",
+          "length": 49891,
+          "sha256": "2176b9e8c793af40fec50a63806ae7e932fb271cd8ebf4833984feb13b55135c"
+        }
+      ]
+    },
+    "prenatal-mesh24": {
+      "bytes": 348936,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh24-0.9ffed12e62e9dcac414e.bin",
+          "length": 348936,
+          "sha256": "9ffed12e62e9dcac414e3e0036957bab0bb4704b252f6ac0451ec45145faf64a"
+        }
+      ]
+    },
+    "prenatal-week24-atlas": {
+      "bytes": 932854,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week24-atlas-0.83c0800bcbf9b2402bcb.bin",
+          "length": 932854,
+          "sha256": "83c0800bcbf9b2402bcbd829fe40c74f10a7c89355e1a37f02ae042dda14a1bd"
+        }
+      ]
+    },
+    "prenatal-week24-regional": {
+      "bytes": 80599,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week24-regional-0.a40a70a7b153147ee80e.bin",
+          "length": 80599,
+          "sha256": "a40a70a7b153147ee80e860e68059a662aa1e16bc17999e868343d745986b2c9"
+        }
+      ]
+    },
+    "prenatal-week24-tissue": {
+      "bytes": 53334,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week24-tissue-0.d5a2f67dd206b0b04021.bin",
+          "length": 53334,
+          "sha256": "d5a2f67dd206b0b04021dd873d99c2936ab6ab120619638dd9d3ce5b5874b1bd"
+        }
+      ]
+    },
+    "prenatal-week24-tissueWMZ": {
+      "bytes": 56448,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week24-tissueWMZ-0.0056c29aca95166f307a.bin",
+          "length": 56448,
+          "sha256": "0056c29aca95166f307af840ac26cbabdcb0f54ccdfdd10ab09f2a2a3caf531c"
+        }
+      ]
+    },
+    "prenatal-mesh25": {
+      "bytes": 387062,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh25-0.373b0d6807a94d3e9dca.bin",
+          "length": 387062,
+          "sha256": "373b0d6807a94d3e9dca722914a8321964fde0d5bbb6b8394a9588a5c44259ec"
+        }
+      ]
+    },
+    "prenatal-week25-atlas": {
+      "bytes": 1078585,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week25-atlas-0.e80fc26893a19d62d8b3.bin",
+          "length": 1078585,
+          "sha256": "e80fc26893a19d62d8b3d85953a9ab40fa5e52741dea4b4d98553dd3681af765"
+        }
+      ]
+    },
+    "prenatal-week25-regional": {
+      "bytes": 87405,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week25-regional-0.f0b693c17da85f90c851.bin",
+          "length": 87405,
+          "sha256": "f0b693c17da85f90c851acdbdaa579423f893ea91e77f37e31dc458c3299a9ea"
+        }
+      ]
+    },
+    "prenatal-week25-tissue": {
+      "bytes": 58924,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week25-tissue-0.6765edc668682c374858.bin",
+          "length": 58924,
+          "sha256": "6765edc668682c374858ce5314ff7fbe93e01e1d974aff3025195c5db539c05b"
+        }
+      ]
+    },
+    "prenatal-week25-tissueWMZ": {
+      "bytes": 62459,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week25-tissueWMZ-0.efc90e7089d5d9596a36.bin",
+          "length": 62459,
+          "sha256": "efc90e7089d5d9596a36ed1c0b33d2e4dd857cb2019c276e798c60bc74133fc7"
+        }
+      ]
+    },
+    "prenatal-mesh26": {
+      "bytes": 447664,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh26-0.8db536ca7f0d82fa5c70.bin",
+          "length": 447664,
+          "sha256": "8db536ca7f0d82fa5c704e3dc9254c4abe38a557cf8a870362252375e3d044b7"
+        }
+      ]
+    },
+    "prenatal-week26-atlas": {
+      "bytes": 1246425,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week26-atlas-0.d68c36312d63b8adb7e4.bin",
+          "length": 1246425,
+          "sha256": "d68c36312d63b8adb7e44a02c17f7780e5d0018e9433e1554aec871e6e4c4b21"
+        }
+      ]
+    },
+    "prenatal-week26-regional": {
+      "bytes": 95583,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week26-regional-0.2a4cb4940f4a889cd598.bin",
+          "length": 95583,
+          "sha256": "2a4cb4940f4a889cd598fc9adf4ea4ca74213d4a503f396c9b480f773a72754d"
+        }
+      ]
+    },
+    "prenatal-week26-tissue": {
+      "bytes": 65255,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week26-tissue-0.c892b9d6a6d5d0dc24bd.bin",
+          "length": 65255,
+          "sha256": "c892b9d6a6d5d0dc24bd31f08633eaddd3a6db1fdcbab5a25936de141060ea6b"
+        }
+      ]
+    },
+    "prenatal-week26-tissueWMZ": {
+      "bytes": 68871,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week26-tissueWMZ-0.88d609b8995702dd0595.bin",
+          "length": 68871,
+          "sha256": "88d609b8995702dd0595162132b525cd910b4a9d4bb3acdd5bf6ae09ac71e09d"
+        }
+      ]
+    },
+    "prenatal-mesh27": {
+      "bytes": 495883,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh27-0.0eb3db803026455f2feb.bin",
+          "length": 495883,
+          "sha256": "0eb3db803026455f2feb079edda1ef2c72bd8491a453ab5e77c2560de1510811"
+        }
+      ]
+    },
+    "prenatal-week27-atlas": {
+      "bytes": 1403357,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week27-atlas-0.95ef7baee3130f8941b8.bin",
+          "length": 1403357,
+          "sha256": "95ef7baee3130f8941b8ba7ffd89000e565c43f1e718a795c8fddd82cb9f6192"
+        }
+      ]
+    },
+    "prenatal-week27-regional": {
+      "bytes": 101706,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week27-regional-0.ce7b3f603adbe86af9aa.bin",
+          "length": 101706,
+          "sha256": "ce7b3f603adbe86af9aa52d54f34795a84432d7864dc7b5770a19566bd0075f9"
+        }
+      ]
+    },
+    "prenatal-week27-tissue": {
+      "bytes": 70686,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week27-tissue-0.c96bf0dd7acb8d96833e.bin",
+          "length": 70686,
+          "sha256": "c96bf0dd7acb8d96833ed93914674a7a3c8b50b75036900e90e3b1632d0108ef"
+        }
+      ]
+    },
+    "prenatal-week27-tissueWMZ": {
+      "bytes": 74392,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week27-tissueWMZ-0.729f842261ce5ccdffe4.bin",
+          "length": 74392,
+          "sha256": "729f842261ce5ccdffe4a768129a23c52cc49069dfb8db1d691edd815b8be9a9"
+        }
+      ]
+    },
+    "prenatal-mesh28": {
+      "bytes": 562954,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh28-0.bf65a5a5d47dd93d7d5e.bin",
+          "length": 562954,
+          "sha256": "bf65a5a5d47dd93d7d5e1d6768600764a68de166dbe117f875bbc42d73a7c6e4"
+        }
+      ]
+    },
+    "prenatal-week28-atlas": {
+      "bytes": 1615884,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week28-atlas-0.9af62b7410104e464134.bin",
+          "length": 1615884,
+          "sha256": "9af62b7410104e464134333bb7a69a84467ae1143285236e1dd611c234b26c40"
+        }
+      ]
+    },
+    "prenatal-week28-regional": {
+      "bytes": 110891,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week28-regional-0.d87ccdb2c5aff3a2fafc.bin",
+          "length": 110891,
+          "sha256": "d87ccdb2c5aff3a2fafc3a74a0925528443d7dc9780e4258e2697fc5f3e29e53"
+        }
+      ]
+    },
+    "prenatal-week28-tissue": {
+      "bytes": 78087,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week28-tissue-0.fd8ff403dd40a94d2112.bin",
+          "length": 78087,
+          "sha256": "fd8ff403dd40a94d21129f57d00b9356c89841bef9bbc5e5be2d2ed8dddda755"
+        }
+      ]
+    },
+    "prenatal-week28-tissueWMZ": {
+      "bytes": 82481,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week28-tissueWMZ-0.954548d6754ca2ba5ed3.bin",
+          "length": 82481,
+          "sha256": "954548d6754ca2ba5ed3891abfd014ddf0588c630d511543bd7efd104539c031"
+        }
+      ]
+    },
+    "prenatal-mesh29": {
+      "bytes": 633552,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh29-0.3b95be754bd0f903fc00.bin",
+          "length": 633552,
+          "sha256": "3b95be754bd0f903fc00a1a63df2b7b9165d5e9bceeb370b1a8538a30804ff36"
+        }
+      ]
+    },
+    "prenatal-week29-atlas": {
+      "bytes": 1771075,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week29-atlas-0.c881986908e3902f8d66.bin",
+          "length": 1771075,
+          "sha256": "c881986908e3902f8d6687768d97dd7fc9365276cfedbe727f1acfd522af2bcf"
+        }
+      ]
+    },
+    "prenatal-week29-regional": {
+      "bytes": 117441,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week29-regional-0.897845c97d428c143e76.bin",
+          "length": 117441,
+          "sha256": "897845c97d428c143e767ec8e79017aa742b35a79f9dfd63f03999e4a001110b"
+        }
+      ]
+    },
+    "prenatal-week29-tissue": {
+      "bytes": 84710,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week29-tissue-0.6620edab6639623b3043.bin",
+          "length": 84710,
+          "sha256": "6620edab6639623b30439e2caa8f37a814aa8c165e56067e21d3f70cef509052"
+        }
+      ]
+    },
+    "prenatal-week29-tissueWMZ": {
+      "bytes": 89502,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week29-tissueWMZ-0.1330de6a761167abe537.bin",
+          "length": 89502,
+          "sha256": "1330de6a761167abe537390b42bf6d32fecccf0861b6f5350c31984b8708c3bd"
+        }
+      ]
+    },
+    "prenatal-mesh30": {
+      "bytes": 680888,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh30-0.404952fc5893305de257.bin",
+          "length": 680888,
+          "sha256": "404952fc5893305de257027ac0e31408410248cbd539ba356938189fc2392627"
+        }
+      ]
+    },
+    "prenatal-week30-atlas": {
+      "bytes": 1864792,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week30-atlas-0.4dce4149ff2fec82b82b.bin",
+          "length": 1864792,
+          "sha256": "4dce4149ff2fec82b82b141294c0cc6d3e68160ffc4b9f33fd15e5432e47ad6e"
+        }
+      ]
+    },
+    "prenatal-week30-regional": {
+      "bytes": 121804,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week30-regional-0.063a0e0040e4fe3901c0.bin",
+          "length": 121804,
+          "sha256": "063a0e0040e4fe3901c0238dc0b3fc7bd13671f266ead3435a2b32bef52294e5"
+        }
+      ]
+    },
+    "prenatal-week30-tissue": {
+      "bytes": 88899,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week30-tissue-0.27dc8f3fce2df93fe0fe.bin",
+          "length": 88899,
+          "sha256": "27dc8f3fce2df93fe0fe81063294c181ddd70ec642b41d5aacce69a3117af56d"
+        }
+      ]
+    },
+    "prenatal-week30-tissueWMZ": {
+      "bytes": 94124,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week30-tissueWMZ-0.5c15d9d723a2ae95e78c.bin",
+          "length": 94124,
+          "sha256": "5c15d9d723a2ae95e78c9d6658b3ec68cb4ba7d952a1a9ee62136dcb08123846"
+        }
+      ]
+    },
+    "prenatal-mesh31": {
+      "bytes": 781366,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh31-0.db8e78dbd4c70c6cc7f3.bin",
+          "length": 781366,
+          "sha256": "db8e78dbd4c70c6cc7f31f26f4da4e43d569e848116f745cb855d34d53b56c73"
+        }
+      ]
+    },
+    "prenatal-week31-atlas": {
+      "bytes": 2072700,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week31-atlas-0.f39cef884ed42aa42794.bin",
+          "length": 2072700,
+          "sha256": "f39cef884ed42aa42794bba1e73c0a4a8b65d62d747c0d8f0fe000d279e11e4c"
+        }
+      ]
+    },
+    "prenatal-week31-regional": {
+      "bytes": 130853,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week31-regional-0.0e541ed143a6be34729f.bin",
+          "length": 130853,
+          "sha256": "0e541ed143a6be34729f07c3630dde5346305ff656bc8f38bef9e0daac66d8b5"
+        }
+      ]
+    },
+    "prenatal-week31-tissue": {
+      "bytes": 97688,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week31-tissue-0.ff1f70f1a62093e8fbaf.bin",
+          "length": 97688,
+          "sha256": "ff1f70f1a62093e8fbafee0c84c44f28966a4e6256a10258c188930ee37477f1"
+        }
+      ]
+    },
+    "prenatal-week31-tissueWMZ": {
+      "bytes": 103979,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week31-tissueWMZ-0.4f9425eb9615403c72be.bin",
+          "length": 103979,
+          "sha256": "4f9425eb9615403c72becdae29a945cd90a99e178a16626d04304ee363af3ddd"
+        }
+      ]
+    },
+    "prenatal-mesh32": {
+      "bytes": 851592,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh32-0.fd60794e1e69b01ed3e0.bin",
+          "length": 851592,
+          "sha256": "fd60794e1e69b01ed3e0b336127ce10bdf1bf19886d962cdbfa4cf785ec7d56a"
+        }
+      ]
+    },
+    "prenatal-week32-atlas": {
+      "bytes": 2227935,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week32-atlas-0.66e3abc46307b97e2d49.bin",
+          "length": 2227935,
+          "sha256": "66e3abc46307b97e2d49fd310961a39fcfd1554f28e3cd4fc883aab2763a3451"
+        }
+      ]
+    },
+    "prenatal-week32-regional": {
+      "bytes": 138212,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week32-regional-0.261d810de82c8a6add9c.bin",
+          "length": 138212,
+          "sha256": "261d810de82c8a6add9c28821aa61b1a56e234fb565913f71dd9f3fccf486dcd"
+        }
+      ]
+    },
+    "prenatal-week32-tissue": {
+      "bytes": 104402,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week32-tissue-0.7967f25dbbd0b860da1f.bin",
+          "length": 104402,
+          "sha256": "7967f25dbbd0b860da1fce4ab5e4916cdfa0dfd35933465d81e11a41893cbbde"
+        }
+      ]
+    },
+    "prenatal-week32-tissueWMZ": {
+      "bytes": 111194,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week32-tissueWMZ-0.a5ed6b87a1911bf2bd8e.bin",
+          "length": 111194,
+          "sha256": "a5ed6b87a1911bf2bd8ea1ed2cf33dab482f7fd28eeef20c83ef93afc53bd410"
+        }
+      ]
+    },
+    "prenatal-mesh33": {
+      "bytes": 931952,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh33-0.6df4460ebf224ce69d19.bin",
+          "length": 931952,
+          "sha256": "6df4460ebf224ce69d190b6231aa8e06b556043fbb256d75b4056528786f7ad9"
+        }
+      ]
+    },
+    "prenatal-week33-atlas": {
+      "bytes": 2393535,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week33-atlas-0.dafdb0242f7a1ba353a8.bin",
+          "length": 2393535,
+          "sha256": "dafdb0242f7a1ba353a869322fd730dc91e1f9c7ecf9c218c8a7ba17adc29a8a"
+        }
+      ]
+    },
+    "prenatal-week33-regional": {
+      "bytes": 146487,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week33-regional-0.443dae1eb266cca9dfcf.bin",
+          "length": 146487,
+          "sha256": "443dae1eb266cca9dfcf6b6ae0c6ee9036ff2987ec8e0dfca05963d8ea14431a"
+        }
+      ]
+    },
+    "prenatal-week33-tissue": {
+      "bytes": 110335,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week33-tissue-0.a1d7896818ce00bae869.bin",
+          "length": 110335,
+          "sha256": "a1d7896818ce00bae8697df59043ff6dfe13cdb5d9db4ecbc67fbf5b5f9c170b"
+        }
+      ]
+    },
+    "prenatal-mesh34": {
+      "bytes": 1016074,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh34-0.c35598c7af450653d0ec.bin",
+          "length": 1016074,
+          "sha256": "c35598c7af450653d0ec9cfddc0c3d98d13f90182ccf4edd8b8b02ff510663b6"
+        }
+      ]
+    },
+    "prenatal-week34-atlas": {
+      "bytes": 2551293,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week34-atlas-0.99eb8f03ecba82bcdfe1.bin",
+          "length": 2551293,
+          "sha256": "99eb8f03ecba82bcdfe144003d7e15b321cdd742cbe4271497f1f64598ffad22"
+        }
+      ]
+    },
+    "prenatal-week34-regional": {
+      "bytes": 153785,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week34-regional-0.c19ac6413e96a1166507.bin",
+          "length": 153785,
+          "sha256": "c19ac6413e96a1166507ae43aa59e01a51adc575b35ffc6e36cd427c8d29a8d3"
+        }
+      ]
+    },
+    "prenatal-week34-tissue": {
+      "bytes": 119410,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week34-tissue-0.27fd6a48692b86bf1ce7.bin",
+          "length": 119410,
+          "sha256": "27fd6a48692b86bf1ce73c990762723fd6c8b5cb720464eaeb8e0e23dde3b257"
+        }
+      ]
+    },
+    "prenatal-mesh35": {
+      "bytes": 1074347,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh35-0.f41f8e1225c0a7b51e75.bin",
+          "length": 1074347,
+          "sha256": "f41f8e1225c0a7b51e75d685aea8b56373feafa6be93ef16939723c23bb532cd"
+        }
+      ]
+    },
+    "prenatal-week35-atlas": {
+      "bytes": 2713799,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week35-atlas-0.5568c669c3b50c8a63f1.bin",
+          "length": 2713799,
+          "sha256": "5568c669c3b50c8a63f1346bf1dcdd22392918c9b47c14620b63cd319b7414b8"
+        }
+      ]
+    },
+    "prenatal-week35-regional": {
+      "bytes": 160121,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week35-regional-0.e3947693196968aee9da.bin",
+          "length": 160121,
+          "sha256": "e3947693196968aee9da16c4e9f40fb52c7d2659ace4f3badc2f1b05b2ad7b6d"
+        }
+      ]
+    },
+    "prenatal-week35-tissue": {
+      "bytes": 127676,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week35-tissue-0.fa7793710f2f8dbc2b51.bin",
+          "length": 127676,
+          "sha256": "fa7793710f2f8dbc2b5163bb6a991e6488c2fd06e8bed6d2c0b776ce1b777de8"
+        }
+      ]
+    },
+    "prenatal-mesh36": {
+      "bytes": 1156485,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh36-0.d5fe9802e62c617f273c.bin",
+          "length": 1156485,
+          "sha256": "d5fe9802e62c617f273cbb0f4a8ccb9203c4d9c75352909c8556ce44da29b774"
+        }
+      ]
+    },
+    "prenatal-week36-atlas": {
+      "bytes": 2836346,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week36-atlas-0.d5e8fdd281ec2be365d8.bin",
+          "length": 2836346,
+          "sha256": "d5e8fdd281ec2be365d8e9f0388ad1f85a8233444c05a5b040f050be1bcdcf16"
+        }
+      ]
+    },
+    "prenatal-week36-regional": {
+      "bytes": 165063,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week36-regional-0.ecb5fe65d0c696ce65d7.bin",
+          "length": 165063,
+          "sha256": "ecb5fe65d0c696ce65d7bf3289016c218e3078f7296f5c241d69ec8c988f086d"
+        }
+      ]
+    },
+    "prenatal-week36-tissue": {
+      "bytes": 131845,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week36-tissue-0.02ee4f07483b041e501e.bin",
+          "length": 131845,
+          "sha256": "02ee4f07483b041e501eda3a1ea0dd55f60fa20ddb0240c66998ec12192e5290"
+        }
+      ]
+    },
+    "prenatal-mesh37": {
+      "bytes": 1193775,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-mesh37-0.ba0f5c1688a6a74b46ff.bin",
+          "length": 1193775,
+          "sha256": "ba0f5c1688a6a74b46fffcd813702687d64485da513de1f635a9977b59d70636"
+        }
+      ]
+    },
+    "prenatal-week37-atlas": {
+      "bytes": 2921101,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week37-atlas-0.17277c54832d1bb2eedc.bin",
+          "length": 2921101,
+          "sha256": "17277c54832d1bb2eedc9445b502261dd074567b054a1f660254904f56a55581"
+        }
+      ]
+    },
+    "prenatal-week37-regional": {
+      "bytes": 170307,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week37-regional-0.f203531a687502967d7c.bin",
+          "length": 170307,
+          "sha256": "f203531a687502967d7cd1ad4beca0e62807efeecadfc7492fa1d2480525ebfb"
+        }
+      ]
+    },
+    "prenatal-week37-tissue": {
+      "bytes": 138638,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "prenatal-week37-tissue-0.d62d7bbf17641388237f.bin",
+          "length": 138638,
+          "sha256": "d62d7bbf17641388237fce6e5786439cad51fcc29f48c7c727683d6c7fc58667"
         }
       ]
     },
