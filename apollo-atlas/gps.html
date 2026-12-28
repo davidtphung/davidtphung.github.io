@@ -11,16 +11,17 @@
 <meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
 <link rel="icon" href="./mark.svg">
 <link rel="apple-touch-icon" href="./touch.png">
-  <script type="module" crossorigin src="./assets/gps-CwvebE7r.js"></script>
+  <script type="module" crossorigin src="./assets/gps-Ch0JlKiQ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-CJ2PEeVQ.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
   <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-replay-CPx5bgiz.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-DyZkHy7j.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracks-BEqP72Ve.js">
-  <link rel="stylesheet" crossorigin href="./assets/gps-BTrxRT1m.css">
+  <link rel="modulepreload" crossorigin href="./assets/world-replay-BmWnCW4O.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-BOOmrVTa.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracks-y-OLG8E3.js">
+  <link rel="modulepreload" crossorigin href="./assets/gps-model-Bx3IVlD1.js">
+  <link rel="stylesheet" crossorigin href="./assets/gps-Cfu67Qp2.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
 </head>
 <body>
@@ -65,7 +66,7 @@
    <div class="stats"><div><strong id="distance"></strong><small>Route length</small></div><div><strong id="duration"></strong><small>Track duration</small></div></div>
    <div class="sectionHead"><h2>Route</h2><button id="camera"><i data-i="camera"></i><span>Photos</span></button></div>
    <div id="stops" aria-label="Route stops"></div>
-   <div class="railFoot"><a class="walk" id="walk"><i data-i="box"></i>Explore in 3D<i data-i="forward"></i></a></div>
+   <div class="railFoot"><a class="walk" id="toGround"><i data-i="walker"></i>Ground view</a><a class="walk" id="walk" title="Full 3D mission"><i data-i="box"></i>World</a></div>
   </div>
  </aside>
  <div id="mapTools" aria-label="Map controls">
@@ -97,7 +98,7 @@
     <div><button id="prev" aria-label="Previous stop"><i data-i="prev"></i></button><button id="next" aria-label="Next stop"><i data-i="next"></i></button></div>
    </div>
   </div>
-  <div class="compactRow"><div id="mobileEvas" role="group" aria-label="Choose EVA"></div><button id="mobileCrew"></button><a id="mobile3d"><i data-i="box"></i>3D</a></div>
+  <div class="compactRow"><div id="mobileEvas" role="group" aria-label="Choose EVA"></div><button id="mobileCrew"></button><a id="mobile3d" title="Ground view with elevation"><i data-i="walker"></i>Ground</a></div>
  </section>
  <div id="detail" hidden></div>
  <div id="notice" role="status"></div>
