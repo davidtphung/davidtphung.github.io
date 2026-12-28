@@ -1321,6 +1321,18 @@ Both NEMAR releases specify [Creative Commons Attribution 4.0 International](htt
 Brainweave extracted de-identified event tables, electrode order, relative numeric marker pairs and selected technical metadata. It removed header and clock fields, compared the clocks, indexed trials, computed label-only controls and drew the charts. No voltage bytes, subject tables, absolute dates, external audio, compositions, messages or images from these studies are included. No association between samples across studies. Research only.
 ```
 
+## Ledger · optical metadata
+
+```text
+# InterGenSynchrony · public technical sidecars
+
+Moffat, R., & Cross, E. S. (2026). InterGenSynchrony Dataset [Data set]. OpenNeuro. https://openneuro.org/datasets/ds008192 · Version 1.0.5 · https://doi.org/10.18112/openneuro.ds008192.v1.0.5 · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) in the release README and dataset description. [Git snapshot](https://github.com/OpenNeuroDatasets/ds008192/tree/70d0eef317cc14ae31eb3a94fbd050c02a44308f). The cited ethics reference is ETH Zurich 2024-N-265. This edition makes no assertion about consent beyond the published release.
+
+Brainweave read selected released channel, optode and event tables, documentation and pointer text. Human, 122 participants in 61 pairs. Public file digests can identify a release record. Local letters and ordinals keep the interface simple and do not confer anonymity. No linkage to identities, demographics, personal responses, or other studies. SNIRF signal bytes and digitized positions were unavailable. No clinical use or estimate of neural coupling.
+
+The geometry test uses [Universal Brain Model](https://github.com/facebookresearch/universal-brain/tree/57091e4458ab1a97f2507bd05e66a4dfb182b212) 0.1.1 and [NeuralFetch](https://pypi.org/project/neuralfetch/0.5.0/) / [NeuralTrain](https://pypi.org/project/neuraltrain/0.5.0/) 0.5.0 preprocessing, under the individual code licenses. No checkpoint or training data is distributed by the probe. UBM weights require separate non-commercial terms. The model test works only with coordinate assumptions and empty placeholder headers. All frame interpretations are MODELED.
+```
+
 ## Galaxy · evidence map
 
 ```text

@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1878990,
-    "sha256": "b201ee7dcd8df97608ce896d5194494c064b47169ba8fa3b376a6b5c2f7574b8"
+    "bytes": 1918384,
+    "sha256": "f1504b12dbe12998b7611d9b8297a38aafe0d9b848b132fc9d5399d51b3df908"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4492,6 +4492,17 @@
         }
       ]
     },
+    "optical-technical": {
+      "bytes": 267482,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "optical-technical-0.811c290402cf6b0377fd.bin",
+          "length": 267482,
+          "sha256": "811c290402cf6b0377fdb417fad7459499e86d944a5c27220bf7f82476d63d41"
+        }
+      ]
+    },
     "galaxy-layout": {
       "bytes": 2652173,
       "gzip": false,
@@ -4592,13 +4603,13 @@
       ]
     },
     "bridge-mcp": {
-      "bytes": 1669645,
+      "bytes": 1832224,
       "gzip": false,
       "parts": [
         {
-          "path": "bridge-mcp-0.ca283ca7259d4521e554.bin",
-          "length": 1669645,
-          "sha256": "ca283ca7259d4521e55431fe76ba8d6d005396c698892add8218befbc7ebe15a"
+          "path": "bridge-mcp-0.cd6fe05d88ea884e1eaa.bin",
+          "length": 1832224,
+          "sha256": "cd6fe05d88ea884e1eaad3eec67071507afcebcb754bcdeb82aa4c17dced6a8a"
         }
       ]
     },
