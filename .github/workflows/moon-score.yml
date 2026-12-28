@@ -1,0 +1,28 @@
+name: Publish Moon GPS soundtrack
+on:
+  push:
+    branches: [moon-score-delivery-v1]
+    paths: ['sound/**', '.github/workflows/moon-score.yml']
+permissions:
+  contents: write
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify recordings and package
+        working-directory: sound
+        run: |
+          cat kit.* > Moon-Score.zip
+          unzip -q Moon-Score.zip
+          sha256sum -c checksums
+          cd Moon-Score
+          sha256sum -c SHA256SUMS
+      - name: Publish original tracks and Logic interchange
+        working-directory: sound
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create moon-score-v1 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false --title 'Moon GPS · Original soundtrack' --notes 'Five original instrumental cues and the continuous score in 48 kHz stereo PCM. Moon-Score.zip contains the original stereo masters, five aligned tracks with transitions printed, sound effects, FCPXML, cue markers and a Logic Pro import guide. No radio, crew cassettes or third-party music. NLT143 RESEARCH · @davidtphung.' Moon-Score/{Still-Sea,Long-Traverse,Porch-Light,Earthrise,Orbit}.wav Moon-Score-Continuous.wav Moon-Score.zip
