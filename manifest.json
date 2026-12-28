@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1336078,
-    "sha256": "0e514ad1a5144d203ec8cc2f2d9d30ea56d70087512828d0dfb4269768d0f168"
+    "bytes": 1386856,
+    "sha256": "efdf03cd050b4a314676871367a39c43c126355163d255a664d9fdcfc9ef0642"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -3250,7 +3250,7 @@
       ]
     },
     "study-origins": {
-      "bytes": 4924001,
+      "bytes": 4924208,
       "gzip": true,
       "parts": [
         {
@@ -3259,9 +3259,9 @@
           "sha256": "0a7b78362711ad76a52bdbd07d9cb0f84e1f6d0ede63763222b2e13f65f62591"
         },
         {
-          "path": "study-origins-1.7accd62ab1f248ea2c76.bin",
-          "length": 729697,
-          "sha256": "7accd62ab1f248ea2c76f82ca7a4f95e19b2ac18d01d01b52e59e3a882d0920f"
+          "path": "study-origins-1.a409d782f5864609ddac.bin",
+          "length": 729904,
+          "sha256": "a409d782f5864609ddac142d2be7840954b064644dcae31fa6dca20e97da966e"
         }
       ]
     },
@@ -3288,13 +3288,13 @@
       ]
     },
     "study-molecular": {
-      "bytes": 361460,
+      "bytes": 361618,
       "gzip": true,
       "parts": [
         {
-          "path": "study-molecular-0.f8942df3e46b1df906d2.bin",
-          "length": 361460,
-          "sha256": "f8942df3e46b1df906d2ee7f5b3781650a15ff21caa37b120e134fe805721186"
+          "path": "study-molecular-0.b92e405888d9089a50b4.bin",
+          "length": 361618,
+          "sha256": "b92e405888d9089a50b45b7fd3b670e0128d68df05c5d96d732ebe9c86f27abb"
         }
       ]
     },

@@ -1152,6 +1152,19 @@ https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb
 Changes by Brainweave on 2026-12-28 UTC include lossless repacking, table indexes, derived counts, an internal position check, fitted display surfaces, false color, physical coordinates and a separate prediction experiment. All original CSV rows are retained. Contact roles refer to the listed segment. A connected partner, physiological sign, spatial registration to a whole-brain reference and correspondence with any molecular model remain GAP. No endorsement implied.
 ```
 
+## GABA · sites B and E in 6HUP
+
+```text
+One engineered receptor. Human protein chains and two modeled GABA molecules.
+Masiulis et al., Nature (2019). PDB 6HUP, revision 7. CC0-1.0 data.
+https://doi.org/10.2210/pdb6hup/pdb
+https://doi.org/10.1038/s41586-018-0832-5
+https://creativecommons.org/publicdomain/zero/1.0/
+ABU HETATM and intra-ligand CONECT extraction, display colors, 3D measurements and prediction comparison by NLT143 RESEARCH.
+Receptor ATOM records within human DBREF ranges and ABU 501 on chains B and E only. No hydrogens added. Other components and missing positions omitted. Distances do not indicate bonding, functional effect or precision.
+Internal geometry of two co-refined sites in one structure. No independent preparation, tissue location or response prediction.
+```
+
 ## Brain GPS
 
 ```text
