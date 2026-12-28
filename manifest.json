@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1441269,
-    "sha256": "45374a1c1a24747361f5d3c16ed0ce545a18a35e0b532341408dce083eb218f9"
+    "bytes": 1459299,
+    "sha256": "dfa44360de0780e98c99029b303b9658472f2c319a386fe070bd10e0fb558b1b"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4537,13 +4537,13 @@
       ]
     },
     "bench-ranks": {
-      "bytes": 157435,
+      "bytes": 169126,
       "gzip": false,
       "parts": [
         {
-          "path": "bench-ranks-0.52227323cfb814f6bd9b.bin",
-          "length": 157435,
-          "sha256": "52227323cfb814f6bd9bd7e3acfb729ea9e1e7877bff59292bb952869dc2d17c"
+          "path": "bench-ranks-0.e1b701c183f76ef76592.bin",
+          "length": 169126,
+          "sha256": "e1b701c183f76ef765920268cd00e2ae53f8b98bb5d2adaeb9dd84ebda2df84d"
         }
       ]
     },

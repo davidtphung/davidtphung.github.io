@@ -1342,7 +1342,7 @@ Meta Platforms, Inc. and affiliates · Universal Brain Model 0.1.1 and NeuroAI 0
 ## Ledger · Model comparison
 
 ```text
-Meta Platforms, Inc. and affiliates · NeuralBench documentation d275466 and MIT score tables dated 8 December 2026. Independent comparison of the reported summaries. No model weights or test recordings.
+Meta Platforms, Inc. and affiliates · NeuralBench documentation d275466 and MIT score tables dated 8 December 2026. Independent comparison of the reported summaries. Example counts and grouping labels from Banville et al., Universal Brain Model, Figs. S3–S7. No model weights or test recordings.
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
