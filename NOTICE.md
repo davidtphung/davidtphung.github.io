@@ -1390,6 +1390,12 @@ Merk et al. (2022), eLife 11:e75126 · doi:10.7554/eLife.75126 · Harvard Datave
 Gong et al. (2023), Natural Object Dataset (NOD) · doi:10.1038/s41597-023-02471-x · OpenNeuro ds004496 v2.1.2, CC0 1.0. Derived ImageNet task times, durations and class codes only. No images or fMRI values. Window and timing comparisons are models.
 ```
 
+## Ledger · Past-only replay
+
+```text
+Miller fingerflex, CC BY-SA 4.0 · Kalunga et al., CC0. NLT143 RESEARCH calculated aggregate voltage features and modeled changes in separate studies. No embeddings or trained weights. Keep the two Miller statements with all ECoG results.
+```
+
 ## Timing study · displayed event extracts
 
 ```text
