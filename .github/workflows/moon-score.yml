@@ -1,0 +1,41 @@
+name: Publish extended Moon GPS soundtrack
+on:
+  push:
+    branches: [moon-score-delivery-v2]
+    paths: ['.github/workflows/moon-score.yml', 'sound/**']
+permissions:
+  contents: write
+jobs:
+  soundtrack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the Logic archive and reproduce the master
+        working-directory: sound
+        run: |
+          cat kit.* > Moon-Score.zip
+          unzip -q Moon-Score.zip
+          (cd Moon-Extended && sha256sum -c SHA256SUMS)
+          python3 - <<'PY'
+          import array,glob,wave
+          cues=list(zip([0,190,389,569,746],[wave.open(p,'rb') for p in sorted(glob.glob('Moon-Extended/Logic/*.wav'))]))
+          assert len(cues)==5
+          with wave.open('Moon-Extended-Continuous.wav','wb') as out:
+              out.setparams((2,2,48000,0,'NONE','not compressed'))
+              for n in range(969):
+                  frames=[clip.readframes(48000) for pos,clip in cues if pos<=n<pos+clip.getnframes()//48000]
+                  if len(frames)==1:
+                      out.writeframesraw(frames[0])
+                  else:
+                      a,b=[array.array('h',s) for s in frames]
+                      out.writeframesraw(array.array('h',(x+y for x,y in zip(a,b))).tobytes())
+          PY
+          sha256sum -c checksums
+      - name: Publish the verified extended album
+        working-directory: sound
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create moon-score-v2 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false --title 'Moon GPS · Extended score' --notes 'Five original instrumental tracks, 3m09s through 3m43s. Still Sea, Long Traverse, Porch Light, Earthrise and Orbit. The continuous 16m09s album uses 12-second equal-power transitions. Includes stereo WAV and MP3, and a Logic Pro import kit with five printed stereo channels, cue markers, FCPXML and suit effects. NLT143 RESEARCH · @davidtphung.' *.wav *.mp3 Moon-Score.zip
