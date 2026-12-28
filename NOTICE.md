@@ -1333,6 +1333,12 @@ Brainweave read selected released channel, optode and event tables, documentatio
 The geometry test uses [Universal Brain Model](https://github.com/facebookresearch/universal-brain/tree/57091e4458ab1a97f2507bd05e66a4dfb182b212) 0.1.1 and [NeuralFetch](https://pypi.org/project/neuralfetch/0.5.0/) / [NeuralTrain](https://pypi.org/project/neuraltrain/0.5.0/) 0.5.0 preprocessing, under the individual code licenses. No checkpoint or training data is distributed by the probe. UBM weights require separate non-commercial terms. The model test works only with coordinate assumptions and empty placeholder headers. All frame interpretations are MODELED.
 ```
 
+## Ledger · benchmark methods
+
+```text
+Meta Platforms, Inc. and affiliates · Universal Brain Model 0.1.1 and NeuroAI 0.5.0 · MIT code · weights CC BY-NC 4.0 excluded. Task citations and BIDS header references are available in the study map. No new participant files.
+```
+
 ## Galaxy · evidence map
 
 ```text

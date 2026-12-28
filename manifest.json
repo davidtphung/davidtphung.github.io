@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1945456,
-    "sha256": "16c75ec59a5838894afb7a69c2e934e9f5f49913daec56a74bb5cffdffcab56f"
+    "bytes": 1977817,
+    "sha256": "1510a4d90e88bfd87918d3e6c27e092e90128b9f8297c3a71bd79a594114989f"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4511,6 +4511,17 @@
           "path": "hand-ridge-0.75ce3f9c74729ff15c2b.bin",
           "length": 811984,
           "sha256": "75ce3f9c74729ff15c2b19a24d1934e10abcb7b2b08f289a73b4ba5aa092bbec"
+        }
+      ]
+    },
+    "bench-catalog": {
+      "bytes": 72260,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "bench-catalog-0.bc2cccf7d603cb591b57.bin",
+          "length": 72260,
+          "sha256": "bc2cccf7d603cb591b578a5bd6b4cd7663690994065f4a077f2be978a152b4c3"
         }
       ]
     },
