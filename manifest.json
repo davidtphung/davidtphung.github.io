@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1918384,
-    "sha256": "f1504b12dbe12998b7611d9b8297a38aafe0d9b848b132fc9d5399d51b3df908"
+    "bytes": 1945456,
+    "sha256": "16c75ec59a5838894afb7a69c2e934e9f5f49913daec56a74bb5cffdffcab56f"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4500,6 +4500,17 @@
           "path": "optical-technical-0.811c290402cf6b0377fd.bin",
           "length": 267482,
           "sha256": "811c290402cf6b0377fdb417fad7459499e86d944a5c27220bf7f82476d63d41"
+        }
+      ]
+    },
+    "hand-ridge": {
+      "bytes": 811984,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "hand-ridge-0.75ce3f9c74729ff15c2b.bin",
+          "length": 811984,
+          "sha256": "75ce3f9c74729ff15c2b19a24d1934e10abcb7b2b08f289a73b4ba5aa092bbec"
         }
       ]
     },
