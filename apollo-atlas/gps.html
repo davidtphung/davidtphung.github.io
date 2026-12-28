@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111316">
+<title>Moon GPS · Apollo Atlas</title>
+<meta name="description" content="Replay the Apollo astronauts’ 14 lunar excursions. Explore the terrain, routes, panoramas and frame records from all six landing sites.">
+<meta property="og:title" content="Moon GPS · Apollo Atlas">
+<meta property="og:description" content="Follow the lunar rover or walk with the crew across all six Apollo landing sites.">
+<meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
+<link rel="icon" href="./mark.svg">
+<link rel="apple-touch-icon" href="./touch.png">
+  <script type="module" crossorigin src="./assets/gps-BX0WW1SB.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-CJ2PEeVQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-CNuSj_9n.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracks-BpXOH0ix.js">
+  <link rel="stylesheet" crossorigin href="./assets/gps-D63CMN-w.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+</head>
+<body>
+<header>
+ <a class="home" href="./" aria-label="Apollo Atlas home">
+  <svg viewBox="0 0 44 44" aria-hidden="true"><circle fill="#ff783d" cx="22" cy="22" r="19"/>
+   <g fill="none" stroke="#141516" stroke-width="2.1"><path d="M2 24c14 2 28-5 34-16M6 34c23 1 34-15 35-19M14 40c13-1 23-9 26-15"/></g>
+   <circle cx="13" cy="13" r="6" fill="#141516"/><path fill="#fff" d="m18 8-3 9-2-4-4-2z"/>
+  </svg>
+  <span>Moon <b>GPS</b></span>
+ </a>
+ <a href="./" class="atlas">Apollo Atlas <i data-i="external"></i></a>
+ <button id="find" aria-label="Search missions, landmarks and photos" aria-keyshortcuts="/"><i data-i="search"></i><span>Search places, missions, photos</span><kbd>/</kbd></button>
+ <div class="end">
+  <button id="layers" aria-label="Map layers" title="Map layers" popovertarget="layerMenu"><i data-i="layers"></i><span>Layers</span></button>
+  <button id="share" aria-label="Share map" title="Share map"><i data-i="share"></i></button>
+  <button id="about" aria-label="Map sources and controls" title="Map sources and controls"><i data-i="info"></i></button>
+  <div class="credit"><strong class="studio">NLT143 RESEARCH</strong><a href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer"><span>Built by </span><b>@davidtphung</b></a></div>
+ </div>
+</header>
+<main>
+ <div id="surface">
+  <canvas id="terrain" aria-hidden="true"></canvas>
+  <canvas id="tracks" tabindex="0" role="region" aria-label="Lunar route map. Drag or use arrows to pan, plus and minus to zoom, Home to fit the route. Use the stop list for keyboard navigation."></canvas>
+  <div id="marks"></div>
+ </div>
+ <div id="busy" role="status">Loading lunar survey…</div>
+ <aside id="rail" aria-label="Traverse">
+  <div class="missionLine">
+   <button id="pick" aria-label="Select Apollo landing"><span class="portrait"><img id="portrait" alt=""></span>
+    <span class="heading"><span>Apollo <span id="number"></span> <i data-i="down"></i></span><span id="place"></span></span>
+   </button>
+   <button id="expand" aria-label="Show route details" aria-expanded="false"><i data-i="list"></i></button>
+  </div>
+  <div id="railBody">
+   <div id="evas" role="group" aria-label="Surface excursion"></div>
+   <div class="channel">
+    <label id="role" for="who"></label>
+    <select aria-label="Follow an astronaut or rover" id="who"></select><i data-i="down"></i>
+   </div>
+   <div class="stats"><div><strong id="distance"></strong><small>Route length</small></div><div><strong id="duration"></strong><small>Track duration</small></div></div>
+   <div class="sectionHead"><h2>Route</h2><button id="camera"><i data-i="camera"></i><span>Photos</span></button></div>
+   <div id="stops" aria-label="Route stops"></div>
+   <div class="railFoot"><a class="walk" id="walk"><i data-i="box"></i>Explore in 3D<i data-i="forward"></i></a></div>
+  </div>
+ </aside>
+ <div id="mapTools" aria-label="Map controls">
+  <button id="north" title="North up · reset view" aria-label="North up, fit the route">
+   <svg viewBox="0 0 46 52" aria-hidden="true"><text x="23" y="13" font-size="12" font-weight="700" text-anchor="middle" fill="white">N</text><path fill="#ff8048" d="M23 17 14 33 23 30 32 33Z"/><path fill="#f5f5f5" d="M23 45 14 33 23 30 32 33Z"/></svg>
+  </button>
+  <div><button id="in" title="Zoom in" aria-label="Zoom in"><i data-i="plus"></i></button><button id="out" title="Zoom out" aria-label="Zoom out"><i data-i="minus"></i></button></div>
+  <div><button id="fit" title="Fit route" aria-label="Fit route"><i data-i="fit"></i></button><button id="follow" title="Follow position" aria-label="Follow position" aria-pressed="false"><i data-i="locate"></i></button></div>
+  <button id="ruler" title="Measure distance and bearing" aria-label="Measure distance and bearing" aria-pressed="false"><i data-i="ruler"></i></button>
+ </div>
+ <div class="mapfoot"><span id="scale"></span><button id="reference">Lunar relief</button></div>
+ <div id="coords"></div>
+ <section id="player" aria-label="Traverse replay">
+  <div class="playRow">
+   <button id="play" aria-label="Play traverse" title="Play or pause"><i data-i="play"></i></button>
+   <div class="transport">
+    <div class="line"><strong id="event"></strong><span id="get"></span></div>
+    <div id="chart">
+     <canvas id="height" aria-hidden="true"></canvas>
+     <div id="cursor"></div>
+     <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Distance along the route">
+    </div>
+    <div class="line small"><span id="odometer"></span><span id="alt"></span></div>
+   </div>
+   <div class="playEnd">
+    <button id="speed" popovertarget="rateMenu" title="Playback speed"></button>
+    <div><button id="prev" aria-label="Previous stop"><i data-i="prev"></i></button><button id="next" aria-label="Next stop"><i data-i="next"></i></button></div>
+   </div>
+  </div>
+  <div class="compactRow"><div id="mobileEvas" role="group" aria-label="Choose EVA"></div><button id="mobileCrew"></button><a id="mobile3d"><i data-i="box"></i>3D</a></div>
+ </section>
+ <div id="detail" hidden></div>
+ <div id="notice" role="status"></div>
+</main>
+<div popover id="layerMenu">
+ <h2>Map layers</h2>
+ <div id="basemap">
+  <button data-base="relief" aria-pressed="true"><img alt="">Relief</button>
+  <button data-base="photo" aria-pressed="false"><img alt="">Orbital</button>
+ </div>
+ <label><input type="checkbox" id="names" checked>Landmarks</label>
+ <label><input type="checkbox" id="stations" checked>Route stops</label>
+ <label><input type="checkbox" id="shots">Photo positions</label>
+ <label><input type="checkbox" id="others">Other EVAs</label>
+ <label><input type="checkbox" id="grid">Coordinate grid</label>
+</div>
+<div popover id="rateMenu"></div>
+<dialog id="sheet" aria-labelledby="title">
+ <div class="sheetTop"><h2 id="title"></h2><button id="close" aria-label="Close"><i data-i="x"></i></button></div>
+ <div id="body"></div>
+</dialog>
+<noscript>Enable JavaScript to replay the Apollo routes.</noscript>
+</body>
+</html>
