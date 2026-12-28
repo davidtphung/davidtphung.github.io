@@ -1246,6 +1246,16 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 The music stimulus files of that record are not included (third-party copyright; see README).
 ```
 
+## Ledger · hand cue order
+
+```text
+# Two reported study days · task markers
+
+Lincong Pan, Kun Wang, Lichao Xu, Xinwei Sun, Weibo Yi, Minpeng Xu and Dong Ming. Cross-session hand motor imagery study, 2023. Paper https://doi.org/10.1088/1741-2552/ad0a01 · Dataset https://doi.org/10.7910/DVN/251NOW · NEMAR Pan2023 BIDS derivative 1.0.0 https://doi.org/10.82901/nemar.nm000291 · https://github.com/nemarDatasets/nm000291/tree/3a8bec7b7a6c764336a612a75aaba3182712b082 · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Brainweave paired the named task annotations, checked the clock and computed a position-only control and descriptive uncertainty. Human, 14 paired folders. The release reports ethics approval TJUE-2021-062 and written informed consent. No EEG voltage or behavior from this study is displayed. Task order cannot establish what a participant intended. Research only.
+```
+
 ## MC Maze · macaque reaching
 
 ```text
@@ -1283,6 +1293,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ~~~
+```
+
+## P300 · task markers
+
+```text
+# Public P300 task annotations
+
+**NLT143 RESEARCH** · [@davidtphung](https://x.com/davidtphung) · 28 December 2026 UTC
+
+## Music and copy-spelling
+
+Andreas Pinegger, Hannah Hiebel, Selina C. Wriessnegger and Gernot R. Müller-Putz. EEG Data for “Composing only by thought: novel application of the P300 brain-computer interface”. [Zenodo 838543](https://doi.org/10.5281/zenodo.838543) · [PLOS ONE 2017](https://doi.org/10.1371/journal.pone.0181584) · [NEMAR nm001783, 1.1.1](https://doi.org/10.82901/nemar.nm001783) · [BIDS revision](https://github.com/nemarDatasets/nm001783/tree/635e9449aaec083a5a5dd2b1957bb4e96b00e279).
+
+The release reports written informed consent and approval from the Ethic Committee of the Medical University of Graz. Human, 18 people. The task record includes classifier selections, screen events and undocumented codes. Attended symbols and the accuracy of the classifier remain unknown in this audit.
+
+## Spelling across electrode sets
+
+Sandra-Carina Noble, Tomas Ward and John Ringwood. EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets. [Zenodo 13870023](https://doi.org/10.5281/zenodo.13870023) · [IEEE EMBC 2024](https://doi.org/10.1109/embc53108.2024.10782158) · [NEMAR nm001791, 1.0.3](https://doi.org/10.82901/nemar.nm001791) · [BIDS revision](https://github.com/nemarDatasets/nm001791/tree/66c0beba778dea45b2c4b059f9c7aaa53821db17).
+
+The release reports written informed consent and Maynooth University approval BSRESC-2023-36713. Human, 10 people. Target markers identify task labels. No private intent, text, individual capability or successful communication can be inferred.
+
+## Rights and changes
+
+Both NEMAR releases specify [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Preserve the credits, identify changes and link the license. The corresponding data derivatives and visualizations here carry the same CC BY 4.0 terms. No endorsement by the authors or institutions.
+
+Brainweave extracted de-identified event tables, electrode order, relative numeric marker pairs and selected technical metadata. It removed header and clock fields, compared the clocks, indexed trials, computed label-only controls and drew the charts. No voltage bytes, subject tables, absolute dates, external audio, compositions, messages or images from these studies are included. No association between samples across studies. Research only.
 ```
 
 ## Galaxy · evidence map

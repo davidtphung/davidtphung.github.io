@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1946371,
-    "sha256": "f86ca4541314721e7bae452d77091e4340cdf9abbce87a64ac710da761d3effb"
+    "bytes": 1799035,
+    "sha256": "525fde8fe6abd2f2415ebb467e2b59a7eec6f02ef9895f451f066ee5a90a51a4"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4456,6 +4456,28 @@
           "path": "maze-val-0.caaecc794428ee7fac04.bin",
           "length": 346893,
           "sha256": "caaecc794428ee7fac0408a047036b907b5e7789555c8caae7281f600aaddd21"
+        }
+      ]
+    },
+    "p300-music": {
+      "bytes": 558408,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "p300-music-0.83652421d4f5b057a5ee.bin",
+          "length": 558408,
+          "sha256": "83652421d4f5b057a5eebf09890e10dbbf14f3308eedb505c14b55f1d94c9d1d"
+        }
+      ]
+    },
+    "p300-spelling": {
+      "bytes": 1036491,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "p300-spelling-0.0622275c9ddab907165f.bin",
+          "length": 1036491,
+          "sha256": "0622275c9ddab907165fbe628d82eec13bc66c0b1742726e3e4134e79e3deea7"
         }
       ]
     },
