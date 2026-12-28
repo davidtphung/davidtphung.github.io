@@ -4,6 +4,7 @@ on:
   push:
     branches: [claw]
     paths-ignore:
+      - "apollo-atlas/**"
       - "shipfront-the-black/**"
   workflow_dispatch:
   repository_dispatch:
