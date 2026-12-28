@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1507300,
-    "sha256": "5c8710916df8cd716d821d7bdd91221bb950a0095d8fbbd0fd463cd5af17b3c1"
+    "bytes": 1749755,
+    "sha256": "ea4dc092b4373a1558c36398ef6d6f4474f57f59bbdeacc333504baf81cad842"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4115,6 +4115,259 @@
           "path": "h01-positions-1.0bf26a3667d3b6915a9e.bin",
           "length": 960561,
           "sha256": "0bf26a3667d3b6915a9e6b8e6360c267e5ebdbdbc0275b14b83ed7b651f1d47b"
+        }
+      ]
+    },
+    "motor-trace-01": {
+      "bytes": 888635,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-01-0.a6b1380fe7b2d27d2095.bin",
+          "length": 888635,
+          "sha256": "a6b1380fe7b2d27d209528e59953cf7fbd2a580abe5156f728f5a65bc7996611"
+        }
+      ]
+    },
+    "motor-trace-02": {
+      "bytes": 910648,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-02-0.f9a24173316be5a269ba.bin",
+          "length": 910648,
+          "sha256": "f9a24173316be5a269ba4e9e980179015700f9befbaed2c79100cdcc40ea9fa9"
+        }
+      ]
+    },
+    "motor-trace-03": {
+      "bytes": 844270,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-03-0.ec865f6111d559dcaea3.bin",
+          "length": 844270,
+          "sha256": "ec865f6111d559dcaea3b0cb8c943fd02a7cc7219312dc23d4be8a201016a658"
+        }
+      ]
+    },
+    "motor-trace-04": {
+      "bytes": 796811,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-04-0.eb3658fede4f98568d9b.bin",
+          "length": 796811,
+          "sha256": "eb3658fede4f98568d9b5bc21314831c26906f11086d48ba15857cd93cfdac46"
+        }
+      ]
+    },
+    "motor-trace-05": {
+      "bytes": 695753,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-05-0.e4cd6e9d2362e060009b.bin",
+          "length": 695753,
+          "sha256": "e4cd6e9d2362e060009bfbeebf0acc757e804d8be93898f3405c4c6eb3445835"
+        }
+      ]
+    },
+    "motor-trace-07": {
+      "bytes": 886391,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-07-0.3651ddd27b3cd2e83397.bin",
+          "length": 886391,
+          "sha256": "3651ddd27b3cd2e83397d8b6217fec54bc60e1283e8b1f25596eb32ff787d260"
+        }
+      ]
+    },
+    "motor-trace-08": {
+      "bytes": 656435,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-08-0.bf35ae9b38db1280d0a0.bin",
+          "length": 656435,
+          "sha256": "bf35ae9b38db1280d0a02aaf1602da16c612e0d671822c29c1d2eee618104f01"
+        }
+      ]
+    },
+    "motor-trace-09": {
+      "bytes": 906680,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trace-09-0.25263f38c0137ecebd61.bin",
+          "length": 906680,
+          "sha256": "25263f38c0137ecebd618f97232515f32aeb331949335a172425bdb748ff9460"
+        }
+      ]
+    },
+    "motor-trials-01": {
+      "bytes": 119857,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-01-0.0d0dc3c8096999674ec5.bin",
+          "length": 119857,
+          "sha256": "0d0dc3c8096999674ec581f78367b758e1e8976aad15e1dbedf9949428ae767c"
+        }
+      ]
+    },
+    "motor-trials-02": {
+      "bytes": 163770,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-02-0.21b4086f230eba84f1fb.bin",
+          "length": 163770,
+          "sha256": "21b4086f230eba84f1fb7cbb14535873f9843c5153435d3c6586c9e9ddfe5b40"
+        }
+      ]
+    },
+    "motor-trials-03": {
+      "bytes": 165698,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-03-0.11e05e3a806fdfbac8ae.bin",
+          "length": 165698,
+          "sha256": "11e05e3a806fdfbac8aee6785f1b2f04992676481f379183c36f50f45546f63e"
+        }
+      ]
+    },
+    "motor-trials-04": {
+      "bytes": 101014,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-04-0.6f078ce7cc1cc58c0b87.bin",
+          "length": 101014,
+          "sha256": "6f078ce7cc1cc58c0b8730518fe954155afe5466a621e42b452fc006df97a244"
+        }
+      ]
+    },
+    "motor-trials-05": {
+      "bytes": 116867,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-05-0.b5a6dc7f57ec334b42aa.bin",
+          "length": 116867,
+          "sha256": "b5a6dc7f57ec334b42aaf09c563d3e4fbc211d13cc9206f4d7bea7f5c8b51ba3"
+        }
+      ]
+    },
+    "motor-trials-06": {
+      "bytes": 116,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-06-0.9e8a9434393f4718709e.bin",
+          "length": 116,
+          "sha256": "9e8a9434393f4718709ea9b8aa4e4307b68b7bf807da6faf3a7cc6ee20e5f8bc"
+        }
+      ]
+    },
+    "motor-trials-07": {
+      "bytes": 148862,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-07-0.b8ad380040d93e5daac6.bin",
+          "length": 148862,
+          "sha256": "b8ad380040d93e5daac688bf8121303946313ad11b1afa7e9f208f8359ad67d0"
+        }
+      ]
+    },
+    "motor-trials-08": {
+      "bytes": 83843,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-08-0.26109358e0bd5aae354e.bin",
+          "length": 83843,
+          "sha256": "26109358e0bd5aae354eb5755c188dbbe1555ac6f370d4e2dedfd0e4ff4365af"
+        }
+      ]
+    },
+    "motor-trials-09": {
+      "bytes": 147454,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "motor-trials-09-0.fa0295d66e5cefe32688.bin",
+          "length": 147454,
+          "sha256": "fa0295d66e5cefe3268869c2d43a2a0be78a65bd350cf12073e02b2cb82d21d8"
+        }
+      ]
+    },
+    "galaxy-layout": {
+      "bytes": 2652173,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "galaxy-layout-0.02f7eedccb4c0b258a2e.bin",
+          "length": 2652173,
+          "sha256": "02f7eedccb4c0b258a2e446c349ecd011fa96779dbf16e841a6f1fe019a2d906"
+        }
+      ]
+    },
+    "galaxy-activity": {
+      "bytes": 2559866,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "galaxy-activity-0.5ef2c3015c1178cceb4c.bin",
+          "length": 2559866,
+          "sha256": "5ef2c3015c1178cceb4cd23c00ea49db1f598b1b55f911ec8df58c75f450979f"
+        }
+      ]
+    },
+    "galaxy-baseline": {
+      "bytes": 2348488,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "galaxy-baseline-0.978f2f940ea6439f7f44.bin",
+          "length": 2348488,
+          "sha256": "978f2f940ea6439f7f441bc5f192bdc63b31b8d0c1d1a223d44ccbe1af46500a"
+        }
+      ]
+    },
+    "galaxy-details": {
+      "bytes": 1560560,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "galaxy-details-0.d8364f1ab4591f91415e.bin",
+          "length": 1560560,
+          "sha256": "d8364f1ab4591f91415ee21083d52f8a8f76296eb3b4a7281ff1422db8502165"
+        }
+      ]
+    },
+    "galaxy-mapping": {
+      "bytes": 7039,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "galaxy-mapping-0.4708b41a232b6a9c1c13.bin",
+          "length": 7039,
+          "sha256": "4708b41a232b6a9c1c13fdde8aea8e68b3a154a1e73c73f26726405cf4bd9466"
+        }
+      ]
+    },
+    "galaxy-registry": {
+      "bytes": 21088,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "galaxy-registry-0.4ab102c1b2b87fa73568.bin",
+          "length": 21088,
+          "sha256": "4ab102c1b2b87fa735683e57da7634205d8afa3d57ff8851ee9e6694b8cc5b3c"
         }
       ]
     },

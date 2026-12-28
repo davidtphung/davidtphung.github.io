@@ -1189,6 +1189,51 @@ Receptor ATOM records within human DBREF ranges and ABU 501 on chains B and E on
 Internal geometry of two co-refined sites in one structure. No independent preparation, tissue location or response prediction.
 ```
 
+## ECoG finger movement
+
+```text
+# Brainweave · finger movement study
+
+**NLT143 RESEARCH** · [@davidtphung](https://x.com/davidtphung)
+
+## Methods and source statements
+
+The following two statements accompany all excerpts and derivatives. The first is reproduced from the fingerflex study notes. The second comes from the library notice. The reference in the first statement is [Miller and colleagues, 2012](https://doi.org/10.1371/journal.pcbi.1002655).
+
+> Ethics statement: All patients participated in a purely voluntary manner, after providing informed written consent, under experimental protocols approved by the Institutional Review Board of the University of Washington (#12193). All patient data was anonymized according to IRB protocol, in accordance with HIPAA mandate. These data originally appeared in the manuscript “Human Motor Cortical Activity Is Selectively Phase- Entrained on Underlying Rhythms” published in PLoS Computational Biology in 2012 [Reference].
+
+> All patients participated in a purely voluntary manner, after providing informed written consent, under experimental protocols approved by the Institutional Review Board of the University of Washington (#12193). All patient data was anonymized according to IRB protocol, in accordance with HIPAA mandate. It was made available through the library described in "A Library of Human Electrocorticographic Data and Analyses" by Kai Miller, freely available at https://searchworks.stanford.edu/view/zk881ps0522 .
+
+## Attribution and rights
+
+Kai J. Miller. [A library of human electrocorticographic data and analyses](https://purl.stanford.edu/zk881ps0522), Stanford Digital Repository. [Library article](https://doi.org/10.1038/s41562-019-0678-3), Nature Human Behaviour, 2019. Fingerflex task. Original recordings and all derived numeric data and illustrations from this task in Brainweave retain [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Credit the source authors, preserve both statements, identify further changes and share adaptations under the same license. No endorsement implied.
+
+Kai J. Miller, Dora Hermes, Christopher J. Honey, Adam O. Hebb, Nick F. Ramsey, Robert T. Knight, Jeffrey G. Ojemann and Eberhard E. Fetz. [Human Motor Cortical Activity Is Selectively Phase-Entrained on Underlying Rhythms](https://doi.org/10.1371/journal.pcbi.1002655), PLOS Computational Biology 8, e1002655, 2012.
+
+[NEMAR IEEG004, 1.0.2](https://doi.org/10.82901/nemar.nm000352) supplies the provenance index, calibration documentation and original task description. The exact fingerflex originals are hosted in a [public copy](https://github.com/Sarah-Xu-08/raclette-group-1/tree/4d2bdd76f3ab47c3d358fb730b1e0e59996cc98a/FingerFlex_data). We verify file identity using the [NEMAR original SHA-256 entries](https://github.com/nemarDatasets/nm000352/blob/1c436ae6053c01173ac872434cce10b57f70c400/sourcedata/stanford-purl-zk881ps0522/srcadd_provenance_2026-10-07.json). Other repositories' code and individual head images are excluded. [Registry](sources.json).
+
+Brainweave changes include pseudonymous session numbering, selection of windows and channels, unit conversion, aggregation of glove traces, quality checks, spectral summaries, illustrative classification and interactive plots. Results and judgments are our own. No personal medical interpretation. Source sensor categories remain in the study frame. No transformation to an atlas, inference of identity or assertion about private intent.
+```
+
+## Galaxy · evidence map
+
+```text
+# Brainweave Galaxy · research and noncommercial use
+
+The [public NeuroAtlas export](https://sere.davidtphung.com/neuroatlas/data/sources.html) supplies the geometry, summaries, sample selection, evidence flags, time series and reported data gaps. See [registry](data/registry.json) for the exact source revision, URLs, hashes, versions and source-specific rights. The site’s license checks are upstream attestations. Keep them separate from a new permission review for any further use.
+
+Changes here include auditing identities, excerpting selected fields, omitting donor links, recompressing for display, creating the mapping task list, rendering the data and estimating time-series forecasts. These changes do not imply endorsement. All BigBrain-derived material here remains under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Preserve the attribution, terms and indication of changes on further distributions. Other studies retain their own terms.
+
+- Amunts et al., Science 340, 1472–1475 (2013), BigBrainRelease.2015, CC BY-NC-SA 4.0.
+- Allen Institute for Brain Science, Human Reference Atlas 3D (2020, CC BY 4.0), Human Brain Atlas, Allen Mouse Brain Atlas CCFv3, Cell Types Database and Mouse Brain Connectivity Atlas. The ontology, mouse atlas, physiology and tracer records follow the [Allen terms](https://alleninstitute.org/legal/terms-use/).
+- Shapson-Coe et al., Science (2024), [H01](https://h01-release.storage.googleapis.com/landing.html), CC BY 4.0. One sample from one patient. The source’s unknowns are paraphrased, with no manuscript redistribution.
+- Janelia FlyEM, male CNS v1.0 and hemibrain v1.2, CC BY 4.0. Fish1 is a reference only. No Fish1 segmentation data are copied.
+- [ZAPBench](https://openreview.net/forum?id=oCHsDpyawq), release 20240930, CC BY 4.0. One larva. Display values have been subsampled and quantized by the source.
+- RCSB Protein Data Bank 3KG2, CC0. AlphaFold DB, AF-P42262-F1 v6, CC BY 4.0. The protein models have no position in a brain.
+
+The interactive source panel includes the individual credits and a route back to the pinned public data. No clinical use.
+```
+
 ## Brain GPS
 
 ```text
