@@ -1384,6 +1384,12 @@ Keles U, Dubois J, Le KJM, Tyszka JM, Kahn DA, Reed CM, Chung JM, Mamelak AN, Ad
 Merk et al. (2022), eLife 11:e75126 · doi:10.7554/eLife.75126 · Harvard Dataverse doi:10.7910/DVN/IO2FLM · NEMAR nm000405 derivative 1.0.3, doi:10.82901/nemar.nm000405 · CC0 1.0. Contact and channel tables only. Coordinates and nearby labels are modeled. No voltage or force samples.
 ```
 
+## Ledger · Image times
+
+```text
+Gong et al. (2023), Natural Object Dataset (NOD) · doi:10.1038/s41597-023-02471-x · OpenNeuro ds004496 v2.1.2, CC0 1.0. Derived ImageNet task times, durations and class codes only. No images or fMRI values. Window and timing comparisons are models.
+```
+
 ## Timing study · displayed event extracts
 
 ```text

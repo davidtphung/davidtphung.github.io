@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1459299,
-    "sha256": "dfa44360de0780e98c99029b303b9658472f2c319a386fe070bd10e0fb558b1b"
+    "bytes": 1474374,
+    "sha256": "6b9bfbb97bef5b3d3f89aaf1f7800e849d8248e26bec53e4844dea265e3064b1"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4577,6 +4577,17 @@
           "path": "grip-tables-0.0647920e6b1f15b6ef3c.bin",
           "length": 9849,
           "sha256": "0647920e6b1f15b6ef3c9e46e81ce946ef122062cbaf953e7b971d615afaa7ed"
+        }
+      ]
+    },
+    "image-clocks": {
+      "bytes": 652184,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "image-clocks-0.d4f79d70582eb69be95a.bin",
+          "length": 652184,
+          "sha256": "d4f79d70582eb69be95aa49d3a33be900213c22c34d20ff14aeae5ba1e7d5567"
         }
       ]
     },
