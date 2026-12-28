@@ -2,11 +2,12 @@
 // adaptive world studio has its own music bus, suit effects and radio ducking.
 ;(()=>{
  const ATLAS_BASE=new URL('../',document.currentScript.src).href
- const tracks=[['Still Sea','stillsea',88],['Long Traverse','traverse',80],['Porch Light','eagle',48],['Earthrise','earthrise',78],['Orbit','orbit',72]]
+ const tracks=[['Still Sea','stillsea',202],['Long Traverse','traverse',211],['Porch Light','eagle',192],['Earthrise','earthrise',189],['Orbit','orbit',223]]
  const page=location.pathname.split('/').pop()
- const release='https://github.com/davidtphung/davidtphung.github.io/releases/download/moon-score-v1/'
+ const release='https://github.com/davidtphung/davidtphung.github.io/releases/download/moon-score-v2/'
  const wav=name=>release+name.replace(' ','-')+'.wav'
- const zip='<a style="display:block;color:#9bd1ff;padding:8px 0" href="'+release+'Moon-Score.zip" download>Logic import kit · WAVs, cues &amp; effects ↓</a>'
+ const overlap=12
+ const zip='<a style="display:block;color:#9bd1ff;padding:8px 0" href="'+release+'Apollo-Atlas.mp3" download>Continuous mix · 16:09 ↓ MP3</a><a style="display:block;color:#9bd1ff;padding:8px 0" href="'+release+'Moon-Score.zip" download>Logic import kit · WAVs, cues &amp; effects ↓</a>'
  const downloads=tracks.map(([name])=>'<a style="display:block;min-height:36px;padding:8px 0;color:#92cdff" href="'+wav(name)+'" download>'+name+' ↓ WAV</a>').join('')+zip
  const yt=[
   ['Space Oddity · David Bowie','iYYRH4apXDo'],
@@ -104,7 +105,7 @@
  players.forEach(audio=>audio.preload='none')
  const current=()=>players[active]
  const path=i=>ATLAS_BASE+'sound/'+tracks[i][1]+'.mp3'
- const nextIndex=()=>onDrive&&!navigator.onLine?index:(index+1)%tracks.length
+ const nextIndex=()=>(index+1)%tracks.length
  const load=(player,n)=>{
   if(player.src!==path(n)||player.error){
    player.preload='auto'
@@ -186,7 +187,7 @@
     notify()
     await started
     if(token!==serial)return
-    if(blend)fade(old,fresh,Math.min(auto?5:1.25,Math.max(.01,old.duration-old.currentTime)),token)
+    if(blend)fade(old,fresh,Math.min(auto?overlap:1.25,Math.max(.01,old.duration-old.currentTime)),token)
     else{players[1-active].pause();level(fresh,1)}
     notify()
    }catch(e){
@@ -203,13 +204,13 @@
    notify('progress')
    if(player.paused)return
    const left=player.duration-position
-   if(left<14&&left>5&&players[1-active].src!==path(nextIndex()))load(players[1-active],nextIndex())
-   if(left<=5&&left>0)void deck.play(nextIndex(),0,true)
+   if(left<30&&left>overlap&&players[1-active].src!==path(nextIndex()))load(players[1-active],nextIndex())
+   if(left<=overlap&&left>0)void deck.play(nextIndex(),0,true)
   }
   player.onended=()=>{if(player===current())void deck.play(nextIndex(),0)}
  }
  addEventListener('pagehide',()=>{deck.pause();stopVideo()})
- const native={'rover.html':'#brief','ground.html':'#listen','worlds.html':'a[href$="/sound/Apollo-Atlas.mp3"]','gps.html':'#mixNotes'}[page]
+ const native={'rover.html':'#brief','ground.html':'#listen','worlds.html':'a[href$="/Apollo-Atlas.mp3"]','gps.html':'#mixNotes'}[page]
  if(native){
   function attach(){
    const el=document.querySelector(native)

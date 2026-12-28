@@ -6,28 +6,27 @@
  <meta name="description" content="Follow all six Apollo landing sites from ground level. Explore surveyed elevation, crew routes, rover tracks and station photographs.">
  <meta name="theme-color" content="#080a0d"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
  <link rel="icon" href="./mark.svg">
-  <script type="module" crossorigin src="./assets/ground-CtjojOaa.js"></script>
+  <script type="module" crossorigin src="./assets/ground-BtvCoBVC.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-Cb8whVca.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-expedition-C4f8qJUo.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-expedition-DENaZFDZ.js">
   <link rel="modulepreload" crossorigin href="./assets/world-replay-CEK_5w15.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-DuG-FX9V.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracks-BcMfHMcR.js">
-  <link rel="modulepreload" crossorigin href="./assets/gps-model-BiiRjPSZ.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-puIfdWfG.js">
-  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CSrLr7ZV.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-shader-Bu3udUaq.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracks-Bhhetzb1.js">
+  <link rel="modulepreload" crossorigin href="./assets/gps-model-EJJxyJQX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-DdDzJ9xS.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-D51ZkD-r.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-D3GzJ2HH.js">
+  <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
   <link rel="modulepreload" crossorigin href="./assets/leo-context-Bq7eYLAz.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
   <link rel="modulepreload" crossorigin href="./assets/data-m8HTvq6c.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-terrain-DW7ZtGpK.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-crew-DBUHdDu6.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-light-YqD75N_s.js">
-  <link rel="modulepreload" crossorigin href="./assets/surveyor-projection-BXZWhLRa.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-stereo-DEg5PIS-.js">
-  <link rel="stylesheet" crossorigin href="./assets/ground-CRb7YQMw.css">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-rwrC9z6w.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-light-B4svZicu.js">
+  <link rel="modulepreload" crossorigin href="./assets/surveyor-projection-D3dC0gqS.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-stereo-Cn3OQR1o.js">
+  <link rel="stylesheet" crossorigin href="./assets/ground-Ckbu9_54.css">
 </head>
 <body>
 <main>
@@ -45,6 +44,19 @@
   <i data-icon="turn" id="arrow"></i><div><small id="stationLabel">Next on route</small><b id="station">Finding route…</b></div>
   <strong id="toNext"></strong>
  </div>
+ <aside class="glass" id="filmTour" aria-label="Surface film tour" hidden>
+  <a id="negative" href="./photos.html" title="Inspect this frame">
+   <img id="filmImage" alt="">
+   <span><b id="filmId"></b><small id="filmAt"></small><small id="timeNote"></small></span>
+   <i data-icon="expand"></i>
+  </a>
+  <div>
+   <button id="filmBack" aria-label="Previous photograph"><i data-icon="back"></i></button>
+   <span id="filmIndex" aria-live="polite"></span>
+   <button id="filmNext" aria-label="Next photograph"><i data-icon="right"></i></button>
+   <button id="filmClose" aria-label="Close photo tour"><i data-icon="close"></i></button>
+  </div>
+ </aside>
  <div class="right">
   <button id="north" class="glass" title="Reset look direction" aria-label="Face travel direction"><i data-icon="compass"></i><small id="azimuth">N</small></button>
   <button id="changeView" title="Change camera (C)" class="glass" aria-label="Third person"><i data-icon="eye"></i></button>
