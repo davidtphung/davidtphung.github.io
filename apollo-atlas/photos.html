@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Photography · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="Apollo photography and surface walks"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/photos-KS_u2KwQ.js"></script>
+<title>Photography · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="Apollo photography and surface walks"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/photos-KRN5ISfB.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
@@ -7,17 +7,18 @@
   <link rel="modulepreload" crossorigin href="./assets/field-film-DuRlLyuY.js">
   <link rel="modulepreload" crossorigin href="./assets/local-scans-CZShSFZc.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
-  <link rel="modulepreload" crossorigin href="./assets/scan-view-DJcw4RXd.js">
+  <link rel="modulepreload" crossorigin href="./assets/scan-view-D8oOs_Rg.js">
   <link rel="modulepreload" crossorigin href="./assets/leo-film-BkKc9jm4.js">
   <link rel="modulepreload" crossorigin href="./assets/early-events-CDBeAfZ6.js">
   <link rel="modulepreload" crossorigin href="./assets/stereo14-DFnQeIvB.js">
   <link rel="modulepreload" crossorigin href="./assets/leo-context-qigijuo1.js">
   <link rel="modulepreload" crossorigin href="./assets/flight-plates-BQc14Y5T.js">
   <link rel="modulepreload" crossorigin href="./assets/frame-context-BQDkv703.js">
-  <link rel="modulepreload" crossorigin href="./assets/sweep-index-C9Mpqn8Z.js">
+  <link rel="modulepreload" crossorigin href="./assets/photo-model-DNDotG2h.js">
+  <link rel="modulepreload" crossorigin href="./assets/sweep-index-uDk0Zjp5.js">
   <link rel="stylesheet" crossorigin href="./assets/scan-view-BN-2-JZW.css">
   <link rel="stylesheet" crossorigin href="./assets/leo-film-BFpvky55.css">
-  <link rel="stylesheet" crossorigin href="./assets/photos-DEiMjqcB.css">
+  <link rel="stylesheet" crossorigin href="./assets/photos-BjgJ63tA.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
   <link rel="stylesheet" crossorigin href="./assets/collection-dQ1t6H8f.css">
 </head>
@@ -31,7 +32,28 @@
 <div class="gallery-summary"><p id="total" role="status"></p><a href="#type=field" id="fieldExample" hidden>Surface field scans →</a><a href="#m=8&amp;type=disc8" id="earlyExample" hidden>Measure Earth on film →</a><a href="#m=12&amp;type=surveyor&amp;id=AS12-48-7134&amp;view=stereo" id="probeExample" hidden>Inspect Surveyor III in 3D →</a><a href="#m=17&amp;type=station2&amp;id=AS17-137-20908&amp;view=stereo" id="stationExample" hidden>Explore a boulder in 3D →</a><a href="#m=17&amp;type=camera&amp;id=AS17-151-23106&amp;view=optics" id="cameraExample" hidden>Explore an orbital camera view →</a></div>
 <section id="scanShelf" hidden aria-label="Original scan access">
  <div><b id="scanStats"></b><p>Open a scan to load and verify the original. Choose Use preview to skip the full download.</p></div>
- <button id="scanExport" title="Download the filtered index with URLs, content IDs, source credits and route links">Export index ↓</button>
+ <div class="scanActions">
+  <a id="scanMap" class="btn" href="./">Moon map →</a>
+  <button id="downloadScans" aria-controls="scanDownloads" aria-expanded="false">Offline originals ↓</button>
+  <button id="scanExport" title="Download the filtered index with URLs, content IDs, source credits and route links">Export index ↓</button>
+ </div>
+ <section id="scanDownloads" hidden aria-labelledby="downloadHeading">
+  <h2 id="downloadHeading">Original JPEGs</h2>
+  <strong id="batchSummary"></strong>
+  <p id="batchSpace"></p>
+  <progress id="batchMeter" max="1" value="0" aria-label="Checked originals"></progress>
+  <p id="batchNotice" role="status" aria-live="polite"></p>
+  <div class="scanActions">
+   <button id="batchCache" aria-describedby="batchSummary batchSpace">Save in browser</button>
+   <button id="batchDrive" hidden aria-describedby="batchSummary batchWarning">Save to a folder</button>
+   <button id="batchStop" hidden>Pause download</button>
+   <a id="batchSaved" href="#scans=1&amp;type=saved" hidden>View saved</a>
+   <a id="batchAll" href="#scans=1&amp;offline=1" hidden>All originals</a>
+  </div>
+  <p id="batchWarning">Keep this tab open. Each original is checked against its archive ID. The full set can take days. Resume to the same destination. Your browser may evict saved files.</p>
+  <p id="batchFolder" hidden>Choose a dedicated folder on a drive with enough free space. Existing images stay intact. Connect the folder under Use local originals to browse it here.</p>
+  <p>Save the <a href="./offline.html#photos">photo library</a> for offline navigation. <a id="batchRights" download>Catalog and rights</a> · NASA / Project Apollo Archive</p>
+ </section>
 </section>
 <div class="photo-tools"><details id="timingAudit"><summary>Scan coverage by mission</summary><section>Loading timing counts…</section></details>
 <details id="attachScans"><summary id="attachSummary">Use local originals</summary>

@@ -16,6 +16,11 @@
   pin:'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0m-4 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
   fly:'m7 13 5 4c7-4 9-9 9-14-6 0-11 3-14 10Zm3-5H6l-4 5h5m9 1v5l-5 3 1-5M7 17l-4 4M16 8h-1v1h1z',
   orbit:'M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0M7 10c-14 13 3 7 11 0 5-5 4-6-1-5',
+  layers:'M2 7l10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5',
+  moon:'M20.8 14.8a9.2 9.2 0 0 1-11.6-11.6 9.2 9.2 0 1 0 11.6 11.6Z',
+  panorama:'M2 5q10 4 20 0v14q-10-4-20 0Zm0 11 6-6 4 4 4-3 6 5',
+  film:'M3 4h18v16H3zm4 0v16M17 4v16M3 9h4m10 0h4M3 15h4m10 0h4',
+  tools:'M3 7h3m5 0h10M3 17h10m5 0h3M6 4h5v6H6zm7 10h5v6h-5z',
   walk:'M15 4a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0M5 13l2-4 5-2 4 5 4 1m-8-6-2 7 5 3v5m-5-8-2 5-4 2',
   photo:'M3 7h5l2-3h4l2 3h5v13H3zm13 6a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
   chart:'M3 20h18L15 7l-3 6-4-4zm2-16h3',
@@ -36,6 +41,7 @@
  }
  const initial=new URLSearchParams(location.search)
  remember(Number(initial.get('m')||initial.get('site')))
+ window.addEventListener('atlas-landing',e=>remember(Number(e.detail)))
  document.addEventListener('change',e=>{
   if(e.target.matches('select#mission,select#site'))remember(Number(e.target.value))
  })
@@ -60,6 +66,10 @@
   const current=()=>{
    const params=new URLSearchParams(location.search)
    if(file==='index.html'&&location.hash.includes('/systems'))return 'Systems web'
+   if(file==='index.html')return ({layers:'Map layers',origins:'Moon origins',phase:'Moon now',orbit:'LRO orbit',field:'Site map',panorama:'Panoramas',findEvidence:'Search evidence',structure:'Archive',advanced:'Tools'})[params.get('explore')]
+   if(file==='profiles.html')return location.hash.startsWith('#art')?'Artemis profiles':location.hash.includes('program=1')?'Apollo program':location.hash.startsWith('#a13')?'Apollo 13':'Flight paths'
+   if(file==='photos.html')return new URLSearchParams(location.hash.slice(1)).has('offline')?'Offline originals':'Photographs'
+   if(file==='evidence.html')return ({radio:'Mission radio',film:'Mission footage'})[params.get('tab')]||''
    if(file==='gps.html')return params.has('missions')||document.querySelector('#missionPanel:not([hidden])')?'Missions':'Moon GPS'
    if(file==='worlds.html')return ({ladder:'Climb into Eagle',cabin:'Inside Eagle'})[params.get('board')]||(location.hash==='#rover'?'Drive the rover':'Explore the landing site')
    if(file==='ground.html')return names[scenes.indexOf(params.get('scene'))]||'Surface walk'
@@ -67,7 +77,7 @@
   const page=current()
   if(file==='index.html'&&!page)box.querySelector('footer a').setAttribute('aria-current','page')
   const link=([title,subtitle,path,id,color])=>{
-   const here=page?page===title||page==='Surface walk'&&title==='Walk the route':path.split(/[?#]/)[0]===file
+   const here=page!==undefined?page===title:path.split(/[?#]/)[0]===file
    return `<a href="${base+path}" ${here?'aria-current="page"':''} style="--key:${color||'#85c8ff'}"><i>${icon(id)}</i><div>${title}<span>${subtitle}</span></div>${icon(here?'here':'next')}</a>`
   }
   let active=0
@@ -76,36 +86,48 @@
    for(const x of box.querySelectorAll('[data-group]'))x.setAttribute('aria-pressed',!q&&x.dataset.group==active)
    const site=places[landings.indexOf(m)],drive=m>=15?m:15
    const lunar='#64e6bc',gold='#ffbe78',lilac='#caacff'
+   const driveLink=['Lunar drive','Apollo '+m+' · '+site,'rover.html?site='+m,'drive',gold]
+   const walkLink=['Surface walk','Walk the route · Apollo '+m+' · '+site,'ground.html?m='+m,'walk',lunar]
    const groups=[[
     ['Moon GPS','Plan a route between landing sites','gps.html','gps'],
-    ['Lunar drive','Apollo '+m+' · '+site,'rover.html?site='+m,'drive',gold],
-    ['Surface walk','Apollo '+m+' · '+site,'ground.html?m='+m,'walk',lunar],
+    ['Map layers','Terrain, landmarks and film outlines','./?explore=layers','layers',lunar],
+    ['Moon now','Live phase, sunlight and distance','./?explore=phase','moon',gold],
     ['Missions','Landers, reflectors and future missions','gps.html?missions=1','pin',gold],
+    driveLink,walkLink,
     ['Fly Apollo 11','From liftoff to touchdown · 14 chapters','flight11.html','fly'],
-    ['Flight paths','Apollo and Artemis timelines','profiles.html','orbit'],
+    ['Flight paths','Apollo mission timelines','profiles.html','orbit'],
     ['Apollo 13','Launch, accident and safe return','profiles.html#a13?elapsed=0&pad=1','fly',gold],
+    ['Artemis profiles','Orion trajectories and mission plans','profiles.html#art1','orbit',gold],
     ['Apollo program','History, Florida launch pads and crew','profiles.html#a11?elapsed=0&program=1','book',lilac],
-    ['Photographs','14,177 archive scans','photos.html#scans=1','photo',lilac]
+    ['LRO orbit','Replay a Lunar Reconnaissance Orbiter pass','./?explore=orbit&track=lro','orbit'],
+    ['Moon origins','Formation and cultural stories','./?explore=origins','chart',lunar],
+    ['Atlases','Earth, Galaxy and Brain','maps.html?view=earth','chart']
    ],[
-    ['Walk the route','Elevation, mission clock and crew tracks','ground.html?m='+m,'walk',lunar],
+    ['Site map','Apollo '+m+' · Crew tracks and stations','./?explore=field&m='+m,'map',lunar],
+    ['Panoramas','Apollo '+m+' · Browse photo stations','./?explore=panorama&m='+m,'panorama',lilac],
+    walkLink,driveLink,
     ['Explore the landing site','Suit, lander and photography','worlds.html?m='+m,'chart',lunar],
     ['Drive the rover','Apollo '+drive+' · '+places[landings.indexOf(drive)],'worlds.html?m='+drive+'#rover','drive',gold],
+    ['Climb into Eagle','Apollo 11 · Ladder and hatch','worlds.html?m=11&board=ladder','fly'],
+    ['Inside Eagle','Apollo 11 · Crew station','worlds.html?m=11&board=cabin','orbit'],
     ...scenes.flatMap((s,j)=>{
      const n=landings[j]||17
      return q||n===m?[[names[j],'Photo reconstruction · Apollo '+n,'ground.html?m='+n+'&scene='+s,'photo',lilac]]:[]
-    }),
-    ['Climb into Eagle','Apollo 11 · ladder and hatch','worlds.html?m=11&board=ladder','fly'],
-    ['Inside Eagle','Apollo 11 · crew station','worlds.html?m=11&board=cabin','orbit']
+    })
    ],[
+    ['Search evidence','Look up records across missions','./?explore=findEvidence','glass',lunar],
+    ['Archive','Browse by record type and source','./?explore=structure','layers'],
+    ['Photographs','14,177 archive scans','photos.html#scans=1','photo',lilac],
+    ['Mission footage','Film and television archive links','evidence.html?tab=film','film',lilac],
+    ['Mission radio','Recordings and source notes','evidence.html?tab=radio','radio',lunar],
     ['Reading room','Reports, transcripts and designs','documents.html','book',lilac],
+    ['Observations','Crew accounts and photographic evidence','observations.html','glass',lilac],
     ['Systems web','Spacecraft and components','mission/#/systems','orbit'],
     ['Supply chain','Saturn V and contractors','works.html#map','map',gold],
-    ['Mission radio','Recordings and source notes','evidence.html?tab=radio','radio',lunar],
-    ['Observations','Crew accounts and photographic evidence','observations.html','glass',lilac],
-    ['Atlases','Earth, Galaxy and Brain','maps.html?view=earth','chart'],
-    ['Offline library','Save missions and the score','offline.html','save',lunar]
+    ['Offline originals','Save full-resolution photo scans','photos.html#scans=1&offline=1','save',lunar],
+    ['Offline library','Save missions, panoramas and the score','offline.html','save',lunar],
+    ['Tools','Advanced views and analysis','./?explore=advanced','tools']
    ]]
-   groups[1].unshift(groups[0][1])
    const rows=q?[...new Set(groups.flat())].filter(r=>q.split(/\s+/).every(word=>(r[0]+' '+r[1]+' '+r[2]).toLowerCase().includes(word))):groups[active]
    menu.innerHTML=(active===1&&!q?`<label>Landing site<select>${landings.map((n,j)=>`<option value="${n}" ${m===n?'selected':''}>${n} · ${places[j]}</option>`).join('')}</select></label>`:'')+(rows.map(link).join('')||'<p role="status">No matches. Try “drive” or “radio”.</p>')
    menu.scrollTop=0
@@ -127,8 +149,8 @@
   box.querySelector('#nav-close').onclick=()=>box.close()
   box.onclick=e=>{if(e.target===box&&(e.offsetX<0||e.offsetX>box.offsetWidth||e.offsetY<0||e.offsetY>box.offsetHeight))box.close()}
   box.onclose=()=>{box.remove();if(!root.querySelector('dialog[open]'))last?.focus({preventScroll:true})}
-  if(['worlds.html','ground.html'].includes(file))active=1
-  if(['documents.html','works.html','evidence.html','observations.html','maps.html','offline.html'].includes(file)||page==='Systems web')active=2
+  if(['worlds.html','ground.html','rover.html'].includes(file)||['Site map','Panoramas'].includes(page))active=1
+  if(['documents.html','works.html','evidence.html','observations.html','photos.html','offline.html'].includes(file)||['Systems web','Search evidence','Archive','Tools'].includes(page))active=2
   render()
   if(matchMedia('(pointer:fine)').matches)search.autofocus=true
   box.showModal()

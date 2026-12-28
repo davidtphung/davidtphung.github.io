@@ -7,23 +7,24 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung">
 <link rel="apple-touch-icon" href="./touch.png"><link rel="manifest" href="./atlas.webmanifest"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites">
-  <script type="module" crossorigin src="./assets/index-DbCysO-J.js"></script>
+  <script type="module" crossorigin src="./assets/index-VbgQfOqJ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
   <link rel="modulepreload" crossorigin href="./assets/links-only-PCa1T69J.js">
   <link rel="modulepreload" crossorigin href="./assets/flash-sources-CpVN2u2I.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-DMEqKZHN.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-CvJsurlD.js">
   <link rel="modulepreload" crossorigin href="./assets/world-hardware-data-ClLzhLdi.js">
-  <link rel="modulepreload" crossorigin href="./assets/gps-mission-data-Bv3zBi-t.js">
+  <link rel="modulepreload" crossorigin href="./assets/gps-sphere-CCg-GfU0.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-C5BaIMQ3.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-DcPjSqlN.js">
+  <link rel="modulepreload" crossorigin href="./assets/photo-model-DNDotG2h.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
   <link rel="modulepreload" crossorigin href="./assets/early-events-CDBeAfZ6.js">
-  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CvsD05U_.js">
-  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-d1DU8B5e.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-B6XnUKhS.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-cE8OUOcw.js">
   <link rel="modulepreload" crossorigin href="./assets/_commonjsHelpers-CqkleIqs.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BkFANTi_.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BnbgMgH4.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
 </head>
 <body>
@@ -33,21 +34,22 @@
  <div class="tools">
   <div id="researchTools">
    <button id="findEvidence" aria-label="Search the evidence index"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Search <kbd>/</kbd></span></button>
-   <button id="layers">Layers</button><button id="gaps">Gap map</button><button id="structure">Data structure</button><button id="sources">Sources</button>
+   <button id="layers">Layers<span id="layerCount"></span></button><button id="origins">Origins</button><button id="structure">Archive</button><button id="saveMedia">Offline</button>
   </div>
-  <button id="journey">Journey <svg width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 14 14 4M4 4h10v10"/></svg></button><span data-score-slot></span>
+  <button id="journey">Launch <svg width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 14 14 4M4 4h10v10"/></svg></button><span data-score-slot></span>
  </div>
 </header>
 <main>
-<div id="quick"><button id="gps">Moon GPS</button><button id="flight">Flight paths</button><button id="worlds">Walk</button><button id="rover">Drive</button><button id="photos">Photos</button><button popovertarget="extras">More</button></div>
-<div popover id="extras"><div class="extraTop"><strong>Explore Apollo</strong><button popovertarget="extras" aria-label="Close more options">×</button></div>
-<div class="extraStudy"><button id="altArtemis">Artemis</button><button id="search">Library</button><button id="orbital">Lunar atlas</button><button id="return8">Apollo 8 return</button><button id="study8">Flash study</button><button id="listen">Replay</button><button id="share" aria-label="Share view"></button></div><div id="discover"><a href="./flight11.html">Fly Apollo 11 <span>Launch to touchdown →</span></a><a href="./gps.html?missions=1">Moon missions <span>Landings &amp; mirrors →</span></a><a href="./worlds.html?m=11&amp;board=cabin">Inside Eagle <span>Open the hatch →</span></a><a href="./ground.html?m=11&amp;scene=seismic">Surface in 3D <span>Walk the photographs →</span></a><a href="./works.html">Saturn V <span>Open the 3D stack →</span></a><a href="./descent.html">Land Eagle <span>Fly Apollo 11 →</span></a><a href="./works.html#map">Supply chain <span>Map contractors →</span></a><a href="./mission/#/systems">Systems web <span>Connect the parts →</span></a><a href="./evidence.html">Evidence <span>Reports &amp; sightings →</span></a><a href="./documents.html">Reading room <span>Search transcripts →</span></a><a href="./rover.html?site=15">Globe drive <span>Travel between sites →</span></a><a href="./evidence.html?id=agency-dac">Mission film <span>Inspect 16 mm records →</span></a><a href="./observations.html">Light flashes <span>Read the crew logs →</span></a><a href="./earth.html#art2">Artemis II <span>Watch Earthset →</span></a><a href="./earth.html">Earth lab <span>Inspect Earthrise →</span></a><a href="./flights.html">Flight records <span>Read the reports →</span></a><a href="./evidence.html?tab=radio">Mission audio <span>Hear the crews →</span></a><a href="./mission/walk.html#apollo_11" id="walk">Photo walks <span>38 panoramas →</span></a><a href="./worlds.html?m=11#tour">Surface film <span>Play tour →</span></a><a href="./rocks.html#id=74220">Lunar samples <span>Rocks &amp; spectra →</span></a><a href="./compare.html#a=11&amp;b=17">Compare missions <span>Flight data →</span></a><a href="./orbit.html#m=8&mode=window">Earthrise <span>Orbit view →</span></a><a href="./science.html">Moonquakes <span>Seismic network →</span></a><a href="./replay.html#m=11">Mission replay <span>Voice &amp; film →</span></a><a href="./offline.html">Offline <span>Save landing sites →</span></a><a href="./worlds.html?m=17#light">Light &amp; film <span>Camera studies →</span></a><a href="./film.html">Film magazines <span>49 rolls →</span></a></div><div id="advanced"><button id="globe">Reset globe</button><button id="surface">Site maps</button><button id="mapped">Mapped Moon</button><button id="archive">Archive search</button><button id="systems">Systems</button><button id="research">Analysis</button><button id="playAll">Play all flights</button><button id="index3d">3D index</button></div><div id="views" aria-label="Explore"><button data-view="gallery">Highlights</button><button data-view="terrain">Terrain</button><button data-view="lm">Hardware</button><button data-view="earth">Earth</button><button data-view="audio">Audio</button></div></div><div id="space"><canvas id="stars"></canvas><canvas id="scene" tabindex="0" aria-label="Lunar globe. Use arrow keys to rotate, plus and minus to zoom."></canvas><div id="pins"></div></div>
+<div id="quick"><button id="gps">Moon GPS</button><button id="flight">Flight paths</button><button id="worlds">Walk</button><button id="rover">Drive</button><button id="photos">Photos</button><button id="menuAll" data-modes aria-label="More views">More</button></div>
+<div popover id="extras"><div class="extraTop"><strong>Research tools</strong><button popovertarget="extras" aria-label="Close more options">×</button></div>
+<div class="extraStudy"><button id="gaps">Gap map</button><button id="sources">Sources</button><button id="altArtemis">Artemis</button><button id="search">Library</button><button id="orbital">Lunar atlas</button><button id="return8">Apollo 8 return</button><button id="study8">Flash study</button><button id="listen">Replay</button><button id="share" aria-label="Share view"></button></div><div id="discover"><a href="./mission/walk.html#apollo_11" id="walk">Photo walks</a><a href="./offline.html">Offline storage</a></div><div id="advanced"><button id="globe">Reset globe</button><button id="surface">Site maps</button><button id="mapped">Mapped Moon</button><button id="archive">Archive search</button><button id="systems">Systems</button><button id="research">Analysis</button><button id="playAll">Play all flights</button><button id="index3d">3D index</button></div><div id="views" aria-label="Explore"><button data-view="gallery">Highlights</button><button data-view="terrain">Terrain</button><button data-view="lm">Hardware</button><button data-view="earth">Earth</button><button data-view="audio">Audio</button></div></div><div id="space"><canvas id="stars"></canvas><canvas id="scene" tabindex="0" aria-label="Lunar globe. Use arrow keys to rotate, plus and minus to zoom."></canvas><div id="pins"></div></div>
 
 <section id="info"><label for="mission">Mission</label><div class="select"><select id="mission"></select></div>
- <div id="summary"></div><div class="openPair"><button id="open">Explore records</button><button id="inspectMission">Coverage</button></div>
+ <div id="summary"></div><div class="openPair"><button id="open">Site map</button><button id="inspectMission">Records</button></div>
+ <button id="field"><img id="fieldThumb" alt=""><span>View panoramas <b><svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M3 15 15 3M5 3h10v10"/></svg></b></span></button>
  <button id="previewShot"><img src="./media/AS11-40-5962.jpg" alt=""><span>Little West crater<small>AS11-40-5962</small></span></button>
 </section>
-<div id="dock"><button id="phaseNow"></button></div>
+<div id="dock"><button id="standardLight" hidden>Map light</button><button id="phaseNow"></button></div>
 <div class="controls"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="center" aria-label="Reset globe"></button><button id="grid" aria-label="Toggle graticule" aria-pressed="false"></button></div>
 <div class="legend"><a class="by" aria-label="Built by @davidtphung on X" target="_blank" rel="noopener noreferrer" href="https://x.com/davidtphung"><span>Built by </span><b>@davidtphung</b></a></div>
 </main>
