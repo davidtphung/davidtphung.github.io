@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Apollo Atlas linked evidence export v1",
+  "type": "object",
+  "required": ["version", "base", "clock", "entries", "missions", "unavailable"],
+  "properties": {
+    "version": {"const":1},
+    "base": {"type":"string","description":"Resolve href and other local links relative to this directory."},
+    "clock": {"type":"string"},
+    "unavailable": {"$ref":"#/definitions/textList","description":"Catalogs which failed to load. Counts may be partial when nonempty."},
+    "entries": {"type":"array","items":{"$ref":"#/definitions/record"}},
+    "missions": {"type":"array","items":{"$ref":"#/definitions/coverage"}}
+  },
+  "definitions": {
+    "textList": {"type":"array","items":{"type":"string"}},
+    "text": {"type":"string","minLength":1},
+    "count": {"type":"integer","minimum":0},
+    "mission": {"type":"string","pattern":"^(a(1|[4-9]|1[0-7])|astp)$"},
+    "record": {
+      "type":"object",
+      "required":["id","kind","m","title","detail","href","source","status","confidence","rights","flags"],
+      "properties":{
+        "id":{"$ref":"#/definitions/text","description":"Unique key within this snapshot. The prefix identifies the record type."},
+        "kind":{"enum":["mission","day","event","photo","scan","document","observation","system","sample","source","audio"]},
+        "m":{"anyOf":[{"const":""},{"$ref":"#/definitions/mission"}],"description":"Empty for program-level, shared or unassigned records."},
+        "missions":{"type":"array","items":{"$ref":"#/definitions/mission"},"minItems":2},
+        "title":{"$ref":"#/definitions/text"},
+        "detail":{"type":"string"},
+        "href":{"$ref":"#/definitions/text"},
+        "source":{"$ref":"#/definitions/text"},
+        "status":{"enum":["VERIFIED","DERIVED","INFERRED"]},
+        "confidence":{"enum":["low","medium","high","unrated"]},
+        "rights":{"$ref":"#/definitions/text"},
+        "flags":{"$ref":"#/definitions/textList"},
+        "day":{"type":"integer","minimum":1,"description":"One-based interval of 24 hours from the US launch epoch."},
+        "t":{"type":"number","description":"Elapsed seconds. Can be a replay cue, not an exposure time."},
+        "utc":{"type":"string","description":"UTC as supplied or computed from t and launch epoch."},
+        "from":{"type":"number","description":"Lower bound of a time window, in seconds."},
+        "to":{"type":"number","description":"Upper bound or end of a mission day, in seconds."},
+        "photo":{"$ref":"#/definitions/text","description":"Frame ID. For a sample, the first related frame."},
+        "frames":{"$ref":"#/definitions/textList","description":"All frame IDs linked by the sample catalog."},
+        "scan":{"$ref":"#/definitions/text","description":"Individual edition ID."}
+      }
+    },
+    "coverage":{
+      "type":"object","required":["id","name","photos","scans","timed","intervals","untimed","conflicts","counts","gaps"],
+      "properties":{
+        "id":{"$ref":"#/definitions/mission"},
+        "name":{"$ref":"#/definitions/text"},
+        "photos":{"$ref":"#/definitions/count"},
+        "scans":{"$ref":"#/definitions/count"},
+        "timed":{"$ref":"#/definitions/count"},
+        "intervals":{"$ref":"#/definitions/count"},
+        "untimed":{"$ref":"#/definitions/count"},
+        "conflicts":{"$ref":"#/definitions/count"},
+        "gaps":{"$ref":"#/definitions/textList"},
+        "counts":{"type":"object","additionalProperties":{"$ref":"#/definitions/count"}}
+      }
+    }
+  }
+}
