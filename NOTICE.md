@@ -1345,6 +1345,12 @@ Meta Platforms, Inc. and affiliates · Universal Brain Model 0.1.1 and NeuroAI 0
 Please cite Hammer J, Kajsova M, Kalina A, Krysl D, Fabera P, Kudr M, Jezdik P, Janca R, Krsek P, Marusic P (2024) Antagonistic behavior of brain networks mediated by low-frequency oscillations: electrophysiological dynamics during internal-external attention switching. Communications Biology 7:1105, doi:10.1038/s42003-024-06732-2, and the data record doi:10.5281/zenodo.12796062. NEMAR derivative 10.82901/nemar.nm000404 v1.0.2 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · Checked timing against markers and channel labels against coordinates, removed personal metadata, numbered files, converted six-decimal fractions to millionths, added quality flags, splits and order controls.
 ```
 
+## Movie · clocks and locations
+
+```text
+Keles U, Dubois J, Le KJM, Tyszka JM, Kahn DA, Reed CM, Chung JM, Mamelak AN, Adolphs R, Rutishauser U (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data 11, 214. DOI 10.1038/s41597-024-03029-1. DANDI 000623 version 0.240227.2023, NEMAR nm000357 version 1.0.0 and OpenNeuro ds004798 version 1.0.5. Stripped technical fields. Compared task onsets and session-qualified coordinates. Matched declared NWB keys. No payloads verified. NEMAR and DANDI CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · OpenNeuro CC0. Timing rounded to microseconds. No movie, imaging or response data.
+```
+
 ## Galaxy · evidence map
 
 ```text

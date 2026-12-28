@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1914392,
-    "sha256": "ae2dbdc95b37d623df091a40a161914cf58077ce4a4afcd41a44793560a66cd8"
+    "bytes": 1942943,
+    "sha256": "966dc5d49ca89481bef74cd356b5920cee7d9dd0da8388f5384eb17962f914c1"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4544,6 +4544,17 @@
           "path": "depth-map-0.ef75a2141bb9bcbc2cb5.bin",
           "length": 40814,
           "sha256": "ef75a2141bb9bcbc2cb5be19ca7d3a8695bccd67bb09b064df10cc8c6e46181e"
+        }
+      ]
+    },
+    "movie-clocks": {
+      "bytes": 1516805,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "movie-clocks-0.4483eb7c66e49899d97d.bin",
+          "length": 1516805,
+          "sha256": "4483eb7c66e49899d97d852d0e2209c49c51d28590ff7daf9603ea0139873d2c"
         }
       ]
     },
