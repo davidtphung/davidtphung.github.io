@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1749755,
-    "sha256": "ea4dc092b4373a1558c36398ef6d6f4474f57f59bbdeacc333504baf81cad842"
+    "bytes": 1996827,
+    "sha256": "13d602a9bdb5ee0acf684e3ecbfab08e30ac37977ae1db58d929ad5a3f459c16"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4302,6 +4302,138 @@
           "path": "motor-trials-09-0.fa0295d66e5cefe32688.bin",
           "length": 147454,
           "sha256": "fa0295d66e5cefe3268869c2d43a2a0be78a65bd350cf12073e02b2cb82d21d8"
+        }
+      ]
+    },
+    "visual-exo-01-02": {
+      "bytes": 2229264,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-01-02-0.c7f7d48320f43e2404b6.bin",
+          "length": 2229264,
+          "sha256": "c7f7d48320f43e2404b671bd64ee115a1e0a2927b42617b449cf082f20f5c1d7"
+        }
+      ]
+    },
+    "visual-exo-02-02": {
+      "bytes": 2213485,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-02-02-0.06c1f893fcd847900248.bin",
+          "length": 2213485,
+          "sha256": "06c1f893fcd8479002485b27bea54cf28aaa5d3a02afbfa399727d07c5cdcd50"
+        }
+      ]
+    },
+    "visual-exo-04-02": {
+      "bytes": 2205809,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-04-02-0.ff56153969399b033a1a.bin",
+          "length": 2205809,
+          "sha256": "ff56153969399b033a1af87cfffeab1e68e6e3b7520b70bbc52db5f6c013af6d"
+        }
+      ]
+    },
+    "visual-exo-05-02": {
+      "bytes": 2125083,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-05-02-0.abd76a90bd33bb5eb7a0.bin",
+          "length": 2125083,
+          "sha256": "abd76a90bd33bb5eb7a059217118294f93306948731d09cb5bb91bbc35e71b86"
+        }
+      ]
+    },
+    "visual-exo-06-02": {
+      "bytes": 2173311,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-06-02-0.5dbe405e9ec4bfd90cf2.bin",
+          "length": 2173311,
+          "sha256": "5dbe405e9ec4bfd90cf271c7eec373ea96562c01ac476319d0d18131ecdd9345"
+        }
+      ]
+    },
+    "visual-exo-07-03": {
+      "bytes": 2231489,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-07-03-0.3e599e33c21164af192b.bin",
+          "length": 2231489,
+          "sha256": "3e599e33c21164af192b9cb48098d5c17d4236d745e16d86bbf4bb0caa390401"
+        }
+      ]
+    },
+    "visual-exo-08-03": {
+      "bytes": 1987380,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-08-03-0.bf80a2fa41a233ed56bf.bin",
+          "length": 1987380,
+          "sha256": "bf80a2fa41a233ed56bf369fa8ed1b61a044a35655458b92a2195e2c954e3d94"
+        }
+      ]
+    },
+    "visual-exo-09-02": {
+      "bytes": 2147915,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-exo-09-02-0.a990646cb074835a1c7d.bin",
+          "length": 2147915,
+          "sha256": "a990646cb074835a1c7dff8a3482d854347cfef8ce183a58e70c251516bd4485"
+        }
+      ]
+    },
+    "visual-led-01-04": {
+      "bytes": 2706455,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-led-01-04-0.3cbd67ba37ca42cc712d.bin",
+          "length": 2706455,
+          "sha256": "3cbd67ba37ca42cc712d3c66c452fc69e629cbf6dd3b85f89592c6496d6c2247"
+        }
+      ]
+    },
+    "visual-led-02-04": {
+      "bytes": 2776124,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-led-02-04-0.758858bab41b5628a3bc.bin",
+          "length": 2776124,
+          "sha256": "758858bab41b5628a3bc9084e4acfe41f0b35d45aa08ca4ee700a339fab9b574"
+        }
+      ]
+    },
+    "visual-led-03-04": {
+      "bytes": 2766108,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-led-03-04-0.b89703ae9eed4fc68890.bin",
+          "length": 2766108,
+          "sha256": "b89703ae9eed4fc6889060b525ec23fa817f6b334661bb49d28967165a20d437"
+        }
+      ]
+    },
+    "visual-led-04-04": {
+      "bytes": 2813180,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "visual-led-04-04-0.8f6d8fa12a552aa907a1.bin",
+          "length": 2813180,
+          "sha256": "8f6d8fa12a552aa907a1bba50bad4c26ffad71404e54cd3da77cc9195effd131"
         }
       ]
     },

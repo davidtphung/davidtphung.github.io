@@ -1215,6 +1215,37 @@ Kai J. Miller, Dora Hermes, Christopher J. Honey, Adam O. Hebb, Nick F. Ramsey, 
 Brainweave changes include pseudonymous session numbering, selection of windows and channels, unit conversion, aggregation of glove traces, quality checks, spectral summaries, illustrative classification and interactive plots. Results and judgments are our own. No personal medical interpretation. Source sensor categories remain in the study frame. No transformation to an atlas, inference of identity or assertion about private intent.
 ```
 
+## Ledger · listening conversion
+
+```text
+NeuroAtlas listening data notice
+
+Credit for the released measurements and derived displays
+Ludovic Bellier, Anaïs Llorens, Déborah Marciano, Aysegul Gunduz, Gerwin Schalk,
+Peter Brunner and Robert T. Knight (2023). Music can be reconstructed from
+human auditory cortex activity using nonlinear decoding models.
+PLOS Biology 21(8), e3002176. https://doi.org/10.1371/journal.pbio.3002176
+Data https://doi.org/10.5281/zenodo.7876019
+BIDS packaging by the iEEG-NEMAR campaign, https://doi.org/10.82901/nemar.nm000356
+License https://creativecommons.org/licenses/by/4.0/
+
+NLT143 RESEARCH selected P01, kept the published high-frequency activity for
+55 unflagged contacts, converted to little-endian float32, retained the
+source positions and mask for 64 contacts and produced summary graphics,
+pairwise correlations and a comparison of two time intervals. Preserve
+attribution and the license link. Mark any further modifications. The
+authors and institutions have not endorsed this viewer.
+
+The following original NEMAR notice applies to the data. It grants no rights
+to the commercial song. Its README refers to the upstream NEMAR README at
+https://github.com/nemarDatasets/nm000356/blob/40c5b9c4c7f02c41f4ddaab2437773262f6d8a70/README.md
+
+This dataset is a BIDS packaging of Zenodo record 10.5281/zenodo.7876019, released by its authors under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+The music stimulus files of that record are not included (third-party copyright; see README).
+```
+
 ## Galaxy · evidence map
 
 ```text
