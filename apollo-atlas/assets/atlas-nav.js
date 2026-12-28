@@ -83,6 +83,8 @@
     ['Missions','Landers, reflectors and future missions','gps.html?missions=1','pin',gold],
     ['Fly Apollo 11','From liftoff to touchdown · 14 chapters','flight11.html','fly'],
     ['Flight paths','Apollo and Artemis timelines','profiles.html','orbit'],
+    ['Apollo 13','Launch, accident and safe return','profiles.html#a13?elapsed=0&pad=1','fly',gold],
+    ['Apollo program','History, Florida launch pads and crew','profiles.html#a11?elapsed=0&program=1','book',lilac],
     ['Photographs','14,177 archive scans','photos.html#scans=1','photo',lilac]
    ],[
     ['Walk the route','Elevation, mission clock and crew tracks','ground.html?m='+m,'walk',lunar],
