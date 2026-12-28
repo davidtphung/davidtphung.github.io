@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1977817,
-    "sha256": "1510a4d90e88bfd87918d3e6c27e092e90128b9f8297c3a71bd79a594114989f"
+    "bytes": 1914392,
+    "sha256": "ae2dbdc95b37d623df091a40a161914cf58077ce4a4afcd41a44793560a66cd8"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4437,6 +4437,17 @@
         }
       ]
     },
+    "spectrum-check": {
+      "bytes": 65961,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "spectrum-check-0.be62536f0901a4e79a31.bin",
+          "length": 65961,
+          "sha256": "be62536f0901a4e79a31eb38a265ce096a8f595e80bfa669e3f833b313251bd9"
+        }
+      ]
+    },
     "calibration-features": {
       "bytes": 372124,
       "gzip": false,
@@ -4522,6 +4533,17 @@
           "path": "bench-catalog-0.bc2cccf7d603cb591b57.bin",
           "length": 72260,
           "sha256": "bc2cccf7d603cb591b578a5bd6b4cd7663690994065f4a077f2be978a152b4c3"
+        }
+      ]
+    },
+    "depth-map": {
+      "bytes": 40814,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "depth-map-0.ef75a2141bb9bcbc2cb5.bin",
+          "length": 40814,
+          "sha256": "ef75a2141bb9bcbc2cb5be19ca7d3a8695bccd67bb09b064df10cc8c6e46181e"
         }
       ]
     },

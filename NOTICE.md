@@ -1339,6 +1339,12 @@ The geometry test uses [Universal Brain Model](https://github.com/facebookresear
 Meta Platforms, Inc. and affiliates · Universal Brain Model 0.1.1 and NeuroAI 0.5.0 · MIT code · weights CC BY-NC 4.0 excluded. Task citations and BIDS header references are available in the study map. No new participant files.
 ```
 
+## Depth · switch markers
+
+```text
+Please cite Hammer J, Kajsova M, Kalina A, Krysl D, Fabera P, Kudr M, Jezdik P, Janca R, Krsek P, Marusic P (2024) Antagonistic behavior of brain networks mediated by low-frequency oscillations: electrophysiological dynamics during internal-external attention switching. Communications Biology 7:1105, doi:10.1038/s42003-024-06732-2, and the data record doi:10.5281/zenodo.12796062. NEMAR derivative 10.82901/nemar.nm000404 v1.0.2 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · Checked timing against markers and channel labels against coordinates, removed personal metadata, numbered files, converted six-decimal fractions to millionths, added quality flags, splits and order controls.
+```
+
 ## Galaxy · evidence map
 
 ```text
