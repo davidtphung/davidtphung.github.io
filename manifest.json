@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1996827,
-    "sha256": "13d602a9bdb5ee0acf684e3ecbfab08e30ac37977ae1db58d929ad5a3f459c16"
+    "bytes": 1866045,
+    "sha256": "d5e820be1527d601af81ce6ee7b7d381055642f370bc47a3d5386f929a354c8c"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4500,6 +4500,66 @@
           "path": "galaxy-registry-0.4ab102c1b2b87fa73568.bin",
           "length": 21088,
           "sha256": "4ab102c1b2b87fa735683e57da7634205d8afa3d57ff8851ee9e6694b8cc5b3c"
+        }
+      ]
+    },
+    "bridge-human": {
+      "bytes": 63451,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "bridge-human-0.c2e56467e19100443f8a.bin",
+          "length": 63451,
+          "sha256": "c2e56467e19100443f8a5516a1a1f502e10f3c7d3a1af50110398c50f3398ea9"
+        }
+      ]
+    },
+    "bridge-mouse": {
+      "bytes": 1237884,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "bridge-mouse-0.8a9edd5381abc20de8bf.bin",
+          "length": 1237884,
+          "sha256": "8a9edd5381abc20de8bf3f0a624aa8af8bc490145389f4989a7b8e29c2bd2ebf"
+        }
+      ]
+    },
+    "bridge-plan": {
+      "bytes": 17703,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "bridge-plan-0.ca0e85090caa52c16f07.bin",
+          "length": 17703,
+          "sha256": "ca0e85090caa52c16f07688164c1c94f3d42631a18ac46631a1d227041cafb9f"
+        }
+      ]
+    },
+    "bridge-mcp": {
+      "bytes": 1669645,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "bridge-mcp-0.ca283ca7259d4521e554.bin",
+          "length": 1669645,
+          "sha256": "ca283ca7259d4521e55431fe76ba8d6d005396c698892add8218befbc7ebe15a"
+        }
+      ]
+    },
+    "bridge-pairs": {
+      "bytes": 4703126,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "bridge-pairs-0.70c2c81ac39f377897b3.bin",
+          "length": 4194304,
+          "sha256": "70c2c81ac39f377897b3a280575baa7a682cebbf7707be259de2e43a7f419792"
+        },
+        {
+          "path": "bridge-pairs-1.c06f74a4a2e8d4804754.bin",
+          "length": 508822,
+          "sha256": "c06f74a4a2e8d4804754f2210298ee66d952a2119a1cfcac783002780481a5aa"
         }
       ]
     },
