@@ -6,22 +6,27 @@
  <meta name="description" content="Follow all six Apollo landing sites from ground level. Explore surveyed elevation, crew routes, rover tracks and station photographs.">
  <meta name="theme-color" content="#080a0d"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
  <link rel="icon" href="./mark.svg">
-  <script type="module" crossorigin src="./assets/ground-BAmNgJZS.js"></script>
+  <script type="module" crossorigin src="./assets/ground-CtjojOaa.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
-  <link rel="modulepreload" crossorigin href="./assets/clocks-CJ2PEeVQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-replay-BmWnCW4O.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-BOOmrVTa.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracks-y-OLG8E3.js">
-  <link rel="modulepreload" crossorigin href="./assets/gps-model-Bx3IVlD1.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-DGfUqIir.js">
-  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-DZN95pIv.js">
-  <link rel="modulepreload" crossorigin href="./assets/leo-context-C8BNAF-o.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-expedition-DENaZFDZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-replay-CEK_5w15.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-DuG-FX9V.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracks-BcMfHMcR.js">
+  <link rel="modulepreload" crossorigin href="./assets/gps-model-BiiRjPSZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-puIfdWfG.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CSrLr7ZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-Bu3udUaq.js">
+  <link rel="modulepreload" crossorigin href="./assets/leo-context-Bq7eYLAz.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-CG9801zF.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-terrain-DLy6uiAv.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-light-DY3uRh8K.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-m8HTvq6c.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-DW7ZtGpK.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-crew-DBUHdDu6.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-light-YqD75N_s.js">
+  <link rel="modulepreload" crossorigin href="./assets/surveyor-projection-BXZWhLRa.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-stereo-DEg5PIS-.js">
   <link rel="stylesheet" crossorigin href="./assets/ground-CRb7YQMw.css">
 </head>
 <body>
@@ -44,6 +49,7 @@
   <button id="north" class="glass" title="Reset look direction" aria-label="Face travel direction"><i data-icon="compass"></i><small id="azimuth">N</small></button>
   <button id="changeView" title="Change camera (C)" class="glass" aria-label="Third person"><i data-icon="eye"></i></button>
   <button id="line" title="Route overlay" class="glass" aria-pressed="true" aria-label="Show route"><i data-icon="path"></i></button>
+  <button class="glass" data-modes aria-label="Explore Atlas modes" title="Explore Atlas modes" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></button>
   <button id="album" title="Nearby photographs" class="glass" aria-label="Nearby photographs"><i data-icon="camera"></i></button>
  </div>
  <aside id="position" class="glass">
@@ -80,5 +86,7 @@
  <div id="loading" class="glass" role="status">Loading terrain…</div>
 </main>
 <dialog id="sheet"><div class="top"><h2 id="title"></h2><button id="close" aria-label="Close"><i data-icon="close"></i></button></div><div id="content"></div></dialog>
+  <script data-atlas-score="1" src="./assets/atlas-score.js"></script>
+  <script data-atlas-nav="1" src="./assets/atlas-nav.js"></script>
 </body>
 </html>

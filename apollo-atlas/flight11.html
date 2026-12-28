@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <title>Apollo 11 · Launch to landing · Moon GPS</title>
+ <meta name="description" content="Replay Apollo 11 from Saturn V launch to Tranquility Base. Look inside Columbia and Eagle, follow the mission clock and walk the landing site.">
+ <meta name="theme-color" content="#040709"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
+ <link rel="icon" href="./mark.svg">
+  <script type="module" crossorigin src="./assets/flight11-DL4-A1F6.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-DuG-FX9V.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-puIfdWfG.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
+  <link rel="modulepreload" crossorigin href="./assets/leo-context-Bq7eYLAz.js">
+  <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-m8HTvq6c.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-DJOXd16U.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CSrLr7ZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-expedition-DENaZFDZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-crew-DBUHdDu6.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-model-CS86htdc.js">
+  <link rel="modulepreload" crossorigin href="./assets/earth-material-qLF_P8Op.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-cabin-DwhRp1HF.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-Bu3udUaq.js">
+  <link rel="modulepreload" crossorigin href="./assets/descent-ground-B72uiaB4.js">
+  <link rel="stylesheet" crossorigin href="./assets/world-cabin-CLzaHhTo.css">
+  <link rel="stylesheet" crossorigin href="./assets/flight11-DmSjMGlE.css">
+</head>
+<body>
+ <canvas tabindex="0" id="flight" aria-label="Apollo 11 3D replay. Drag or use the arrow keys to change the view. Plus and minus zoom. C switches camera."></canvas>
+ <div id="wash"></div>
+ <header>
+  <a class="home" href="./gps.html?m=11"><span>‹</span><img alt="" src="./small.png">Moon GPS</a>
+  <div class="maker"><strong class="studio">NLT143 RESEARCH</strong><a href="https://x.com/davidtphung" rel="noopener" target="_blank">Built by <b>@davidtphung</b></a></div>
+  <div class="tools"><button data-modes aria-label="Explore Atlas modes" aria-haspopup="dialog" title="Explore Atlas modes"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="11" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="11" width="6" height="6" rx="1.5"/><rect x="11" y="11" width="6" height="6" rx="1.5"/></svg></button><span data-score-slot></span><button id="details" aria-label="Guide and sources" title="Guide and sources">ⓘ</button></div>
+ </header>
+ <main>
+  <section class="intro" aria-label="Current chapter">
+   <div class="eyebrow">APOLLO 11 <span> / </span> <span id="number">01</span></div>
+   <h1 id="phase" aria-live="polite">Launch</h1>
+   <div id="vehicle">Saturn V</div>
+   <p id="caption"></p>
+   <a id="continue" href="./ground.html?m=11">Walk the site →</a>
+   <div id="boarding" hidden><a href="./worlds.html?m=11&amp;board=cabin">Inside Eagle →</a> <a href="./worlds.html?m=11&amp;board=ladder">Ladder →</a></div>
+  </section>
+  <aside class="view">
+   <div class="seg"><button aria-pressed="true" id="outside">Outside</button><button aria-pressed="false" id="inside">Inside</button></div>
+   <div class="lens">
+    <button id="minus" aria-label="Zoom out">−</button><button id="center" aria-label="Reset camera" title="Reset camera">◎</button><button id="plus" aria-label="Zoom in">+</button>
+   </div>
+  </aside>
+  <div id="state" role="status">Loading spacecraft…</div>
+  <section class="transport" aria-label="Replay controls">
+   <div id="stats">
+    <div><label for="time">GET · DERIVED</label><b id="get">000:00:00.0</b></div>
+    <div><span id="body">Earth altitude</span><b id="height">—</b></div>
+    <div><span id="velocity">Inertial speed</span><b id="speed">—</b></div>
+   </div>
+   <div class="track">
+    <input type="range" min="0" max="13" step="any" value="0" id="time" aria-label="Flight timeline, equal chapter spacing">
+    <div id="ticks" aria-hidden="true"></div>
+   </div>
+   <div class="row">
+    <button id="back" aria-label="Previous chapter" title="Previous chapter"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></svg></button>
+    <button id="play" aria-label="Play flight" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></svg></button>
+    <button id="next" aria-label="Next chapter" title="Next chapter"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
+    <select id="chapter" aria-label="Jump to chapter"></select>
+    <select id="rate" aria-label="Replay speed"><option value="0">Tour</option><option value="1">1×</option><option value="10">10×</option><option value="100">100×</option><option value="1000">1,000×</option></select>
+    <a class="walk" href="./ground.html?m=11">Moon walk →</a>
+   </div>
+  </section>
+ </main>
+ <dialog id="notes" aria-labelledby="notesTitle">
+  <form method="dialog"><button aria-label="Close guide">×</button></form>
+  <div class="eyebrow">APOLLO 11 / REPLAY</div>
+  <h2 id="notesTitle">Flight guide</h2>
+  <p>Choose a chapter or drag the timeline. Tour takes ten seconds per leg and compresses the coast. Choose 1× for elapsed time. Drag to look around, pinch to zoom or focus the scene and use the arrows and + / −. C switches cameras. Space pauses the flight.</p>
+  <p><b>VERIFIED</b> · Event times follow <a href="./flights.html#m=11&id=as0">NASA SP-4029</a> and <a href="./flights.html#m=11&id=mr3">MSC-00171, Table 7-II</a>. The mission report lists separation at 03:17:04.6 and docking at 03:24:03.1. The <a href="https://history.nasa.gov/SP-4029/Apollo_11a_Summary.htm">summary</a> differs. This replay uses the report.</p>
+  <p><b>DERIVED</b> · GET counts from 16 July 1969 at 13:32 UTC. Ascent interpolates tabulated altitude and speed. Orbital readouts use a <a href="./mission/data/traj-a11.json">reconstructed command module track</a>, switching references with proximity. The landing module’s separate coast lacks a full track here. <a href="./descent.html">Descent</a> uses a fit from 102:33:05.2. Heights there use the landing site datum. The final view loads <a href="./mission/sites/a11/relief.json">LROC NAC relief</a> where available.</p>
+  <p><b>INFERRED</b> · This staged 3D illustration combines <a href="./works.html">NASA’s Saturn V model</a>, the <a href="https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Apollo%20Lunar%20Module">lunar module</a> and modeled crew stations. Compare the insulation and landing gear with <a href="./photos.html#id=AS11-40-5927&amp;scan=local">NASA AS11-40-5927</a>. Vehicle seams, stage motion, exhaust, lighting, control settings, instrument lamps, viewpoint, planet size and terrain joins are illustrative. The cockpit camera changes to Eagle at undocking.</p>
+  <p><a id="event" href="./flights.html#m=11">Current flight record →</a> · <a href="./worlds.html?m=11&amp;board=ladder">Explore the ladder →</a> · <a href="./worlds.html?m=11&amp;board=cabin">Inside Eagle →</a> · <a href="./ground.html?m=11">Walk with the crew →</a></p>
+ </dialog>
+  <script data-atlas-score="1" src="./assets/atlas-score.js"></script>
+  <script data-atlas-nav="1" src="./assets/atlas-nav.js"></script>
+</body>
+</html>
