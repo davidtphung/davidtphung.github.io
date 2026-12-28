@@ -666,3 +666,101 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
+
+## Allen Institute · human cell model package
+
+```text
+Single-cell all-active models of human neocortical neurons with detailed morphology simulating the extracellular action potential waveform and biophysics
+https://github.com/AllenInstitute/Human_all_active_models_EAP/tree/750e7840cc1a9eb32492c924e79609a85a893b8a
+Source reconstruction SWCs bundled in the public Allen model package. Numeric rows only. Display lines connect declared parent samples. Soma and radii are approximations.
+
+Allen Institute Software License - This software license is the 2-clause BSD
+license plus a third clause that prohibits redistribution for commercial
+purposes without further permission.
+
+Copyright 2020. Allen Institute. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+this list of conditions and the following disclaimer in the documentation
+and/or other materials provided with the distribution.
+
+3. Redistributions for commercial purposes are not permitted without the
+Allen Institute's written permission.
+For purposes of this license, commercial purposes is the incorporation of the
+Allen Institute's software into anything for which you will charge fees or
+other compensation. Contact terms@alleninstitute.org for commercial licensing
+opportunities.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+```
+
+## H01 · local geometry
+
+```text
+Lichtman laboratory, Harvard University and Connectomics at Google
+Shapson-Coe A, Januszewski M, Berger DR, et al. A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution. Science 384, eadk4858 (2024).
+https://doi.org/10.1126/science.adk4858
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Public GitHub repackagings verified against their pinned checksums. Original cloud bucket access was unavailable. The H01 license follows the two upstream data notices.
+Byeongsoo Kang (SYSOFT). Which H01 is it? Code, saved outputs and supplementary data. v1.0.0 (2026).
+https://github.com/shoo99/which-h01/tree/600cf2303faa37dede356845d85d6c8290f754fb
+All rows retained. post is absolute XYZ nm, pre is the presynaptic segment list, id is the release-specific annotation ID. Kang maps type 2 to exc and other codes to inh and estimates somaNm by mean shift on mesh vertices. Distances are Euclidean to this estimate. The viewer draws markers only.
+InquilineKea. Dendritic spine neck: when does tortuosity change a signal? H01 cutouts only. The upstream secondary extraction is AI-assisted and preliminary. No simulations or claims from its models are included.
+https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2
+Binary mask sections preserve the supplied voxels. A smoothed and simplified isosurface represents each crop for display. Centre marker represents the supplied post voxel and is drawn through the mesh. No electrical or functional data.
+```
+
+## GABA-A · local geometry
+
+```text
+GABA-A receptor α1β3γ2L · PDB 6HUP · 7, 2024-11-13 · CC0-1.0
+Engineered. Display limited to protein ATOM records within human DBREF ranges.
+https://doi.org/10.2210/pdb6hup/pdb
+https://doi.org/10.1038/s41586-018-0832-5
+```
+
+## Brain GPS
+
+```text
+# Brain GPS · source notices · 2026-12-28
+
+**NLT143 RESEARCH** · [@davidtphung](https://x.com/davidtphung)
+
+The educational routes and associative network are Brainweave illustrations. Their dots are either sample anchors in the modified Cell Locator atlas or symbolic steps. All associated Cell Locator, MNI and Uberon notices in Sources apply. Route segments are not reconstructions of fibers. Delay, propagation speed, individual localization and registration of other studies to this reference are unknown.
+
+## Paired fNIRS
+
+Yilei Zheng, Kai Tian, Boxue Shan, Teng Han, Bohao Tian, Quanying Liu, Xinke Shen, Cong Peng, Peng Su and Dangxiao Wang. *A dyadic fNIRS hyperscanning dataset for cooperative visuomotor control with haptic interaction*, version 1.0.0. [Dataset DOI](https://doi.org/10.57760/sciencedb.46254) · [accompanying technical-validation description and cited study](https://github.com/ZHENG-zyl/Coopvisuomotor_fNIRS/tree/7ec2b8cab5e7094afc0deb971ac9bfa8416b74e3) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copyright 2026 the dataset authors. The repository does not give a separate article DOI in its citation file. Check the accompanying descriptor for updates. This viewer reshapes the authors’ group HbO/HbR time series, rounds means and standard errors to six decimals, joins channels to the authors’ pair indices and selects wavelet coherence fields from their published comparison tables. All statistical tests shown for fNIRS are from those tables. No new alignment or raw processing. No endorsement implied.
+
+## Task and behavior records
+
+The following OpenNeuro releases specify [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Dates, full author lists, release commits and checksums are available through the Brain GPS registry. Changes include selection of task windows, rounded millisecond clocks, removal of words, aggregation and descriptive comparisons.
+
+- Zhou, Zamm, Christensen, Rao and Loehr. [Joint agency EEG](https://doi.org/10.18112/openneuro.ds007471.v1.0.0). Music-box timing markers only.
+- Herrema and Kahana. [Free recall with repeated items](https://doi.org/10.18112/openneuro.ds005411.v1.0.0). Target and unique recall counts, held-out probabilities and participant resampling.
+- Morris, Cruz, Kainth and Ferris. [Visual occlusions on a treadmill](https://doi.org/10.18112/openneuro.ds007222.v1.0.0). Gait and occlusion events.
+- Jacobsen and Ferris. [Mobile EEG split-belt walking study](https://doi.org/10.18112/openneuro.ds004475.v1.0.3). Selected gait markers.
+- Groen et al. [Visual ECoG](https://doi.org/10.18112/openneuro.ds004194.v3.0.0). One six-category stimulus run.
+- Zada et al. [Podcast ECoG](https://doi.org/10.18112/openneuro.ds005574.v1.0.3). First 30 seconds of word intervals. No transcript or audio.
+- Rankaduwa et al. [DuoRhythm](https://doi.org/10.18112/openneuro.ds008322.v1.0.9). Paired event timing only.
+
+## Educational references
+
+J. Gordon Betts et al., [Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e), OpenStax, Rice University, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected systems summarized and simplified. The Memory section links to Psychology 2e by Spielman, Jenkins and Lovett for reading. No text or images from that book are distributed. The artificial network is an original teaching example inspired by [Hopfield 1982](https://doi.org/10.1073/pnas.79.8.2554). It is not an implementation of human memory.
+```
