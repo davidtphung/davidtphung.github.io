@@ -1,34 +1,76 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><style>
-*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#000;color:white;font:15px system-ui,sans-serif}canvas{display:block}nav,footer,.status,#brief{position:fixed;display:flex;align-items:center;gap:7px;flex-wrap:wrap}nav{left:12px;right:12px;top:12px}a,button,select,.status,#brief{border:1px solid #ffffff42;background:#040d17e8;border-radius:14px;color:white;text-decoration:none;padding:11px 15px;font:inherit;min-height:44px}button,select{cursor:pointer}button:active,.on,#next{background:#89daff;color:#031120}footer{bottom:max(14px,env(safe-area-inset-bottom));left:14px;right:14px;justify-content:space-between;pointer-events:none}footer div,footer button{pointer-events:auto}footer button{font-size:22px;min-width:56px;min-height:56px;margin:2px;touch-action:none;user-select:none;-webkit-user-select:none}.status{left:14px;bottom:92px;flex-direction:column;align-items:start;font:14px ui-monospace,monospace;max-width:94vw}.status b{color:#85d5ff}#brief{right:14px;top:76px;max-width:315px;display:block;line-height:1.5}#brief summary{cursor:pointer}#course{font-size:16px;color:#ffc96e}#tip{color:#a9dfff;font-size:13px}[hidden]{display:none!important}@media(max-width:660px){body{font-size:13px}nav{gap:4px}nav>*{padding:9px}#brief{top:113px;max-width:88%}footer{left:6px;right:6px}.status{font-size:12px;bottom:86px}footer button{min-width:48px;padding:10px}#next{font-size:14px}}
-body.drive .status{background:#0b101dea;border-color:#ffffff25;backdrop-filter:blur(14px);border-radius:19px;gap:5px;min-width:176px}
-#fix{font-size:11px;color:#beeaff}body.drive #course{font:600 19px system-ui}body.drive #tip{font:12px system-ui;color:#d0d5dc}
-body.drive footer button{border-radius:22px;background:#10151eee;border-color:#ffffff38;font-weight:600}
-body.drive footer button.on{background:#277af1;color:white}body.drive nav{z-index:2}body.drive #brief{z-index:3}
-@media(max-height:530px){body.drive #tip,body.drive #fix{display:none}body.drive .status{left:8px;bottom:72px;font-size:10px;padding:7px 10px}body.drive #course{font-size:12px}body.drive footer button{min-height:43px}}
-@media(max-width:660px){body.drive #brief{top:118px;max-height:55dvh;overflow:auto}body.drive #brief:not([open]){font-size:11px;min-height:30px}body.drive nav{top:8px}body.drive .status{left:9px;padding:10px;bottom:82px}body.drive #tip{font-size:11px}}
-@media(max-width:360px){body.drive #brief{top:156px}body.drive nav>*{font-size:12px}body.drive .status{padding:7px;gap:2px}body.drive #tip{display:none}}
-@media(max-height:460px){body.drive #brief{top:auto;bottom:78px;left:auto;right:10px;font-size:11px;max-width:45%;padding:8px}}
-</style><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-C6aYh9zS.js"></script>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-DdJjIjo4.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-WQHox5dU.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-BgdwRVN2.js">
-  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-BGamMV8w.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-expedition-C4f8qJUo.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-shader-pFvUsO6Z.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-72DxZ5D9.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-C4eLF3VU.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-expedition-DSMq5jOg.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-C4ITydQ4.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-BQOUfPkE.js">
   <link rel="modulepreload" crossorigin href="./assets/world-replay-CEK_5w15.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-light-B3cdvlav.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-light-B4QmLnoV.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
   <link rel="modulepreload" crossorigin href="./assets/leo-context-Bq7eYLAz.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
   <link rel="modulepreload" crossorigin href="./assets/data-m8HTvq6c.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-terrain-DEbhhfNO.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-2YCj7wsm.js">
   <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
-  <link rel="stylesheet" crossorigin href="./assets/rover-D04V-Zwo.css">
-</head><body class="drive">
-<nav><a href="./gps.html" id="backGPS">Moon GPS</a><div id="driveCredit"><strong class="studio">NLT143 RESEARCH</strong><a class="maker" href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer" aria-label="Built by @davidtphung on X"><span>Built by </span><b>@davidtphung</b></a></div><select id="site" aria-label="Transfer to landing site"></select><button id="camera">Cockpit</button><button id="reset">Restart</button><button id="music" title="Long Traverse · original score" aria-pressed="false">Music</button><a id="pan">Panorama</a></nav>
-<details id="brief"><summary>Rover game · Field guide</summary><p>Drive through three cyan gates. Follow the amber steering cue, then transfer to the next site. Use arrows or WASD. Space brakes. C changes cameras.</p><p>INFERRED · Practice gates, occupants, fine soil, rocks and transfers are simulated. Only Apollo 15–17 carried lunar rovers. The other three visits are hypothetical. Equipment combines documented placements and estimates from the surface atlas. Items from different EVAs appear together. Music plays Long Traverse, an original composition.</p><p>DERIVED · Topography follows the local survey grid. The Sun and Earth directions use the first EVA midpoint. Coordinates are estimated near the lander. Open Moon GPS for historical routes.</p><div id="gear"></div></details>
-<div class="status"><b id="score">Loading lunar terrain…</b><span id="course"></span><span id="speed"></span><span id="fix"></span><span id="tip">WASD or arrows · Drive through the cyan gates</span><button hidden id="next">Transfer</button></div>
-<footer><div><button aria-label="Steer left" data-k="a">←</button><button aria-label="Steer right" data-k="d">→</button></div><div><button aria-label="Brake" data-k=" ">■</button><button aria-label="Reverse" data-k="s">↓</button><button aria-label="Forward" data-k="w">↑</button></div></footer>  <script data-atlas-score="1" src="./assets/atlas-score.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/rover-BN2sz-j8.css">
+</head>
+<body class="drive">
+<nav aria-label="Lunar drive">
+ <div class="stack">
+  <button data-modes title="Explore Atlas" aria-label="Explore Atlas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z"/></svg></button>
+  <a href="./gps.html" id="backGPS"><img src="./mark.svg" alt="">Moon GPS</a>
+  <label class="site"><select id="site" aria-label="Transfer to landing site"></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></label>
+ </div>
+ <div class="stack actions">
+  <button id="camera" title="Change camera (C)">Cockpit</button>
+  <button id="music" title="Long Traverse · original score" aria-label="Play music" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V6l11-2v11 M9 17a3 2.6 0 1 1-6 0 3 2.6 0 1 1 6 0 M20 15a3 2.6 0 1 1-6 0 3 2.6 0 1 1 6 0"/></svg></button>
+  <button id="reset" title="Restart course (R)" aria-label="Restart course"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 1 5 M4 5v6h6"/></svg></button>
+  <details id="brief"><summary aria-label="Field guide, panorama and soundtrack" title="Field guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 11v5m0-9v.6"/></svg></summary>
+   <section>
+    <h2>Field guide</h2>
+    <p>Follow the gold marker through three gates. Drag the view to look around. Double-tap the terrain to face forward.</p>
+    <dl><dt>Drive</dt><dd>Arrows or WASD</dd><dt>Brake</dt><dd>Space</dd><dt>Camera</dt><dd>C</dd><dt>Instruments</dt><dd>H</dd><dt>Restart</dt><dd>R</dd></dl>
+    <a id="pan">See site panoramas ↗</a>
+    <p><b>INFERRED</b> · Practice gates, tire imprints, cabin views, fine relief and transfers are simulated. Only Apollo 15–17 carried rovers. Equipment from several EVAs appears together.</p>
+    <p><b>DERIVED</b> · Elevation follows the survey grid. Sky positions use mid-EVA 1. The course display uses estimated local coordinates. Open Moon GPS for historical routes.</p>
+    <p id="gear"></p>
+   </section>
+  </details>
+ </div>
+</nav>
+<button id="clean" title="Hide instruments (H)" aria-label="Hide instruments" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+<div class="hud">
+ <div id="driveCredit"><strong class="studio">NLT143 RESEARCH</strong><a class="maker" href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer" aria-label="Built by @davidtphung on X"><span>Built by </span><b>@davidtphung</b></a></div>
+ <div class="place"><strong id="local"></strong><span id="tip">Loading lunar terrain…</span></div>
+ <div id="target" hidden aria-hidden="true"><i></i></div>
+ <aside class="telemetry" aria-label="Instruments">
+  <div id="speed"><strong id="velocity">0.0</strong> km/h</div>
+  <div class="meter"><div id="bar"></div></div>
+  <div class="dials"><span>HDG <b id="hdg"></b></span><span>SLOPE <b id="grade"></b></span></div>
+  <div id="fix"></div>
+ </aside>
+ <aside class="route" aria-label="Guidance">
+  <div><span id="score" role="status"></span><b id="course"></b><span id="turn"></span><button hidden id="next">Transfer</button></div>
+  <svg id="radar" viewBox="-62 -62 124 124" aria-hidden="true">
+   <defs><clipPath id="plot"><circle r="53"/></clipPath></defs>
+   <circle r="54" class="ring"/><circle r="27" class="guide"/>
+   <path d="M0-53V53M-53 0H53" class="guide"/>
+   <g id="direction"><text text-anchor="middle" y="-49">N</text></g>
+   <g clip-path="url(#plot)">
+    <g id="plan"><path id="breadcrumb"/><path id="legs"/><g id="points"/>
+     <g id="lm"><path d="M-3-3h6v6h-6z M-5-5L5 5 M5-5L-5 5"/></g>
+    </g>
+   </g>
+   <path id="cursor" d="M0-8 5 6 0 4 -5 6Z"/>
+  </svg>
+ </aside>
+</div>
+<footer aria-label="Drive controls">
+ <div><button aria-label="Steer left" data-k="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button aria-label="Steer right" data-k="d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+ <small>W A S D <span>Drive</span> C <span>Camera</span> H <span>Hide HUD</span></small>
+ <div><button aria-label="Brake" data-k=" "><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button><button aria-label="Reverse" data-k="s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button aria-label="Forward" data-k="w"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button></div>
+</footer>  <script data-atlas-score="1" src="./assets/atlas-score.js"></script>
   <script data-atlas-nav="1" src="./assets/atlas-nav.js"></script>
 </body></html>
