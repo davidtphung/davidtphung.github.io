@@ -735,6 +735,24 @@ https://doi.org/10.2210/pdb6hup/pdb
 https://doi.org/10.1038/s41586-018-0832-5
 ```
 
+## HCP1065 · pathways and aggregate tract-to-region matrix
+
+```text
+# HCP1065 population tractography and tract-to-region table
+
+**Fang-Cheng Yeh**, *Population-based tract-to-region connectome of the human brain and its hierarchical topology*, Nature Communications 13, 4933 (2022). [Paper](https://doi.org/10.1038/s41467-022-32595-4). [Author’s description and terms](https://github.com/frankyeh/Brain-Data/blob/183e0d26911b26ab712f2f4889ad999e69db8164/hcp_trk_atlas.md). [HCP1065 atlas release](https://github.com/data-others/atlas/releases/tag/hcp1065).
+
+The atlas and tract-to-region connectome, and Brainweave’s adaptations of those data, are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Retain attribution, indicate modifications and share adaptations of this material under the same terms. The license on other independent material in the reader is unchanged. No endorsement is implied.
+
+NLT143 RESEARCH / @davidtphung, 2026-12-28. Converted the group streamline coordinates from TrackVis to RAS mm in ICBM 2009a nonlinear asymmetric space. Repacked the curves with their source order, sampled an overview, computed polyline lengths and compared the paths to separate published volume masks. Transcribed the aggregate workbook to numbers and labels. Shared spelling is identified separately from missing mappings. Display colors, picks and projections were added for exploration.
+
+## Human Connectome Project credit
+
+Data were provided by the Human Connectome Project, WU-Minn Consortium (Principal Investigators David Van Essen and Kamil Uğurbil, 1U54MH091657) funded by the 16 NIH Institutes and Centers that support the NIH Blueprint for Neuroscience Research and by the McDonnell Center for Systems Neuroscience at Washington University.
+
+See [HCP open access terms](https://www.humanconnectome.org/study/hcp-young-adult/document/wu-minn-hcp-consortium-open-access-data-use-terms), [Van Essen et al. 2013](https://doi.org/10.1016/j.neuroimage.2013.05.041) and [Sotiropoulos et al. 2013](https://doi.org/10.1016/j.neuroimage.2013.05.057). The release used here is an aggregate derived atlas. It contains no redistributed participant-level HCP series. Do not attempt re-identification.
+```
+
 ## Brain GPS
 
 ```text
