@@ -1351,6 +1351,12 @@ Please cite Hammer J, Kajsova M, Kalina A, Krysl D, Fabera P, Kudr M, Jezdik P, 
 Keles U, Dubois J, Le KJM, Tyszka JM, Kahn DA, Reed CM, Chung JM, Mamelak AN, Adolphs R, Rutishauser U (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data 11, 214. DOI 10.1038/s41597-024-03029-1. DANDI 000623 version 0.240227.2023, NEMAR nm000357 version 1.0.0 and OpenNeuro ds004798 version 1.0.5. Stripped technical fields. Compared task onsets and session-qualified coordinates. Matched declared NWB keys. No payloads verified. NEMAR and DANDI CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · OpenNeuro CC0. Timing rounded to microseconds. No movie, imaging or response data.
 ```
 
+## Timing study · displayed event extracts
+
+```text
+Keles U, Dubois J, Le KJM, Tyszka JM, Kahn DA, Reed CM, Chung JM, Mamelak AN, Adolphs R, Rutishauser U (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data 11, 214. DOI 10.1038/s41597-024-03029-1. DANDI 000623 version 0.240227.2023, NEMAR nm000357 version 1.0.0 and OpenNeuro ds004798 version 1.0.5. Brainweave selected the largest missed timing errors per condition, converted onsets to milliseconds and compared masked events to two time estimates. NEMAR CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · OpenNeuro CC0. No neural, behavioral or video payloads.
+```
+
 ## Galaxy · evidence map
 
 ```text

@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1942943,
-    "sha256": "966dc5d49ca89481bef74cd356b5920cee7d9dd0da8388f5384eb17962f914c1"
+    "bytes": 1963294,
+    "sha256": "b4a71e17608941fe65aefba5b88cb6d3a76f9ecc0d4f60daf816fcd500adad29"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4654,6 +4654,17 @@
           "path": "bridge-plan-0.ca0e85090caa52c16f07.bin",
           "length": 17703,
           "sha256": "ca0e85090caa52c16f07688164c1c94f3d42631a18ac46631a1d227041cafb9f"
+        }
+      ]
+    },
+    "bridge-checks": {
+      "bytes": 12667,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "bridge-checks-0.3ac0a9201a8a704155fc.bin",
+          "length": 12667,
+          "sha256": "3ac0a9201a8a704155fc40ea479b9e4efb73b2545476018a085dbb7dba32ae5f"
         }
       ]
     },
