@@ -11,15 +11,16 @@
 <meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
 <link rel="icon" href="./mark.svg">
 <link rel="apple-touch-icon" href="./touch.png">
-  <script type="module" crossorigin src="./assets/gps-B5vvueTz.js"></script>
+  <script type="module" crossorigin src="./assets/gps-CwvebE7r.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-CJ2PEeVQ.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
   <link rel="modulepreload" crossorigin href="./assets/sites-DB7n4vyz.js">
-  <link rel="modulepreload" crossorigin href="./assets/clocks-CJ2PEeVQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-CNuSj_9n.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracks-BpXOH0ix.js">
-  <link rel="stylesheet" crossorigin href="./assets/gps-DN7oRGdu.css">
+  <link rel="modulepreload" crossorigin href="./assets/world-replay-CPx5bgiz.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-DyZkHy7j.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracks-BEqP72Ve.js">
+  <link rel="stylesheet" crossorigin href="./assets/gps-BTrxRT1m.css">
   <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
 </head>
 <body>
@@ -46,6 +47,7 @@
   <canvas id="tracks" tabindex="0" role="region" aria-label="Lunar route map. Drag or use arrows to pan, plus and minus to zoom, Home to fit the route. Use the stop list for keyboard navigation."></canvas>
   <div id="marks"></div>
  </div>
+ <section id="trackHUD" aria-label="Next stop"><div><i id="wayArrow" data-i="navigate"></i><b id="trackHeading"></b></div><div><small id="trackRole"></small><strong id="trackDist"></strong><span id="trackTo"></span></div></section>
  <div id="busy" role="status">Loading lunar survey…</div>
  <aside id="rail" aria-label="Traverse">
   <div class="missionLine">
@@ -68,6 +70,7 @@
  </aside>
  <div id="mapTools" aria-label="Map controls">
   <a class="planetJump" href="./gps.html" title="All landing sites" aria-label="All landing sites"><i data-i="globe"></i></a>
+  <button class="musicBtn" aria-label="Music and mission radio"><i data-i="music"></i></button>
   <button id="north" title="North up · reset view" aria-label="North up, fit the route">
    <svg viewBox="0 0 46 52" aria-hidden="true"><text x="23" y="13" font-size="12" font-weight="700" text-anchor="middle" fill="white">N</text><path fill="#ff8048" d="M23 17 14 33 23 30 32 33Z"/><path fill="#f5f5f5" d="M23 45 14 33 23 30 32 33Z"/></svg>
   </button>
@@ -115,6 +118,13 @@
 <dialog id="sheet" aria-labelledby="title">
  <div class="sheetTop"><h2 id="title"></h2><button id="close" aria-label="Close"><i data-i="x"></i></button></div>
  <div id="body"></div>
+</dialog>
+<dialog id="universes" aria-labelledby="mapsTitle">
+ <div class="mixHead"><h2 id="mapsTitle">Explore atlases</h2><button id="closeAtlas" aria-label="Close atlases"><i data-i="x"></i></button></div>
+ <a href="./gps.html"><span class="miniMoon"></span><span>Moon<small>Routes and Apollo landings</small></span><i data-i="chev"></i></a>
+ <a href="./maps.html?view=earth"><i data-i="globe"></i><span>Earth<small>Facilities and transport routes</small></span><i data-i="chev"></i></a>
+ <a href="./maps.html?view=galaxy"><i data-i="locate"></i><span>Galaxy<small>Stars near the Sun</small></span><i data-i="chev"></i></a>
+ <a href="./maps.html?view=brain"><i data-i="layers"></i><span>Brain<small>Human anatomy in 3D</small></span><i data-i="chev"></i></a>
 </dialog>
 <noscript>Enable JavaScript to replay the Apollo routes.</noscript>
 </body>

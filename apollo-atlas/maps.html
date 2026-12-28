@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b10">
+<title>Earth, Galaxy and Brain · Apollo Atlas</title>
+<meta name="description" content="Explore Apollo facilities, the solar neighborhood and a human brain template in three dimensions.">
+<link rel="icon" href="./mark.svg"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
+  <script type="module" crossorigin src="./assets/maps-Dbk-ni7O.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-DyZkHy7j.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module--BXI46yl.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-DgF_adTk.js">
+  <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-CJ2PEeVQ.js">
+  <link rel="stylesheet" crossorigin href="./assets/maps-6-_IusHY.css">
+  <link rel="stylesheet" crossorigin href="./assets/400-feoXuZRI.css">
+</head>
+<body>
+<main id="viewer" aria-label="Interactive atlas">
+ <canvas id="space" tabindex="0" role="region" aria-label="3D map. Drag to rotate. Pinch or scroll to zoom. Arrow keys rotate. Home resets."></canvas>
+ <div id="labels"></div>
+ <div id="status" role="status">Preparing map…</div>
+</main>
+<header>
+ <a class="home" href="./"><img alt="" src="./mark.svg" width="29" height="29">Atlas</a>
+ <nav aria-label="Choose atlas"><a href="./gps.html">Moon</a><a href="?view=earth">Earth</a><a href="?view=galaxy">Galaxy</a><a href="?view=brain">Brain</a></nav>
+ <div class="brand"><strong class="studio">NLT143 RESEARCH</strong><a href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer">Built by <b>@davidtphung</b></a></div>
+</header>
+<div id="panel">
+ <button id="search" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Search</span><kbd>/</kbd></button>
+ <div class="readout">
+  <div class="tag" id="tag"></div>
+  <h1 id="name">Explore</h1>
+  <div id="position"></div>
+  <p id="note"></p>
+  <div id="special"></div>
+  <div class="controls"><button id="primary">Focus</button><button id="secondary">Overview</button></div>
+  <div id="sources"><a id="source" target="_blank" rel="noopener noreferrer">Source ↗</a><a href="./maps/credits.txt" target="_blank" rel="noopener">Credits</a><a id="deeper">Explore ↗</a></div>
+ </div>
+</div>
+<div id="tools">
+ <button id="home" aria-label="Reset camera" title="Reset camera"><svg viewBox="0 0 24 24"><path d="M2 8V3h6m8 0h6v5M2 16v5h6m8 0h6v-5"/><circle cx="12" cy="12" r="3"/></svg></button>
+ <div><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+</div>
+<footer id="scale"></footer>
+<dialog id="choose" aria-labelledby="queryHeading">
+ <div><h2 id="queryHeading">Search</h2><button id="close" aria-label="Close search">×</button></div>
+ <input id="q" type="search" autocomplete="off" aria-label="Find a map record">
+ <div id="matches"></div>
+</dialog>
+</body></html>
