@@ -1176,6 +1176,350 @@ https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb
 Changes by Brainweave on 2026-12-28 UTC include lossless repacking, table indexes, derived counts, an internal position check, fitted display surfaces, false color, physical coordinates and a separate prediction experiment. All original CSV rows are retained. Contact roles refer to the listed segment. A connected partner, physiological sign, spatial registration to a whole-brain reference and correspondence with any molecular model remain GAP. No endorsement implied.
 ```
 
+## H01 · anatomy and contact patterns
+
+```text
+# H01 · geometry, annotations and derived views
+
+**Lichtman laboratory at Harvard University and Connectomics at Google.** H01 human temporal cortex, one fragment from one patient. Shapson-Coe A, Januszewski M, Berger DR, et al. *A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution.* Science 384, eadk4858 (2024). https://doi.org/10.1126/science.adk4858
+
+The released data and these derived data use **CC BY 4.0** under the upstream notices. Retain the credits, links and description of changes. No endorsement is implied. The original data page and bucket were inaccessible during this audit. No blog images or article figures are included.
+
+- https://h01-release.storage.googleapis.com/data.html
+- https://creativecommons.org/licenses/by/4.0/
+- BAI LocalConnectome by BaxterAI. H01 somas.csv, identified as gs://h01-release/data/20210601/c3/tables/somas.csv. Public copy at https://github.com/bairesearch/LocalConnectome/tree/994b386a0b12a95e1cd7dde20d29d2fadfcf8bda/datasetsH01
+- Byeongsoo Kang, SYSOFT. *Which H01 is it? Code, saved outputs and supplementary data*, v1.0.0. C3 property file, proofread comparison, post endpoints and classes. https://github.com/shoo99/which-h01/tree/600cf2303faa37dede356845d85d6c8290f754fb
+- Byeongsoo Kang. *KBrain Map numbers*, v1.1.0. https://doi.org/10.5281/zenodo.25125914 and https://github.com/shoo99/kbrain-map-numbers/tree/68dc7427f605a7dee16c856c35e7a73c28cb06da . Secondary readings of the paper and gallery. See the whorled-axon card correction dated 2026-12-12.
+- InquilineKea. H01 proofread_104 position table and sampled binary segmentation masks in https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2 . The secondary extraction is preliminary and AI-assisted. No simulated electrical effects used.
+- SynAnno Contributors, PytorchConnectomics. H01 materialization table at https://github.com/PytorchConnectomics/SynAnno/tree/02968bbe3615b69f0e92d6d9a8f1e5231db068fa/h01 . Original H01 upstream release unknown. The materialization may use different inputs from proofread_104.
+- Andre Arigony Souto. NeuroAR neuron1.glb at https://github.com/arigony/neuron/tree/863e30ff581d07a4a50b4a388b59eec651596e74 . Local vertex coordinates only. No scene transform, source colors or biological scale used.
+
+Changes by Brainweave include extraction of permitted fields, categorical grouping, physical conversion where documented, neighbor counts, reversible field comparisons, pair grouping, role checks, isolated mask sections, display-only surface simplification and stylized color. Every source has separate identifiers and limitations. These products contain no new anatomical registration.
+
+## Wrapper licenses
+
+The wrapper software of the BAI, NeuroAR and SynAnno repositories uses the MIT License. No upstream analysis code is distributed with the data.
+
+MIT License
+
+Copyright (c) 2021-2023 baxterai
+Copyright (c) 2026 ANDRE ARIGONY SOUTO
+Copyright (c) 2021 -- 2022 SynAnno Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Gene Ontology · curated terms and historical annotations
+
+```text
+# Gene Ontology · Brainweave research copy
+
+© Gene Ontology Consortium. [Gene Ontology](https://geneontology.org/) data from the consortium’s [28 December 2026 ontology release](https://github.com/geneontology/go-ontology/releases/tag/v2026-12-28) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). The license includes a disclaimer of warranties and limitation of liability in section 5. No endorsement is implied. Respect the original licenses on external ontologies, databases and mappings. Follow the [GO citation policy](https://geneontology.org/docs/go-citation-policy/).
+
+The archive preserves every original downloadable asset at the selected tag and expands the two compressed GO Plus formats for convenience. Byte sizes and SHA-256 digests in `release.json` refer to the originals. The selection corresponds to the formats listed on the [download page](https://www.geneontology.org/docs/download-ontology/). The file catalog and released artifacts were fetched from GO’s official GitHub organization. The live production release behind the page’s PURLs could not be verified in this environment. Never substitute this research snapshot for a required production version without checking. A vocabulary spans organisms and is separate from gene annotations, recordings and anatomy.
+
+Brainweave prepared the manifest, format audit, retrieval code, graph indexes and selected views. These are adaptations for research. The ontology itself contains curated definitions and relationships. It has no participant count and conveys no individual-level measurement. Clinical use and identification of individuals are outside this project.
+
+## Cite GO
+
+- Ashburner M et al. (2000). Gene ontology: tool for the unification of biology. *Nature Genetics* 25, 25–29. [doi.org/10.1038/75556](https://doi.org/10.1038/75556).
+- The Gene Ontology Consortium (2026). The Gene Ontology knowledgebase in 2026. *Nucleic Acids Research*. [doi.org/10.1093/nar/gkaf1292](https://doi.org/10.1093/nar/gkaf1292).
+- Include the tag, retrieval date, file name and digest of the file used. When using annotations, also credit the group and evidence reference on each row.
+
+## Human annotation copy
+
+Human GOA (GAF 2.1) was generated by GO Central on 22 May 2018. An [archived file in ELELAB/DDR-candidates](https://raw.githubusercontent.com/ELELAB/DDR-candidates/5e2425d025fd3574872a577beeb1f8b22dbc47dc/go/goa_human.gaf) preserves 86,092,407 bytes, SHA-256 `867a798a934a3b5225551772471f726161e962a3f78b060f68ff49c1bf681d99`. Credit GO Central, [UniProt-GOA](https://www.ebi.ac.uk/GOA/), the assigning group and references for each row. GO data are used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This is a historical filtered reference set. Brainweave grouped the records by accession, preserved qualifiers, dates and references, resolved alternate IDs against the 2026 release, and marked retired or ambiguous mappings. No missing annotation is evidence of a missing biological function. Separate external ontologies and products retain their own terms.
+```
+
+## NeuroAtlas · coverage review and source registry
+
+```text
+Research and noncommercial use. Source-specific terms, attribution, reference dates and checksums are available on the source cards.
+
+NeuroAtlas · David T Phung · https://raw.githubusercontent.com/davidtphung/neuroatlas/a6382d05cd99e3a8db28149416557ba18d80e68e/data/atlas.json
+
+Light sheet imaging of the human brain · Park et al. · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/000108/draft
+
+BrainSpan · regional developmental gene expression · Allen Institute · GPL-2.0-only · https://github.com/AllenInstitute/brspdata/tree/1f0df525b6339f6c5cfb31ef123b5ea30cb8a91d
+
+BA 44/45 · optical imaging and MRI · Mazzamuto et al. · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/000026/draft
+
+Ex vivo human brainstem MRI · Calabrese et al. · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/000243/draft
+
+Serial optical coherence tomography · Chollet et al. · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/000722/draft
+
+MICrONS · visual responses · Bae et al. · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/000402/draft
+
+Corrected c-Fos image stacks · Bakalar et al. · DANDI Archive · CC0-1.0 · https://dandiarchive.org/dandiset/001362/draft
+
+Mouse V1 · activity and gene counts · Arkhipov et al. · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/002015/draft
+
+Early hippocampal activity · Dard, Picardo and Cossart · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/000219/draft
+
+Striatal activity during treatment · Paz et al. · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/001180/draft
+
+Longitudinal motor cortex imaging · Chehade and Chu · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/002042/draft
+
+Paired MRI across two ages · Lemmik et al. · OpenNeuro · CC0-1.0 · https://doi.org/10.18112/openneuro.ds006663.v1.0.3
+
+Mouse Sleep Staging Validation · Rose et al. · OpenNeuro · CC0-1.0 · https://doi.org/10.18112/openneuro.ds006366.v1.0.1
+
+Longitudinal whole-brain MRI · Tullo et al. · OpenNeuro · CC0-1.0 · https://doi.org/10.18112/openneuro.ds007671.v1.0.2
+
+Two counts for one mouse fMRI series · Grudny et al. · OpenNeuro and Febo fMRI Lab · CC0-1.0 · https://doi.org/10.18112/openneuro.ds008951.v1.0.0
+
+Adult human brain · single nuclei · Siletti et al. · Allen Brain Cell Atlas · CC-BY-NC-4.0 · https://alleninstitute.github.io/abc_atlas_access/descriptions/WHB-10Xv3.html
+
+Adult mouse brain · single cells · Yao et al. · Allen Brain Cell Atlas · CC-BY-NC-4.0 · https://alleninstitute.github.io/abc_atlas_access/descriptions/WMB-10Xv3.html
+
+Aging mouse brain · Jin et al. · Allen Brain Cell Atlas · CC-BY-NC-4.0 · https://alleninstitute.github.io/abc_atlas_access/descriptions/Zeng_Aging_Mouse_10Xv3.html
+
+Developing mouse visual cortex · Developing Mouse team · Allen Brain Cell Atlas · CC-BY-NC-4.0 · https://alleninstitute.github.io/abc_atlas_access/descriptions/Dev-Mouse-Vis-Cortex-10X.html
+
+MERFISH · mapped cell types · Zhang et al., Zhuang group · Allen Brain Cell Atlas · CC-BY-4.0 · https://alleninstitute.github.io/abc_atlas_access/descriptions/Zhuang-ABCA-1.html
+
+MERFISH · 500-gene panel · Yao et al. · Allen Brain Cell Atlas · CC-BY-NC-4.0 · https://alleninstitute.github.io/abc_atlas_access/descriptions/MERFISH-C57BL6J-638850.html
+
+Mouse thalamocortical X-ray volume · Prasad et al. (2020) · Quesada et al. (2022) · MTNeuro · CC-BY-4.0 (original X-ray images). MIT (software). · https://bossdb.org/project/prasad2020
+
+HiP-CT and paired MRI · Chourrout et al. · UCL MXI-Bio · S-BIAD1939 · CC-BY-4.0 (supplementary work) · https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD1939
+
+Isocortical layer labels · Allen Institute · BICCN Cell Locator · Brainweave reference · BSD-3-Clause (Cell Locator) · https://github.com/BICCN/cell-locator/releases/tag/0.3.0-2022-07-25
+
+Postmortem diffusion tractography · Trinkle et al. · braingraphgeo · MIT (software and documentation). Input data terms separate. · https://github.com/scott-trinkle/braingraphgeo/blob/990c4956acf8fe56f9bdb8871c265c4ea28da9a9/README.md
+
+Visual field mapping · Ephys · Allen Institute OpenScope · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/001568/draft
+
+Visual field mapping · Ophys · Amaya et al. · Allen Institute OpenScope · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/001709/draft
+
+Mouse μ-opioid receptor · PDB 4DKL · Manglik et al. · wwPDB · copy in gpcr-pdb-classifier · CC0-1.0 (PDB archive data) · https://www.rcsb.org/structure/4DKL
+
+Mouse μ-opioid receptor · PDB 6DDE · Koehl et al. · wwPDB · copy in gpcr-pdb-classifier · CC0-1.0 (PDB archive data) · https://www.rcsb.org/structure/6DDE
+
+Mouse μ-opioid receptor · AlphaFold · © DeepMind Technologies Limited, 2021 · Jumper et al. · G-LEAP sample · CC-BY-4.0 (AlphaFold data) · https://alphafold.ebi.ac.uk/entry/P42866
+
+Whole-cell Patch-seq · Allen Institute · DANDI Archive · CC-BY-4.0 · https://dandiarchive.org/dandiset/000023/draft
+
+Visible Human Project · Visible Human Project · via NeuroAtlas · No license required since 2019. NLM describes the images as a public-domain library · https://www.nlm.nih.gov/research/visible/visible_human.html
+
+PhysioNet CT-ICH · PhysioNet CT-ICH · via NeuroAtlas · CC-BY-4.0 · https://physionet.org/content/ct-ich/
+
+1000 Functional Connectomes and INDI · 1000 Functional Connectomes and INDI · via NeuroAtlas · No named license. INDI data access policy: unrestricted use for non-commercial purposes after registration · https://fcon_1000.projects.nitrc.org/
+
+Human Protein Atlas · Human Protein Atlas · via NeuroAtlas · CC-BY-4.0 · https://www.proteinatlas.org/about/licence
+
+BrainSpan · BrainSpan · via NeuroAtlas · Allen Institute Terms of Use · https://www.brainspan.org/
+
+Sleep-EDF Expanded · Sleep-EDF Expanded · via NeuroAtlas · ODC-By-1.0 · https://physionet.org/content/sleep-edfx/
+
+Human tracer projection question · PMC4246325 · citation from the supplied review · Article rights unverified · https://pmc.ncbi.nlm.nih.gov/articles/PMC4246325/
+
+Cortical organoid networks · Osaki et al. · No reuse permission established. Citation only. · https://github.com/TatsuyaOsaki/network-analysis-organoid-imaging/blob/67ec054d6a0552e28a74e9c3323590a91b5515ec/README.md
+
+Human forebrain organoid · Feng et al. (2026) · No reuse permission established. Citation only. · https://github.com/FengYilinElaine/2-3D-AD-oranoids/blob/1541cda6618ef2b7693eb9185c0780ae87cbfae7/README.md
+
+Cortical fluorescence dissertation · Aston University MSc project · No reuse permission established. Citation only. · https://github.com/rithik13CS/Neuronal-spike-detection-calcium-imaging/blob/5f5307da86b580e025940e3f650cae0a3da28d40/README.md
+
+Hippocampal slices · DANDI Archive · 001132 · CC-BY-4.0 · https://dandiarchive.org/dandiset/001132/draft
+
+Fluorescence in kidney cells · DANDI Archive · 000537 · CC0-1.0 · https://dandiarchive.org/dandiset/000537/draft
+
+Purkinje dendrite comparison · DANDI Archive · 000558 · CC-BY-4.0 · https://dandiarchive.org/dandiset/000558/draft
+
+Organoids and neonatal slices · DANDI Archive · 001603 · CC-BY-4.0 · https://dandiarchive.org/dandiset/001603/draft
+
+Mixed primate microscopy · DANDI Archive · 000674 · CC-BY-4.0 · https://dandiarchive.org/dandiset/000674/draft
+
+Unpopulated MRI draft · DANDI Archive · 000255 · No license identified · https://dandiarchive.org/dandiset/000255/draft
+
+Conflicting light-sheet access · DANDI Archive · 001707 · CC-BY-4.0 · https://dandiarchive.org/dandiset/001707/draft
+
+Unpopulated sleep draft · DANDI Archive · 002182 · CC-BY-4.0 · https://dandiarchive.org/dandiset/002182/draft
+
+Paired spine and electrical signals · DANDI Archive · 000223 · CC-BY-4.0 · https://dandiarchive.org/dandiset/000223/draft
+
+Optical signals and electrodes · DANDI Archive · 001874 · CC-BY-4.0 · https://dandiarchive.org/dandiset/001874/draft
+
+Intrinsic optical signals and GCaMP · DANDI Archive · 001210 · CC-BY-4.0 · https://dandiarchive.org/dandiset/001210/draft
+
+Nissl reference and atlas extension · Blue Brain Project · Allen reference · Apache-2.0 (project). Allen source rights require review. · https://zenodo.org/records/13640418
+
+Mouse retinotopy · Zhuang et al. · Allen Institute · GPL-3.0 (software). Map rights require review. · https://github.com/AllenInstitute/retinotopic_mapping/blob/45deb7be0331699a6884ba7337a479c9b1fe806a/README.md
+
+Xenium point table specification · Open Problems · spatial segmentation · Dataset terms unverified. Citation only. · https://github.com/openproblems-bio/task_spatial_segmentation/blob/bdf3d5d917d12ccefda43b25cb64bb4082424900/README.md
+```
+
+## AxonDeepSeg · rat spinal cord · one SEM field
+
+```text
+# Rat spinal cord · AxonDeepSeg scanning electron microscopy
+
+Aldo Zaimi, Pierre-Louis Antonsanti, Marie-Hélène Bourget, Tanguy Duval, Alexandru Foias, Victor Herman, Nafisa Husein, Harris Nami, Christian S. Perone, Ariane Saliani, Maxime Wabartha, Armand Collin and Julien Cohen-Adad. **data_axondeepseg_sem**. https://doi.org/10.5281/zenodo.5498378
+
+Source specimen sub-rat1, sample-data1. Revision a4d02a1adec4bde04267baab3770e18f441afd73. One ex vivo rat spinal cord field. The dataset includes acquisitions made from 2015 to 2017.
+
+- https://github.com/axondeepseg/data_axondeepseg_sem/tree/a4d02a1adec4bde04267baab3770e18f441afd73
+- https://github.com/axondeepseg/data_axondeepseg_sem/blob/a4d02a1adec4bde04267baab3770e18f441afd73/sub-rat1/micr/sub-rat1_sample-data1_SEM.png
+- https://github.com/axondeepseg/data_axondeepseg_sem/blob/a4d02a1adec4bde04267baab3770e18f441afd73/dataset_description.json
+
+The BIDS dataset description explicitly specifies the MIT License. Brainweave retained the original grayscale values in a centered 1,024 × 924 pixel subarray and compressed those bytes for viewing. It added local pixel and distance readouts. No registration to other specimens is implied.
+
+## Original license
+
+MIT License
+
+Copyright (c) 2020 ivadomed
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Joint grid · histology and MRI parcellation
+
+```text
+# R26 · Attribution and source boundaries
+
+Brainweave, NLT143 RESEARCH · 29 December 2026 UTC · Human reference anatomy
+
+## Coordinates
+
+Taha A et al. [Magnetic resonance imaging datasets with anatomical fiducials for quality control and registration](https://doi.org/10.5281/zenodo.7641532), AFIDs data release, [revision 998c8df](https://github.com/afids/afids-data/tree/998c8df9405bbafef699ad9fd0ea8404ce5120f4). The [license statement](../../landmarks/inputs/afids-LICENSE.md) grants [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for `*.fcsv` annotations. Accompanying images have separate terms. No images or participant tables were retrieved from this release.
+
+The [existing input records](../../landmarks/sources.json) cover the two primary consensus files and four rater files, retrieved 28 December 2026. The seven [additional consensus files](inputs/) are unchanged copies from the linked submodule revisions recorded in [capture.json](capture.json). Their dates, raw URLs, sizes, Git blob IDs and SHA-256 values appear there. New work includes matching numeric labels, comparing physical positions, checking repeated entries, a group-held-out motion test and the source-order diagnostic. No source coordinate was overwritten.
+
+The [Slicer Markups convention](https://github.com/Slicer/Slicer/blob/v5.6.2/Docs/developer_guide/modules/markups.md) assigns RAS to coordinate system 0. Distance units follow the [AFIDs conversion notebook](https://github.com/afids/afids-data/blob/998c8df9405bbafef699ad9fd0ea8404ce5120f4/notebooks/AFIDs_DATA_fcsv_to_json.ipynb) as previously documented by the [project](../../landmarks/README.md). The FCSV headers alone lack a length unit. We read the numerical landmark label, description and XYZ fields. Versions 4.6, 4.9 and 4.10 in these files have the same relevant columns.
+
+## Grids and local evidence
+
+- K. Amunts et al., [BigBrain, an ultrahigh-resolution 3D human brain model](https://doi.org/10.1126/science.1235381), Science 2013. Y. Xiao, J. C. Lau, T. Anderson, J. DeKraker, D. L. Collins, T. Peters and A. R. Khan, [Bridging micro and macro](https://doi.org/10.1101/561118), BigBrain co-registration with MNI PD25 and ICBM152. Copyright © 2016–2018 Yiming Xiao, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. [Co-registration notice](../../digital/data/LICENSE-BigBrainSym.txt). CC BY 4.0 applies to the co-registration product. The original BigBrain remains under CC BY-NC-SA 4.0. This audit checked the project's existing 1 mm display derivative of [tpl-BigBrainSym revision 0460116](https://github.com/ataha24/tpl-BigBrainSym/tree/046011644b7ffe3f26bc385774b26bf5df5f0681). No BigBrain 2015 folder or alternate source for its release files was accessed.
+- [Cell Locator 0.3.0-2022-07-25](https://github.com/BICCN/cell-locator/releases/tag/0.3.0-2022-07-25), copyright © 2018 Allen Institute, [BSD-3-Clause](../../digital/data/LICENSE-CellLocator.txt). Human MRI template by [Fonov et al.](https://doi.org/10.1016/j.neuroimage.2010.07.033). Copyright © 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Retain the [McGill notice](../../digital/data/LICENSE-MNI.txt). These checks use the existing annotation derivative. The [atlas archive](../../digital/data/atlas.json) records the original release and member hashes, acquisition date of 28 December 2026 and display processing for both grids.
+- Lichtman laboratory at Harvard University and Connectomics at Google. Shapson-Coe A et al., [A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution](https://doi.org/10.1126/science.adk4858), Science 2024. [Existing H01 notices](../h01/NOTICE.md) and [source record](../h01/pins.json), CC BY 4.0 under the recorded upstream notices. We inspected existing project metadata for the [proofread](../../tissue/sources.json) and [C3](../../micro/sources.json) frames only. The earlier access blocks remain recorded. No H01 point or subject-level record was transferred.
+
+## Supplemental documentation
+
+The [capture log](capture.json) records **64 sequential public GitHub GETs**, all HTTP 200, totaling **1,030,157 response body bytes** on 29 December 2026 UTC. The source audit inspected pinned metadata and code as text. No retrieved code was executed. No transformation service or model parameters were requested.
+
+| Resource | Coverage and terms |
+| --- | --- |
+| [TemplateFlow 2009bSym](https://github.com/templateflow/tpl-MNI152NLin2009bSym/tree/b69706ba343796b70330a8e9ae9e2ca5708cf018) and [2009cAsym](https://github.com/templateflow/tpl-MNI152NLin2009cAsym/tree/ac5a17e6368325551b30894d33558c7330858505) | TemplateFlow contributors and McGill, LicenseRef-HPND-MNI. TemplateFlow 2.0.0 describes the same 2009bSym grid as the older AFIDs template metadata. |
+| [TemplateFlow 6Asym](https://github.com/templateflow/tpl-MNI152NLin6Asym/tree/318c81a96ed68654e4f07f369866060b538daedd) | FMRIB, University of Oxford, LicenseRef-FMRIB-FSL, noncommercial terms. The image and transform assets have no reuse authorization inferred here. |
+| [siibra-python](https://github.com/FZJ-INM1-BDA/siibra-python/tree/6d4eb4c622d4ee3488bded767cffd17549de1e87) | Forschungszentrum Jülich, INM-1, Apache-2.0 client. [Point transfer](https://github.com/FZJ-INM1-BDA/siibra-python/blob/6d4eb4c622d4ee3488bded767cffd17549de1e87/siibra/locations/point.py#L124-L154) delegates to the service. Its interface supplies no independent error calibration. |
+| [siibra configurations](https://github.com/FZJ-INM1-BDA/siibra-configurations/tree/4372f5e92eae246d6c547549362a09adb72f148d) | Forschungszentrum Jülich, INM-1. Public path index and README metadata only. No root license established. No configuration content, images or atlas assets reproduced. |
+| [HBP spatial backend](https://github.com/HumanBrainProject/hbp-spatial-backend/tree/0acac3bc230fb8a65e6cf1a3f9196648606da65f) | CEA and contributors, Apache-2.0 code. [Graph selection](https://github.com/HumanBrainProject/hbp-spatial-backend/blob/0acac3bc230fb8a65e6cf1a3f9196648606da65f/hbp_spatial_backend/__init__.py#L131-L134) and [point chain](https://github.com/HumanBrainProject/hbp-spatial-backend/blob/0acac3bc230fb8a65e6cf1a3f9196648606da65f/hbp_spatial_backend/apply_transform.py#L30-L58) require an external graph and its referenced files. |
+
+Consider separate terms for each image, atlas, field and deployed service before any further use. Nothing here transfers a software license to its source data. No endorsement is implied.
+
+## Numerical references
+
+- Kabsch W. [A discussion of the solution for the best rotation to relate two sets of vectors](https://doi.org/10.1107/S0567739478001680), Acta Crystallographica A 34, 1978.
+- Horn B. K. P. [Closed-form solution of absolute orientation using unit quaternions](https://doi.org/10.1364/JOSAA.4.000629), Journal of the Optical Society of America A 4, 1987. The audit fixes scale at one.
+```
+
+## Group binding references · Hansen et al.
+
+```text
+# Human group binding references · R21 and R23
+
+Hansen et al. · Mapping neurotransmitter systems to the structural and functional organization of the human neocortex · Nature Neuroscience (2022). https://doi.org/10.1038/s41593-022-01186-3
+https://github.com/netneurolab/hansen_receptors/tree/f8b41da92a733f99368c1f39d4959731aa1316c1
+https://github.com/netneurolab/hansen_receptors/blob/f8b41da92a733f99368c1f39d4959731aa1316c1/manuscript/Table_S3.xlsx
+Data and our derivatives under CC BY-NC-SA 4.0 · https://creativecommons.org/licenses/by-nc-sa/4.0/
+Noncommercial use. Retain attribution and share adaptations on the same terms. No endorsement or warranties.
+Changes by NLT143 Research in 2026 include quantized slices, stylized colors, within-map ranks, a matrix arithmetic check and an alternative weight calculation. No individual scans are provided.
+Schaefer et al. (2018), Cerebral Cortex 28, 3095–3114. The center list and source matrix share row numbers. Physical registration is unknown.
+
+Study credits follow Hansen et al., Table 1, numbered references and supplementary Table S3. For PET or SPECT reuse cite both the original studies and Hansen et al. S3 source keys retain year differences. Study n values are independent labels. Some participants may overlap.
+
+- PET 5HT1a [11C]CUMI-101 · Beliveau et al. 2017 · ref. 9 · n 8 · S3 2 beliveau2017jneurosci
+- PET 5HT1a [carbonyl-11C]WAY-100635 · Savli et al. 2012 · ref. 69 · n 35 · filename 36 · conflict · S3 3 savli2012neuroimage
+- PET 5HT1b [11C]AZ10419369 · Beliveau et al. 2017 · ref. 9 · n 36 · S3 4 beliveau2017jneurosci
+- PET 5HT1b [11C]P943 · Gallezot et al. 2010 · ref. 70–76 · n 65 · S3 5 gallezot2010jcerebbloodflowmetab
+- PET 5HT1b [11C]P943 · Savli et al. 2012 · ref. 69 · n 23 · filename 22 · conflict · S3 6 savli2012neuroimage
+- PET 5HT2a [18F]ALTANSERIN · Savli et al. 2012 · ref. 69 · n 19 · S3 7 savli2012neuroimage
+- PET 5HT2a [11C]CIMBI-36 · Beliveau et al. 2017 · ref. 9 · n 29 · S3 8 beliveau2017jneurosci
+- PET 5HT4 [11C]SB207145 · Beliveau et al. 2017 · ref. 9 · n 59 · S3 10 beliveau2017jneurosci
+- PET 5HT6 [11C]GSK215083 · Radhakrishnan et al. 2018 · ref. 77–78 · n 30 · S3 11 radhakrishnan2018jnuclmed
+- PET 5HTT [11C]DASB · Savli et al. 2012 · ref. 69 · n 18 · filename 30 · conflict · S3 12 savli2012neuroimage
+- PET 5HTT [11C]DASB · Beliveau et al. 2017 · ref. 9 · n 100 · S3 13 beliveau2017jneurosci
+- PET a4b2 [18F]FLUBATINE · Hillmer et al. 2016 · ref. 79–80 · n 30 · S3 14 hillmer2016neuroimage
+- PET CB1 [18F]FMPEP-D2 · Laurikainen et al. 2019 · ref. 97 · n 22 · S3 15 laurikainen2019neuroimage
+- PET CB1 [11C]OMAR · Normandin et al. 2015 · ref. 89–92 · n 77 · S3 16 normandin2015jcerebbloodflowmetab
+- PET D1 [11C]SCH23390 · Kaller et al. 2017 · ref. 58 · n 13 · S3 17 kaller2017eurjnuclmedmolimaging
+- PET D2 [18F]FALLYPRIDE · Jaworska et al. 2020 · ref. 98 · n 49 · S3 18 jaworska2020neuropsychopharmacology
+- PET D2 [11C]FLB457 · Smith et al. 2019 · ref. 59–60 · n 37 · S3 19 smith2017jcerebbloodflowmetab
+- PET D2 [11C]FLB457 · Sandiego et al. 2015 · ref. 59–63 · n 55 · S3 20 sandiego2015jcerebbloodflowmetab
+- PET D2 [11C]RACLOPRIDE · Alakurtti et al. 2015 · ref. 99 · n 7 · S3 21 alakurtti2015jcerebbloodflowmetab
+- SPECT DAT [123I]FP-CIT · Dukart et al. 2018 · PPMI · ref. 64 · n 174 · S3 23 dukart2018scirep
+- PET GABAa [11C]FLUMAZENIL · Dukart et al. 2018 · Myers et al. 2012 · ref. 64 · n 6 · S3 24 dukart2018scirep
+- PET GABAabz [11C]FLUMAZENIL · Nørgaard et al. 2021 · ref. 8 · n 16 · S3 25 norgaard2021neuroimage
+- PET H3 [11C]GSK189254 · Gallezot et al. 2017 · ref. 88 · n 8 · S3 26 gallezot2017jcerebbloodflowmetab
+- PET M1 [11C]LSN3172176 · Naganawa et al. 2021 · ref. 81 · n 24 · S3 27 naganawa2020jnuclmed
+- PET NMDAR [18F]GE-179 · Galovic et al. 2021 · McGinnity et al. 2014 · ref. 84–86 · n 29 · S3 28 galovic2021preprint · S3 29 galovic2021neuroimage · S3 30 mcginnity2014JNM
+- PET mGluR5 [11C]ABP688 · Rosa-Neto & Kobayashi · Table 1 · n 22 · S3 31 PI: Pedro Rosa-Neto
+- PET mGluR5 [11C]ABP688 · DuBois et al. 2016 · ref. 87 · n 28 · S3 32 dubois2016eurjnuclmedmolimaging
+- PET mGluR5 [11C]ABP688 · Smart et al. 2019 · ref. 52 · n 73 · S3 33 smart2019eurjnuclmedmolimaging
+- PET MOR [11C]CARFENTANIL · Turtonen et al. 2021 · ref. 101 · n 39 · S3 34 turtonen2021biolpsychiatrycnni
+- PET MOR [11C]CARFENTANIL · Kantonen et al. 2020 · ref. 93 · n 204 · S3 35 kantonen2020neuroimage
+- PET NET [11C]MRB · Hesse et al. 2017 · ref. 102 · n 10 · S3 36 hesse2017eurjnuclmedmolimaging
+- PET NET [11C]MRB · Ding et al. 2010 · ref. 65–68 · n 77 · S3 37 ding2010synapse
+- PET VAChT [18F]FEOBV · Schmitz & Spreng · PREVENT-AD · Table 1 · n 3 · S3 38 PI: Taylor W. Schmitz & R. Nathan Spreng (with Prevent AD)
+- PET VAChT [18F]FEOBV · Tuominen & Guimond · Table 1 · n 4 · S3 39 PI: Lauri Tuominen & Synthia Guimond
+- PET VAChT [18F]FEOBV · Bedard et al. 2019 · ref. 83 · n 5 · S3 40 bedard2019sleepmed
+- PET VAChT [18F]FEOBV · Aghourian et al. 2017 · ref. 82 · n 18 · S3 41 aghourian2017molpsychiatry
+
+
+For S3 row 23 see also https://www.ppmi-info.org/. S3 row 28 uses the Table 1 count for the GE-179 vector. The rows of 10, 10 and 9 remain visible. References withheld from slices for lack of a matching S3 record are MADAM and fluorodopa.
+```
+
+## Simulated ultrasound · Cohen Hillel
+
+```text
+# Simulated ultrasound · R22
+
+Adam Cohen Hillel (2026), twsim. Simulating Ultrasound Brain Sensing Through the Human Skull. Preprint https://doi.org/10.48550/arXiv.2612.37103
+https://github.com/adamcohenhillel/ultrasound-brain-sensing-simulator/tree/4498679bc63220e4e4fc4b6b59bc8586e99b3bec
+https://github.com/adamcohenhillel/ultrasound-brain-sensing-simulator/blob/4498679bc63220e4e4fc4b6b59bc8586e99b3bec/DATA.md
+
+The MIT license covers twsim software. The data and figures are separate. This noncommercial research edition contains our own illustrations and checks of public numerical examples and tables. No CT, MRI, individual task responses, clinical identifiers, third-party software or source artwork are included in these derivatives.
+
+H1 derives from Alexander Hunold, Daniel Güllmar and Jens Haueisen (2019), CT Dataset of a Human Head, https://doi.org/10.5281/zenodo.3374839, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Simulation and processing by Adam Cohen Hillel. A group HCP contrast guided approximate placement in the simulation, https://identifiers.org/neurovault.image:3142. No task image is included.
+
+H2–H20 summaries derive from SynthRAD2023, https://doi.org/10.5281/zenodo.7260705, Thummerer et al. https://doi.org/10.1002/mp.16529, CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/.
+
+Changes by NLT143 Research in 2026 include recoding of the simulated H1 section and relative background magnitude, new color scales, transfer calculations, comparison of receiver calls and a check of published rounding. Numeric adaptations retain the underlying attribution and noncommercial restrictions as applicable. No endorsement or warranties. Research and education only.
+```
+
 ## GABA · sites B and E in 6HUP
 
 ```text
@@ -1213,6 +1557,39 @@ Kai J. Miller, Dora Hermes, Christopher J. Honey, Adam O. Hebb, Nick F. Ramsey, 
 [NEMAR IEEG004, 1.0.2](https://doi.org/10.82901/nemar.nm000352) supplies the provenance index, calibration documentation and original task description. The exact fingerflex originals are hosted in a [public copy](https://github.com/Sarah-Xu-08/raclette-group-1/tree/4d2bdd76f3ab47c3d358fb730b1e0e59996cc98a/FingerFlex_data). We verify file identity using the [NEMAR original SHA-256 entries](https://github.com/nemarDatasets/nm000352/blob/1c436ae6053c01173ac872434cce10b57f70c400/sourcedata/stanford-purl-zk881ps0522/srcadd_provenance_2026-10-07.json). Other repositories' code and individual head images are excluded. [Registry](sources.json).
 
 Brainweave changes include pseudonymous session numbering, selection of windows and channels, unit conversion, aggregation of glove traces, quality checks, spectral summaries, illustrative classification and interactive plots. Results and judgments are our own. No personal medical interpretation. Source sensor categories remain in the study frame. No transformation to an atlas, inference of identity or assertion about private intent.
+```
+
+## Music listening · 29 ECoG recordings
+
+```text
+Music listening · 29 human ECoG recordings
+
+Ludovic Bellier, Anaïs Llorens, Déborah Marciano, Aysegul Gunduz, Gerwin Schalk, Peter Brunner and Robert T. Knight (2023). Music can be reconstructed from human auditory cortex activity using nonlinear decoding models. PLOS Biology 21, e3002176.
+https://doi.org/10.1371/journal.pbio.3002176
+
+Data released under Creative Commons Attribution 4.0 International
+https://doi.org/10.5281/zenodo.7876019
+https://creativecommons.org/licenses/by/4.0/
+NEMAR derivative nm000356 v1.0.2, BIDS transcription, digest list and data documentation
+https://github.com/nemarDatasets/nm000356/tree/40c5b9c4c7f02c41f4ddaab2437773262f6d8a70
+
+Brainweave matched the original matrices against the published digest list, validated labels, excluded flagged contacts, masked incomplete windows, aggregated the dimensionless high-frequency envelopes in 200 ms intervals (last 120 ms), rounded positions to 0.001 mm and computed a descriptive shifted-time comparison. Decimal precision is not anatomical accuracy. Registration error and MNI variant are unknown. The stimulus audio is omitted. The site's optional original score is separate. No endorsement is implied.
+```
+
+## Visual recognition · SEEG event times
+
+```text
+Visual event audit · Human · SEEG · 140 participants · 12 eligible for both marker classes
+
+Corentin Jacques, Jacques Jonas, Sophie Colnat-Coulbois and Bruno Rossion. Concurrent category-selective neural activity across the ventral occipito-temporal cortex supports a non-hierarchical view of human visual recognition. eLife reviewed preprint, 2025.
+https://doi.org/10.7554/eLife.109640.1
+https://doi.org/10.17605/OSF.IO/2QZYM
+https://github.com/nemarDatasets/nm000487/tree/e6b13f81b27d656b651838a7ec97f8c0e59fadf5
+
+CC BY 4.0 for the NEMAR derivative. Attribution and disclaimer apply.
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+NLT143 RESEARCH aggregated published event tables and checked timing boundaries. The public viewer receives only counts. No SEEG waveforms were read or redistributed. MEASURED describes the reported event markers. Coordinates are Talairach labels. Their error and registration to MNI are unknown. A missing waveform or model evaluation remains GAP.
 ```
 
 ## Ledger · listening conversion
