@@ -1,7 +1,7 @@
 // One mode picker across the two Vite roots. Mount the modal on demand.
 ;(()=>{
  const base=new URL('../',document.currentScript.src)
- const file=location.pathname.split('/').pop()||'index.html'
+ const file=document.querySelector('meta[name="moon-entry"]')?'gps.html':location.pathname.split('/').pop()||'index.html'
  const host=document.createElement('div')
  host.id='atlas-navigation'
  document.body.append(host)

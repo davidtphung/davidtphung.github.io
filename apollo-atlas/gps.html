@@ -2,6 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Legacy GPS entry -->
+<script>
+// Pages can't issue a path-specific HTTP redirect. Keep the old app available
+// until the new HTTPS origin serves its own GPS page with no redirects.
+;(() => {
+  if (location.hostname !== 'sere.davidtphung.com' || location.pathname !== '/apollo-atlas/gps.html' ||
+      self !== top || !navigator.onLine || !window.AbortController) return
+  const moon = 'https://moon.davidtphung.com/'
+  const destination = moon + location.search + location.hash
+  const key = 'moon-gps-handoff'
+  try {
+    if (Date.now() - Number(sessionStorage.getItem(key)) < 10000) return
+  } catch {}
+  const probe = new AbortController()
+  const cancel = () => probe.abort()
+  const events = ['pointerdown', 'keydown', 'wheel', 'pagehide']
+  events.forEach(name => addEventListener(name, cancel, {once:true, passive:true}))
+  const timer = setTimeout(cancel, 3000)
+  fetch(moon, {cache:'no-store', redirect:'error', credentials:'omit',
+    referrerPolicy:'no-referrer', signal:probe.signal}).then(async response => {
+    if (response.status !== 200 || response.redirected || response.url !== moon ||
+        !response.headers.get('content-type')?.includes('text/html')) return
+    const html = await response.text()
+    if (probe.signal.aborted || !html.includes('<meta name="moon-entry" content="moon-gps-v1">') ||
+        !html.includes('<title>Moon GPS') || !/src="\.\/assets\/gps-[\w-]+\.js"/.test(html)) return
+    try { sessionStorage.setItem(key, String(Date.now())) } catch {}
+    location.replace(destination)
+  }).catch(() => {}).finally(() => {
+    clearTimeout(timer)
+    events.forEach(name => removeEventListener(name, cancel))
+  })
+})()
+</script>
+<!-- End legacy GPS entry -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#111316">
 <title>Moon GPS · Apollo Atlas</title>
@@ -11,7 +45,7 @@
 <meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
 <link rel="icon" href="./mark.svg">
 <link rel="apple-touch-icon" href="./touch.png">
-  <script type="module" crossorigin src="./assets/gps-DCVzygE1.js"></script>
+  <script type="module" crossorigin src="./assets/gps-MfDjcx3u.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">

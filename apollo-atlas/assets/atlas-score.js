@@ -3,7 +3,7 @@
 ;(()=>{
  const ATLAS_BASE=new URL('../',document.currentScript.src).href
  const tracks=[['Still Sea','stillsea',202],['Long Traverse','traverse',211],['Porch Light','eagle',192],['Earthrise','earthrise',189],['Orbit','orbit',223]]
- const page=location.pathname.split('/').pop()
+ const page=document.querySelector('meta[name="moon-entry"]')?'gps.html':location.pathname.split('/').pop()
  const release='https://github.com/davidtphung/davidtphung.github.io/releases/download/moon-score-v2/'
  const wav=name=>release+name.replace(' ','-')+'.wav'
  const overlap=12
