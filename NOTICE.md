@@ -2420,6 +2420,27 @@ Keep the source credit, terms link, original revision, recorded changes and limi
 Brainweave shortened the 15 additional modeled surfaces using connected vertex groups inside 3 µm cubes. Each endpoint is an original vertex. Most links join groups. They do not represent intercellular connections. Selecting a cell restores its supplied triangles. Three named inputs lie outside their mesh bounds. Original centers and duplicates are preserved.
 ```
 
+## H01 · 104 proofread surfaces
+
+```text
+# R83 · Credit and reuse
+
+**H01 human temporal cortex.** Lichtman laboratory at Harvard University and the Connectomics team at Google. Shapson-Coe A, Januszewski M, Berger DR, et al. *A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution.* Science 384, eadk4858 (2024). [Article](https://doi.org/10.1126/science.adk4858) · [H01 release](https://h01-release.storage.googleapis.com/landing.html) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+**Educational derivative by Amy Sterling, 2026.** [Pinned source revision](https://github.com/Dr-Ayax-Cucatto/neurobiologia/tree/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36) · [Methods](https://github.com/Dr-Ayax-Cucatto/neurobiologia/blob/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36/scripts/fetch_h01.py) · [Original notice retained verbatim](../neurite_source/raw/LICENSE.txt) · [Exact geometry URLs, Git blobs and checksums](attempts.json). Public history attributes this unsigned revision to Sterling and acknowledges AI assistance.
+
+**Data-specific terms.** The derivative’s notice places `data/` and `meshes/` under H01 terms. MIT applies to the software. The earlier [R57 review](../neurite_source/NOTICE.md), [release records](../../micro/sources.json), [proofread geometry records](../../tissue/sources.json) and [source-specific H01 notices](../h01/NOTICE.md) support CC BY 4.0 for H01 data and derived display arrays. The original storage bucket was unavailable during the earlier review. This pass used the retained notices and derivative files. It did not check the live original bucket.
+
+**Additional existing data sources.** The H01 soma table was published in BAI LocalConnectome by [BaxterAI](https://github.com/bairesearch/LocalConnectome/tree/994b386a0b12a95e1cd7dde20d29d2fadfcf8bda/datasetsH01). The [H01 comparison by Byeongsoo Kang](https://github.com/shoo99/which-h01/tree/600cf2303faa37dede356845d85d6c8290f754fb) includes soma labels and role counts. [InquilineKea](https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2) published the proofread role table underlying [R42](../column/h01/README.md). These records describe the same fragment. See [proofread notice](../../tissue/NOTICE.md).
+
+**Changes.** The derivative exported LOD 3 H01 `gs://h01-release/data/20210601/proofread_104` surface positions in micrometers from nanometers and used Draco compression at 14 position bits. Brainweave retained 61 further original GLBs unchanged. We decoded Float32 positions, expanded indices to Uint32 and kept native coordinates and the decoded orientation and order of every drawable triangle. Exactly zero-area triangles were removed from display. Their decoded ordinals are recorded. Gzip compresses each display array independently. We also rechecked 43 previously retained originals and display archives in their existing locations. The [review](README.md) reports metadata discrepancies, open edges and unresolved annotation positions.
+
+Retain this credit, terms link, exact input revision, changes and limitations with redistributed geometry. No endorsement by the original teams or derivative authors is implied.
+
+
+The 7 µm display groups existing vertices on each of the 104 supplied surfaces. Modeled segments between groups do not establish neural connections. White matter retains its source tag. The original triangles appear when a cell is selected. The one-ended annotations are predicted. Sign, opposite targets and registration to MRI remain unknown.
+```
+
 ## H01 · sampled surfaces and overview
 
 ```text
