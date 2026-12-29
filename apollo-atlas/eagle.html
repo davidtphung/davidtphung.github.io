@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <title>Eagle in frame · Apollo 11 · Moon Atlas</title>
+ <meta name="theme-color" content="#080a0e">
+ <meta name="description" content="Slide between NASA frame AS11-40-5927 and a local camera fit. Inspect Eagle’s landing pads and open the experiment bay at Tranquility Base.">
+ <meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/editions/AS11-40-5927.jpg">
+ <link rel="icon" href="./mark.svg">
+  <script type="module" crossorigin src="./assets/eagle-D8zXGBHI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-CI6Gzno1.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-BYy8xz0B.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-DQGbctD3.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-expedition-BvCZKZza.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-DoBQuwbQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-BqSd7uwv.js">
+  <link rel="modulepreload" crossorigin href="./assets/leo-context-DKXKZuLO.js">
+  <link rel="modulepreload" crossorigin href="./assets/history-images-DxLQmZaz.js">
+  <link rel="modulepreload" crossorigin href="./assets/history-qkMqbWqG.js">
+  <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-Dc0k9Jkr.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-CdeGFrXx.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-TGtmylI-.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CRYW2n2K.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-foil-Dv5d2QdQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-CO1RZhCW.js">
+  <link rel="modulepreload" crossorigin href="./assets/optical-overlay-jDi-FTMu.js">
+  <link rel="stylesheet" crossorigin href="./assets/history-VOSnevhD.css">
+  <link rel="stylesheet" crossorigin href="./assets/optical-overlay-bM0s-5_w.css">
+  <link rel="stylesheet" crossorigin href="./assets/eagle-Cilrmwt6.css">
+  <link rel="stylesheet" crossorigin href="./assets/byline-D04V-Zwo.css">
+</head>
+<body>
+ <nav aria-label="Atlas navigation" id="eNav">
+  <a class="atlas" href="./#m=11&amp;t=0" aria-label="Return to Apollo Atlas"><img src="./mark.svg" width="28" height="28" alt=""><span>Moon Atlas</span></a>
+  <button data-modes aria-label="Explore Atlas modes" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg></button>
+  <span class="bread">Apollo 11 <span> / </span> Lunar module</span>
+  <span class="credit"><strong class="studio">NLT143 RESEARCH</strong> <a href="https://x.com/davidtphung" class="maker" target="_blank" rel="noopener noreferrer">Built by <b>@davidtphung</b></a></span>
+  <span data-score-slot></span>
+  <a class="back" href="./worlds.html?m=11&amp;view=3">Surface walk <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4 M5 4h9v9"/></svg></a>
+ </nav>
+ <main>
+  <section id="viewer" aria-label="Visual comparison">
+   <div id="stage" data-image="pair">
+    <canvas id="model" tabindex="0" aria-label="Eagle. Use arrow keys to orbit a detail, plus or minus to zoom, 0 to return to the photograph."></canvas>
+    <div id="gate">
+     <div id="archive"><img id="photo" src="./editions/AS11-40-5927.jpg" width="1920" height="1920" fetchpriority="high" alt="NASA AS11-40-5927. A figure in a white suit faces an open bay beneath Eagle’s aft panels. Two gold landing legs bracket the picture."></div>
+     <div id="line" hidden><span aria-hidden="true">‹ ›</span></div>
+     <input id="divider" type="range" min="0" max="100" value="45" aria-label="Visible fraction of original NASA photograph">
+    </div>
+    <div id="badges" aria-hidden="true"><span id="filmID">NASA · 5927</span><span id="simID">3D study</span></div>
+    <button id="fitToggle" type="button" disabled>Fit marks</button>
+    <button id="compareZoom" type="button" aria-label="Magnification, 1 times. Zoom both views" disabled>1×</button>
+    <div id="camera" hidden>
+     <button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="center" aria-label="Reset this view">↺</button>
+    </div>
+    <p role="status" id="loading">Fitting model to film…</p>
+   </div>
+   <div id="switcher" role="group" aria-label="Choose a view">
+    <button data-angle="pair" aria-pressed="true">Compare</button>
+    <button data-angle="bay">Bay</button>
+    <button data-angle="pad">Footpad</button>
+    <button data-angle="aft">Aft</button>
+    <button data-angle="eagle">Orbit</button>
+   </div>
+  </section>
+  <section id="context" aria-label="Eagle field notes" tabindex="0">
+   <p class="kicker">Tranquility Base · Apollo 11</p>
+   <h1 id="title" aria-live="polite">Eagle in frame</h1>
+   <div id="fitReadout" hidden></div>
+   <p id="description">Drag the divider across NASA frame AS11-40-5927. The 3D study isolates Eagle. The figure and loose equipment remain in the photograph.</p>
+   <div id="doorSection" hidden>
+    <div class="buttonRow">
+     <button id="door" class="primary" aria-pressed="true">Close bay</button>
+     <button id="payload" aria-pressed="true">Remove packs</button>
+    </div>
+    <label for="fold">Door position <output id="fraction">Open</output></label>
+    <input id="fold" aria-label="Equipment bay opening" type="range" min="0" max="100" value="100">
+   </div>
+   <div class="buttonRow" id="pairButtons">
+    <button data-side="100">Photo</button><button data-side="45" class="primary">Split view</button><button data-side="0">3D only</button>
+   </div>
+   <div class="readings" aria-label="Error measured at full resolution">
+    <div><small>Model fit</small><b id="rms">–</b><span>12 points</span></div>
+    <div><small>Cross-check</small><b id="check">–</b><span>4 points</span></div>
+   </div>
+   <details id="research"><summary>Evidence and limits</summary>
+    <p><strong>VERIFIED</strong> · <a href="./photos.html#id=AS11-40-5927&amp;scan=local">AS11-40-5927</a> shows the open equipment bay. <a href="./editions/AS11-40-5926.jpg">5926</a> shows a footpad. Both are NASA photographs, public domain in the United States.</p>
+    <p><strong>VERIFIED</strong> · The <a href="./documents.html#id=A11_PressKit&amp;page=149">press kit</a> places the seismic package and laser reflector in the left rear bay. The <a href="./documents.html#id=AS11_TEC&amp;page=401">air-to-ground transcript</a> records these crew reports in elapsed mission time.</p>
+    <ol id="reports"></ol>
+    <p><strong>DERIVED</strong> · The camera uses 12 landmarks, a nominal 60 mm lens and a 1,920 px scan. RMS is the root mean square of the distances between projected landmarks and manual picks. Four extra checks share the same panels. Substituting the <a href="./documents.html#id=NASA_TN_D_6850&amp;page=16">D-6850</a> nominal footpad radius reduced the fit error from <span id="before">–</span> px. Removing one point can move the solution by <span id="omit">–</span> m.</p>
+    <p><strong>INFERRED</strong> · The study interprets the <a href="./documents.html#id=MSC_00171&amp;page=169">postlanding attitude</a> in a local frame. The <a href="./photos.html#id=AS11-40-5927">photo index</a> gives 110:53:45 GET. The <a href="./ground.html?m=11&amp;crew=armstrong-1&amp;t=399269&amp;view=3">traverse</a> gives 110:54:29. Sunlight uses the doors-open report, seven seconds before the indexed time. The shutter time, camera location on the Moon, nearby soil, folds, hinges and payload geometry are uncertain. Door motion is illustrative and independent of the transcript.</p>
+    <p><strong>INFERRED</strong> · One line of boot marks illustrates surface disturbance near the bay. It belongs to this study only. <a href="./documents.html#id=MSC_00171&amp;page=210">MSC-00171, page 11-13</a> describes lightly etched soil under the engine and no erosion crater.</p>
+    <p>Press F for landmark marks. Blue squares indicate measured points on the photograph. Hollow squares identify related checks. Gold crosses show projected model positions. Step with [ and ] or the on-screen arrows. Select the readout to see all marks again.</p>
+    <a class="data" id="download" download="AS11-40-5927-fit.json">Download camera fit and measurements</a>
+   </details>
+   <a class="other" id="next" href="./ground.html?m=17&amp;crew=lrv-2&amp;t=507994&amp;view=wheel&amp;compare=20979">Apollo 17 · The repaired fender <span aria-hidden="true">→</span></a>
+   <div class="credit"><strong class="studio">NLT143 RESEARCH</strong> <a href="https://x.com/davidtphung" class="maker" target="_blank" rel="noopener noreferrer">Built by <b>@davidtphung</b></a></div>
+  </section>
+ </main>
+  <script data-atlas-score="1" src="./assets/atlas-score.js"></script>
+  <script data-atlas-nav="1" src="./assets/atlas-nav.js"></script>
+</body></html>
