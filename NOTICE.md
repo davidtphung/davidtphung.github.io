@@ -1225,6 +1225,1111 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Cortical explorer · terms and scope
+
+```text
+Brainweave · Cortical explorer and change record
+NLT143 RESEARCH · 29 December 2026 UTC
+
+The teaching column uses ten human model reconstructions from the Allen Institute, rigidly placed three times for display. Donor count is unknown. Only two source layers are represented. Attribution, version and full terms accompany the SWC files. The Allen Institute software license restricts commercial redistribution. The column has no measured synapses between placements.
+https://github.com/AllenInstitute/Human_all_active_models_EAP/tree/750e7840cc1a9eb32492c924e79609a85a893b8a
+
+H01 is one human temporal-cortex fragment from one patient. Credit to the Lichtman laboratory at Harvard and Connectomics at Google. CC BY 4.0. Changes include excluding missing coordinates, grouping roles, indexing a June prediction set separately and computing local open surfaces of a sampled binary segmentation. Rendered diameters, lighting and display colors are stylized. See the H01 notices for secondary contributions.
+https://doi.org/10.1126/science.adk4858
+https://creativecommons.org/licenses/by/4.0/
+
+Contains information from the Seven Medulla Column Connectome, Janelia FlyEM, Howard Hughes Medical Institute, under the Open Data Commons Attribution License 1.0. Changes include grouping selected skeletons, coordinate scaling to micrometers and indexing original directed partner annotations. One Drosophila medulla volume. See the separate notices for the independent adult and larval reference labels.
+https://github.com/janelia-flyem/SevenMedullaColumnConnectome/tree/439778c13728a1314956d65579b33b73a9268bf4
+https://opendatacommons.org/licenses/by/1-0/
+
+Archive results are limited to descriptions and derived checks. No private implant connectome, proprietary Neuralink volume or personal health record is included. A public mention of an electrode or target provides no neuronal wiring. H01, Allen and the fly studies remain unregistered to one another. The versioned rendering, timing and proposal logs describe software operations. They do not change the underlying biological evidence.
+```
+
+## Ito 2014 · Adult fly half-brain labels
+
+```text
+# Ito half-brain · Credit and permitted use
+
+**Source** · Ito K, Shinomiya K, Ito M, Armstrong JD, Boyan G, Hartenstein V, Harzsch S, Heisenberg M, Homberg U, Jenett A, Keshishian H, Restifo LL, Rössler W, Simpson JH, Strausfeld NJ, Strauss R, Vosshall LB and the Insect Brain Name Working Group. [A systematic nomenclature for the insect brain](https://doi.org/10.1016/j.neuron.2013.12.017). *Neuron* 81(4), 755–765 (2014). The [publisher's original credit](source/LICENSE-NOTES.md) and [acquisition notes](source/readme.txt) are included.
+
+**Distributor** · Virtual Fly Brain, [Drosophila adult half-brain tricolor template, neuropils and fibre bundles](https://github.com/VirtualFlyBrain/DrosAdultHalfBRAINdomains/tree/116a2eef9988d3925b0f7dae9bc507c1d272b5f6). Ito2014, VFB_00030786. This use implies no endorsement. No warranty is given.
+
+## Source files
+
+The original dataset remains under the publisher's [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) terms. See the exact [LICENSE](source/LICENSE), [LICENSE-NOTES.md](source/LICENSE-NOTES.md), [repository README](source/README.md) and [readme.txt](source/readme.txt). These files and the two label NRRDs, four control masks and five reference tables under `source/` are byte-for-byte copies at the cited revision. The local short filenames and original paths are recorded in [sources.json](sources.json).
+
+The [publisher's dataset declaration](https://github.com/VirtualFlyBrain/DrosAdultHalfBRAINdomains/blob/116a2eef9988d3925b0f7dae9bc507c1d272b5f6/.zenodo.json) explicitly names the tricolor template, the neuropil and fiber domains, the combined Amira fields and the reference tables. It designates an open dataset under `cc-by-4.0`. The [local metadata extract](evidence/dataset.json) omits the creator directory and keeps the description, terms and paper reference. The image archive contains a **historical wording conflict**. One sentence below the CC BY heading says Attribution-ShareAlike. The same file's final dated history explicitly changes BY-SA 4.0 to BY 4.0 in August 2026, and describes the still earlier GPL-3.0 notice. The current dataset declaration and current legal text both specify BY 4.0. The release decision relies on these explicit statements about image and label data. Nothing here changes the original grant or past permissions.
+
+## Brainweave adaptations
+
+Brainweave, 29 December 2026 UTC. The two `evidence/*.labels.xz` extracts contain the original headers and first label packets through the RLE terminators. The probability payloads were omitted. The excerpts use lossless XZ compression. The local lookup, numerical summaries, `preview.gz` and exported label pyramids are adaptations. The preview and coarser levels use block modes, with ties going to the smaller code. Physical calibration follows the Amira center coordinates and the paper's supplementary notes. Table associations in dispute are withheld. Display colors are stylized.
+
+These adaptations are made available under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) to preserve the more restrictive historical obligation. Retain the source credit, links, license information and change descriptions. Share further adaptations of these derivatives under the same or a compatible ShareAlike license. This statement covers the identified adaptations only. Other Brainweave holdings and third-party software retain their own terms.
+
+
+Reader adaptation · Brainweave, 29 December 2026. The native data have been repacked losslessly as paired nine-section blocks. The overview, display palette and label navigation are adaptations under CC BY-SA 4.0. The original dataset retains its own CC BY 4.0 terms.
+
+https://github.com/VirtualFlyBrain/DrosAdultHalfBRAINdomains/blob/116a2eef9988d3925b0f7dae9bc507c1d272b5f6/LICENSE-NOTES.md
+
+# Licensing notes
+
+This repository holds image data, not software. The `LICENSE` file at the root states
+the terms.
+
+## CC BY 4.0
+
+The contents are released under the Creative Commons Attribution-ShareAlike 4.0
+International licence, matching the terms Virtual Fly Brain publishes for the
+corresponding dataset, BrainName neuropils and tracts on the Ito half-brain:
+<https://virtualflybrain.org/reports/BrainName_Ito_half_brain>
+
+## Attribution
+
+The image data and label fields here supplement:
+
+Ito K, Shinomiya K, Ito M, Armstrong JD, Boyan G, Hartenstein V, Harzsch S,
+Heisenberg M, Homberg U, Jenett A, Keshishian H, Restifo LL, Rossler W, Simpson JH,
+Strausfeld NJ, Strauss R, Vosshall LB; Insect Brain Name Working Group (2014).
+A Systematic Nomenclature for the Insect Brain. *Neuron* 81(4):755-765.
+<https://doi.org/10.1016/j.neuron.2013.12.017>
+
+Attribution should be to that paper. The tricolor confocal series was acquired by the
+authors of that study; `readme.txt` reproduces their original notes on acquisition and
+on the limits of the presynaptic and postsynaptic labelling.
+
+## History
+
+Before August 2026 this repository carried a GPL-3.0 `LICENSE` file. GPL is a software
+licence and was never an accurate description of the terms for image data. It has been
+replaced rather than supplemented. Nothing in this change is intended to narrow any
+permission previously granted; anyone relying on the earlier GPL grant for their own
+prior use is unaffected.
+
+In August 2026 the licence was changed again, from CC BY-SA 4.0 to **CC BY 4.0**, to match the licence named in Virtual Fly Brain's own publication (Court et al. 2023, *Front. Physiol.* 14:1076533) and to allow deposition in EMBL-EBI archives, which accept CC0 or CC BY 4.0 but not ShareAlike. This widens permissions; it does not narrow them.
+
+
+https://github.com/VirtualFlyBrain/DrosAdultHalfBRAINdomains/blob/116a2eef9988d3925b0f7dae9bc507c1d272b5f6/LICENSE
+
+Attribution 4.0 International
+
+=======================================================================
+
+Creative Commons Corporation ("Creative Commons") is not a law firm and
+does not provide legal services or legal advice. Distribution of
+Creative Commons public licenses does not create a lawyer-client or
+other relationship. Creative Commons makes its licenses and related
+information available on an "as-is" basis. Creative Commons gives no
+warranties regarding its licenses, any material licensed under their
+terms and conditions, or any related information. Creative Commons
+disclaims all liability for damages resulting from their use to the
+fullest extent possible.
+
+Using Creative Commons Public Licenses
+
+Creative Commons public licenses provide a standard set of terms and
+conditions that creators and other rights holders may use to share
+original works of authorship and other material subject to copyright
+and certain other rights specified in the public license below. The
+following considerations are for informational purposes only, are not
+exhaustive, and do not form part of our licenses.
+
+     Considerations for licensors: Our public licenses are
+     intended for use by those authorized to give the public
+     permission to use material in ways otherwise restricted by
+     copyright and certain other rights. Our licenses are
+     irrevocable. Licensors should read and understand the terms
+     and conditions of the license they choose before applying it.
+     Licensors should also secure all rights necessary before
+     applying our licenses so that the public can reuse the
+     material as expected. Licensors should clearly mark any
+     material not subject to the license. This includes other CC-
+     licensed material, or material used under an exception or
+     limitation to copyright. More considerations for licensors:
+     wiki.creativecommons.org/Considerations_for_licensors
+
+     Considerations for the public: By using one of our public
+     licenses, a licensor grants the public permission to use the
+     licensed material under specified terms and conditions. If
+     the licensor's permission is not necessary for any reason--for
+     example, because of any applicable exception or limitation to
+     copyright--then that use is not regulated by the license. Our
+     licenses grant only permissions under copyright and certain
+     other rights that a licensor has authority to grant. Use of
+     the licensed material may still be restricted for other
+     reasons, including because others have copyright or other
+     rights in the material. A licensor may make special requests,
+     such as asking that all changes be marked or described.
+     Although not required by our licenses, you are encouraged to
+     respect those requests where reasonable. More considerations
+     for the public:
+     wiki.creativecommons.org/Considerations_for_licensees
+
+=======================================================================
+
+Creative Commons Attribution 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree
+to be bound by the terms and conditions of this Creative Commons
+Attribution 4.0 International Public License ("Public License"). To the
+extent this Public License may be interpreted as a contract, You are
+granted the Licensed Rights in consideration of Your acceptance of
+these terms and conditions, and the Licensor grants You such rights in
+consideration of benefits the Licensor receives from making the
+Licensed Material available under these terms and conditions.
+
+
+Section 1 -- Definitions.
+
+  a. Adapted Material means material subject to Copyright and Similar
+     Rights that is derived from or based upon the Licensed Material
+     and in which the Licensed Material is translated, altered,
+     arranged, transformed, or otherwise modified in a manner requiring
+     permission under the Copyright and Similar Rights held by the
+     Licensor. For purposes of this Public License, where the Licensed
+     Material is a musical work, performance, or sound recording,
+     Adapted Material is always produced where the Licensed Material is
+     synched in timed relation with a moving image.
+
+  b. Adapter's License means the license You apply to Your Copyright
+     and Similar Rights in Your contributions to Adapted Material in
+     accordance with the terms and conditions of this Public License.
+
+  c. Copyright and Similar Rights means copyright and/or similar rights
+     closely related to copyright including, without limitation,
+     performance, broadcast, sound recording, and Sui Generis Database
+     Rights, without regard to how the rights are labeled or
+     categorized. For purposes of this Public License, the rights
+     specified in Section 2(b)(1)-(2) are not Copyright and Similar
+     Rights.
+
+  d. Effective Technological Measures means those measures that, in the
+     absence of proper authority, may not be circumvented under laws
+     fulfilling obligations under Article 11 of the WIPO Copyright
+     Treaty adopted on December 20, 1996, and/or similar international
+     agreements.
+
+  e. Exceptions and Limitations means fair use, fair dealing, and/or
+     any other exception or limitation to Copyright and Similar Rights
+     that applies to Your use of the Licensed Material.
+
+  f. Licensed Material means the artistic or literary work, database,
+     or other material to which the Licensor applied this Public
+     License.
+
+  g. Licensed Rights means the rights granted to You subject to the
+     terms and conditions of this Public License, which are limited to
+     all Copyright and Similar Rights that apply to Your use of the
+     Licensed Material and that the Licensor has authority to license.
+
+  h. Licensor means the individual(s) or entity(ies) granting rights
+     under this Public License.
+
+  i. Share means to provide material to the public by any means or
+     process that requires permission under the Licensed Rights, such
+     as reproduction, public display, public performance, distribution,
+     dissemination, communication, or importation, and to make material
+     available to the public including in ways that members of the
+     public may access the material from a place and at a time
+     individually chosen by them.
+
+  j. Sui Generis Database Rights means rights other than copyright
+     resulting from Directive 96/9/EC of the European Parliament and of
+     the Council of 11 March 1996 on the legal protection of databases,
+     as amended and/or succeeded, as well as other essentially
+     equivalent rights anywhere in the world.
+
+  k. You means the individual or entity exercising the Licensed Rights
+     under this Public License. Your has a corresponding meaning.
+
+
+Section 2 -- Scope.
+
+  a. License grant.
+
+       1. Subject to the terms and conditions of this Public License,
+          the Licensor hereby grants You a worldwide, royalty-free,
+          non-sublicensable, non-exclusive, irrevocable license to
+          exercise the Licensed Rights in the Licensed Material to:
+
+            a. reproduce and Share the Licensed Material, in whole or
+               in part; and
+
+            b. produce, reproduce, and Share Adapted Material.
+
+       2. Exceptions and Limitations. For the avoidance of doubt, where
+          Exceptions and Limitations apply to Your use, this Public
+          License does not apply, and You do not need to comply with
+          its terms and conditions.
+
+       3. Term. The term of this Public License is specified in Section
+          6(a).
+
+       4. Media and formats; technical modifications allowed. The
+          Licensor authorizes You to exercise the Licensed Rights in
+          all media and formats whether now known or hereafter created,
+          and to make technical modifications necessary to do so. The
+          Licensor waives and/or agrees not to assert any right or
+          authority to forbid You from making technical modifications
+          necessary to exercise the Licensed Rights, including
+          technical modifications necessary to circumvent Effective
+          Technological Measures. For purposes of this Public License,
+          simply making modifications authorized by this Section 2(a)
+          (4) never produces Adapted Material.
+
+       5. Downstream recipients.
+
+            a. Offer from the Licensor -- Licensed Material. Every
+               recipient of the Licensed Material automatically
+               receives an offer from the Licensor to exercise the
+               Licensed Rights under the terms and conditions of this
+               Public License.
+
+            b. No downstream restrictions. You may not offer or impose
+               any additional or different terms or conditions on, or
+               apply any Effective Technological Measures to, the
+               Licensed Material if doing so restricts exercise of the
+               Licensed Rights by any recipient of the Licensed
+               Material.
+
+       6. No endorsement. Nothing in this Public License constitutes or
+          may be construed as permission to assert or imply that You
+          are, or that Your use of the Licensed Material is, connected
+          with, or sponsored, endorsed, or granted official status by,
+          the Licensor or others designated to receive attribution as
+          provided in Section 3(a)(1)(A)(i).
+
+  b. Other rights.
+
+       1. Moral rights, such as the right of integrity, are not
+          licensed under this Public License, nor are publicity,
+          privacy, and/or other similar personality rights; however, to
+          the extent possible, the Licensor waives and/or agrees not to
+          assert any such rights held by the Licensor to the limited
+          extent necessary to allow You to exercise the Licensed
+          Rights, but not otherwise.
+
+       2. Patent and trademark rights are not licensed under this
+          Public License.
+
+       3. To the extent possible, the Licensor waives any right to
+          collect royalties from You for the exercise of the Licensed
+          Rights, whether directly or through a collecting society
+          under any voluntary or waivable statutory or compulsory
+          licensing scheme. In all other cases the Licensor expressly
+          reserves any right to collect such royalties.
+
+
+Section 3 -- License Conditions.
+
+Your exercise of the Licensed Rights is expressly made subject to the
+following conditions.
+
+  a. Attribution.
+
+       1. If You Share the Licensed Material (including in modified
+          form), You must:
+
+            a. retain the following if it is supplied by the Licensor
+               with the Licensed Material:
+
+                 i. identification of the creator(s) of the Licensed
+                    Material and any others designated to receive
+                    attribution, in any reasonable manner requested by
+                    the Licensor (including by pseudonym if
+                    designated);
+
+                ii. a copyright notice;
+
+               iii. a notice that refers to this Public License;
+
+                iv. a notice that refers to the disclaimer of
+                    warranties;
+
+                 v. a URI or hyperlink to the Licensed Material to the
+                    extent reasonably practicable;
+
+            b. indicate if You modified the Licensed Material and
+               retain an indication of any previous modifications; and
+
+            c. indicate the Licensed Material is licensed under this
+               Public License, and include the text of, or the URI or
+               hyperlink to, this Public License.
+
+       2. You may satisfy the conditions in Section 3(a)(1) in any
+          reasonable manner based on the medium, means, and context in
+          which You Share the Licensed Material. For example, it may be
+          reasonable to satisfy the conditions by providing a URI or
+          hyperlink to a resource that includes the required
+          information.
+
+       3. If requested by the Licensor, You must remove any of the
+          information required by Section 3(a)(1)(A) to the extent
+          reasonably practicable.
+
+       4. If You Share Adapted Material You produce, the Adapter's
+          License You apply must not prevent recipients of the Adapted
+          Material from complying with this Public License.
+
+
+Section 4 -- Sui Generis Database Rights.
+
+Where the Licensed Rights include Sui Generis Database Rights that
+apply to Your use of the Licensed Material:
+
+  a. for the avoidance of doubt, Section 2(a)(1) grants You the right
+     to extract, reuse, reproduce, and Share all or a substantial
+     portion of the contents of the database;
+
+  b. if You include all or a substantial portion of the database
+     contents in a database in which You have Sui Generis Database
+     Rights, then the database in which You have Sui Generis Database
+     Rights (but not its individual contents) is Adapted Material; and
+
+  c. You must comply with the conditions in Section 3(a) if You Share
+     all or a substantial portion of the contents of the database.
+
+For the avoidance of doubt, this Section 4 supplements and does not
+replace Your obligations under this Public License where the Licensed
+Rights include other Copyright and Similar Rights.
+
+
+Section 5 -- Disclaimer of Warranties and Limitation of Liability.
+
+  a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+     EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+     AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+     ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+     IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+     WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+     PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+     ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+     KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+     ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+  b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+     TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+     NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+     INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+     COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+     USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+     ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+     DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+     IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+
+  c. The disclaimer of warranties and limitation of liability provided
+     above shall be interpreted in a manner that, to the extent
+     possible, most closely approximates an absolute disclaimer and
+     waiver of all liability.
+
+
+Section 6 -- Term and Termination.
+
+  a. This Public License applies for the term of the Copyright and
+     Similar Rights licensed here. However, if You fail to comply with
+     this Public License, then Your rights under this Public License
+     terminate automatically.
+
+  b. Where Your right to use the Licensed Material has terminated under
+     Section 6(a), it reinstates:
+
+       1. automatically as of the date the violation is cured, provided
+          it is cured within 30 days of Your discovery of the
+          violation; or
+
+       2. upon express reinstatement by the Licensor.
+
+     For the avoidance of doubt, this Section 6(b) does not affect any
+     right the Licensor may have to seek remedies for Your violations
+     of this Public License.
+
+  c. For the avoidance of doubt, the Licensor may also offer the
+     Licensed Material under separate terms or conditions or stop
+     distributing the Licensed Material at any time; however, doing so
+     will not terminate this Public License.
+
+  d. Sections 1, 5, 6, 7, and 8 survive termination of this Public
+     License.
+
+
+Section 7 -- Other Terms and Conditions.
+
+  a. The Licensor shall not be bound by any additional or different
+     terms or conditions communicated by You unless expressly agreed.
+
+  b. Any arrangements, understandings, or agreements regarding the
+     Licensed Material not stated herein are separate from and
+     independent of the terms and conditions of this Public License.
+
+
+Section 8 -- Interpretation.
+
+  a. For the avoidance of doubt, this Public License does not, and
+     shall not be interpreted to, reduce, limit, restrict, or impose
+     conditions on any use of the Licensed Material that could lawfully
+     be made without permission under this Public License.
+
+  b. To the extent possible, if any provision of this Public License is
+     deemed unenforceable, it shall be automatically reformed to the
+     minimum extent necessary to make it enforceable. If the provision
+     cannot be reformed, it shall be severed from this Public License
+     without affecting the enforceability of the remaining terms and
+     conditions.
+
+  c. No term or condition of this Public License will be waived and no
+     failure to comply consented to unless expressly agreed to by the
+     Licensor.
+
+  d. Nothing in this Public License constitutes or may be interpreted
+     as a limitation upon, or waiver of, any privileges and immunities
+     that apply to the Licensor or You, including from the legal
+     processes of any jurisdiction or authority.
+
+
+=======================================================================
+
+Creative Commons is not a party to its public licenses.
+Notwithstanding, Creative Commons may elect to apply one of its public
+licenses to material it publishes and in those instances will be
+considered the “Licensor.” The text of the Creative Commons public
+licenses is dedicated to the public domain under the CC0 Public Domain
+Dedication. Except for the limited purpose of indicating that material
+is shared under a Creative Commons public license or as otherwise
+permitted by the Creative Commons policies published at
+creativecommons.org/policies, Creative Commons does not authorize the
+use of the trademark "Creative Commons" or any other trademark or logo
+of Creative Commons without its prior written consent including,
+without limitation, in connection with any unauthorized modifications
+to any of its public licenses or any other arrangements,
+understandings, or agreements concerning use of licensed material. For
+the avoidance of doubt, this paragraph does not form part of the public
+licenses.
+
+Creative Commons may be contacted at creativecommons.org.
+
+
+
+https://github.com/VirtualFlyBrain/DrosAdultHalfBRAINdomains/blob/116a2eef9988d3925b0f7dae9bc507c1d272b5f6/README.md
+
+Drosophila Adult Half Brain
+============================
+
+[![DOI](https://zenodo.org/badge/20236476.svg)](https://zenodo.org/badge/latestdoi/20236476)
+
+Domains from confocal serial section image data used for the study "A Systematic Nomenclature for the Insect Brain" Kei Ito, et al.
+
+This has a tricolor brain template (half-brain) displaying presynaptic (n-syb-GFP, green ), postsynaptic (GABA receptor targeted Rdl-HA receptor, blue) and cytoplasmic counter stains (Cytoplasmic DsRed, red).
+
+Original confocal serial section image data used for the study "A Systematic Nomenclature for the Insect Brain"
+
+A Systematic Nomenclature for the Insect Brain
+Kei Ito, Kazunori Shinomiya, Masayoshi Ito, J. Douglas Armstrong, George Boyan, Volker Hartenstein, Steffen Harzsch, Martin Heisenberg, Uwe Homberg, Arnim Jenett, Haig Keshishian, Linda L. Restifo, Wolfgang Rossler, Julie H. Simpson, Nicholas J. Strausfeld, Roland Strauss, and Leslie B. Vosshall; Insect Brain Name Working Group
+Neuron 81, 755-765 (2014)
+http://dx.doi.org/10.1016/j.neuron.2013.12.017
+
+This archive supplements the above study by providing essential raw image data. It contains the following files:
+
+1. tricoloranterior1024.tif_[red/green/blue].nrrd inside the template directory
+> This was derived from the original tiff format (not available here): 
+> InsectBrainNomenclature_tricolor_1024.zip (250 MB)
+> 1024 x 1024 pixels x 135 sections (ZIP-compressed archive of a folder containing 135 images)
+> 
+> Original TIFF image files of the serial sections of a Drosophila melanogaster brain that is tricolor-labeled with the combination of the following reporters:
+> - cytoplasmic DsRed (UAS-DsRed; Verkhusha et al., 2001; red channel), 
+> - presynaptic GFP (synaptic-vesicles-targeted UAS-n-syb-GFP; Estes et al., 2000; green channel), 
+> - postsynaptic Rdl-hemagglutinin (GABA-receptor-targeted UAS-Rdl-HA; Sanchez-Soriano et al., 2005; blue channel). 
+> They are expressed with the pan-neuronal elav-GAL4 expression driver (C155; Lin and Goodman, 1994).
+>
+> The image was acquired using a confocal laser-scanning microscope LSM510 (Zeiss) with a 40x water-immersion C-Apochromat objective (n.a. = 1.2). Each section was recorded with the resolution of 1024 x 1024 pixels and 1.41-um optical z-slice steps. Consequently, the xyz voxel size of the image stack is 0.32 um by 0.32 um by 1.41 um. 
+> 
+> Note that, because of the excess amount of ectopic protein expression, the presynaptic and postsynaptic labeling (especially the latter) is not completely specific, visualizing not only synaptic sites but also cell bodies and large fiber bundles.
+
+
+2. InsectBrainNomenclature_tricolor_512.zip (65 MB) - Lower resolution copy not used by VFB and hance not included
+> 512 x 512 pixels x 135 sections (ZIP-compressed archive of a folder containing 135 images)
+>
+> Down-sampled version of the above files, which should be used together with the following .am files.
+> The xyz voxel size of the image stack is 0.64 um by 0.64 um by 1.41 um. 
+
+3. InsectBrainNomenclature_neuropil.am (3.9 MB) avaiable under the combinedIndexFiles directory.
+> 512 x 512 pixels x 135 sections
+> 
+> Amira labelfield files of the synapse-rich neuropils defined in the Systematic Nomenclature. Voxel size as above.
+
+4. InsectBrainNomenclature_fiber_bundle.am (1.7 MB)
+> 512 x 512 pixels x 135 sections
+> 
+> Amira labelfield files of the landmark fiber bundles defined in the Systematic Nomenclature. Voxel size as above.
+>  
+> Note: One can open Amira labelfield files with ImageJ as well as Amira software (Mercury Inc.)
+
+5. readme.txt
+> original ref document included with files.
+
+6. refData / [neuropil/tract]_domain_data.tsv give the index numbers against FlyBase references for numbered domain files and combined index files.
+
+> Original Note: The files 2, 3 and 4 will be useful for spatially matching the defined volumes of synapse-rich neuropils and landmark fiber bundles with the images of other brain samples using three-dimensional registration software such as Computational Morphometry Toolkit (Jefferis et al., 2007) or Brain-Aligner (Peng et al., 2011). The green channel of the BrainName_tricolor_512 images (UAS-n-syb-GFP) resembles the labeling pattern of the anti-Bruchpilot nc82 antibody (Wagh et al., 2006) that is used widely for background labeling of brain samples. By comparing UAS-n-syb-GFP images and nc82 images, one can use the provided image files as a target template onto which your own image data would be morphed and registered, or alternatively, morph the provided image files to any target templates used for your own particular study. 
+
+References
+
+Estes, P.S., Ho, G.L., Narayanan, R., and Ramaswami, M. (2000). Synaptic localization and restricted diffusion of a Drosophila neuronal synaptobrevin-green fluorescent protein chimera in vivo. J. Neurogenet. 13, 233-255.
+
+Jefferis GS, Potter CJ, Chan AM, Marin EC, Rohlfing T, Maurer CR Jr, Luo L. (2007). Comprehensive maps of Drosophila higher olfactory centers: spatially segregated fruit and pheromone representation. Cell. 128, 1187-203.
+
+Lin, D.M., and Goodman, C.S. (1994). Ectopic and increased expression of Fasciclin II alters motoneuron growth cone guidance. Neuron 13, 507-523.
+
+Peng, H., Chung, P., Long, F., Qu, L., Jenett, A., Seeds, A.M., Myers, E.W., and Simpson, J.H. (2011). BrainAligner: 3D registration atlases of Drosophila brains. Nat. Methods 8, 493-500.
+
+Sanchez-Soriano, N., Bottenberg, W., Fiala, A., Haessler, U., Kerassoviti, A., Knust, E., L?hr, R., and Prokop, A. (2005). Are dendrites in Drosophila homologous to vertebrate dendrites? Dev. Biol. 288, 126-138.
+
+Verkhusha, V.V., Otsuna, H., Awasaki, T., Oda, H., Tsukita, S., and Ito, K. (2001). An enhanced mutant of red fluorescent protein DsRed for double labeling and developmental timer of neural fiber bundle formation. J. Biol. Chem. 276, 29621-29624.
+
+Wagh, D.A., Rasse, T.M., Asan, E., Hofbauer, A., Schwenkert, I., Durrbeck, H., Buchner, S., Dabauvalle, M.C., Schmidt, M., Qin, G., et al. (2006). Bruchpilot, a protein with homology to ELKS/CAST, is required for structural integrity and function of synaptic active zones in Drosophila. Neuron 49, 833-844.
+
+
+
+https://github.com/VirtualFlyBrain/DrosAdultHalfBRAINdomains/blob/116a2eef9988d3925b0f7dae9bc507c1d272b5f6/readme.txt
+
+Original confocal serial section image data used for the study "A Systematic Nomenclature for the Insect Brain"
+
+A Systematic Nomenclature for the Insect Brain
+Kei Ito, Kazunori Shinomiya, Masayoshi Ito, J. Douglas Armstrong, George Boyan, Volker Hartenstein, Steffen Harzsch, Martin Heisenberg, Uwe Homberg, Arnim Jenett, Haig Keshishian, Linda L. Restifo, Wolfgang Rossler, Julie H. Simpson, Nicholas J. Strausfeld, Roland Strauss, and Leslie B. Vosshall; Insect Brain Name Working Group
+Neuron 81, 755-765 (2014)
+http://dx.doi.org/10.1016/j.neuron.2013.12.017
+
+This archive supplements the above study by providing essential raw image data. It contains the following five files:
+
+1. InsectBrainNomenclature_tricolor_1024.zip (250 MB)
+1024 x 1024 pixels x 135 sections (ZIP-compressed archive of a folder containing 135 images)
+
+Original TIFF image files of the serial sections of a Drosophila melanogaster brain that is tricolor-labeled with the combination of the following reporters:
+- cytoplasmic DsRed (UAS-DsRed; Verkhusha et al., 2001; red channel), 
+- presynaptic GFP (synaptic-vesicles-targeted UAS-n-syb-GFP; Estes et al., 2000; green channel), 
+- postsynaptic Rdl-hemagglutinin (GABA-receptor-targeted UAS-Rdl-HA; Sanchez-Soriano et al., 2005; blue channel). 
+They are expressed with the pan-neuronal elav-GAL4 expression driver (C155; Lin and Goodman, 1994).
+
+The image was acquired using a confocal laser-scanning microscope LSM510 (Zeiss) with a 40x water-immersion C-Apochromat objective (n.a. = 1.2). Each section was recorded with the resolution of 1024 x 1024 pixels and 1.41-um optical z-slice steps. Consequently, the xyz voxel size of the image stack is 0.32 um by 0.32 um by 1.41 um. 
+
+Note that, because of the excess amount of ectopic protein expression, the presynaptic and postsynaptic labeling (especially the latter) is not completely specific, visualizing not only synaptic sites but also cell bodies and large fiber bundles.
+
+2. InsectBrainNomenclature_tricolor_512.zip (65 MB) 
+512 x 512 pixels x 135 sections (ZIP-compressed archive of a folder containing 135 images)
+
+Down-sampled version of the above files, which should be used together with the following .am files.
+The xyz voxel size of the image stack is 0.64 um by 0.64 um by 1.41 um. 
+
+3. InsectBrainNomenclature_neuropil.am (3.9 MB)
+512 x 512 pixels x 135 sections
+
+Amira labelfield files of the synapse-rich neuropils defined in the Systematic Nomenclature. Voxel size as above.
+
+4. InsectBrainNomenclature_fiber_bundle.am (1.7 MB)
+512 x 512 pixels x 135 sections
+
+Amira labelfield files of the landmark fiber bundles defined in the Systematic Nomenclature. Voxel size as above.
+
+Note: One can open Amira labelfield files with ImageJ as well as Amira software (Mercury Inc.)
+
+5. readme.txt
+This document.
+
+The files 2, 3 and 4 will be useful for spatially matching the defined volumes of synapse-rich neuropils and landmark fiber bundles with the images of other brain samples using three-dimensional registration software such as Computational Morphometry Toolkit (Jefferis et al., 2007) or Brain-Aligner (Peng et al., 2011). The green channel of the BrainName_tricolor_512 images (UAS-n-syb-GFP) resembles the labeling pattern of the anti-Bruchpilot nc82 antibody (Wagh et al., 2006) that is used widely for background labeling of brain samples. By comparing UAS-n-syb-GFP images and nc82 images, one can use the provided image files as a target template onto which your own image data would be morphed and registered, or alternatively, morph the provided image files to any target templates used for your own particular study. 
+
+References
+
+Estes, P.S., Ho, G.L., Narayanan, R., and Ramaswami, M. (2000). Synaptic localization and restricted diffusion of a Drosophila neuronal synaptobrevin-green fluorescent protein chimera in vivo. J. Neurogenet. 13, 233-255.
+
+Jefferis GS, Potter CJ, Chan AM, Marin EC, Rohlfing T, Maurer CR Jr, Luo L. (2007). Comprehensive maps of Drosophila higher olfactory centers: spatially segregated fruit and pheromone representation. Cell. 128, 1187-203.
+
+Lin, D.M., and Goodman, C.S. (1994). Ectopic and increased expression of Fasciclin II alters motoneuron growth cone guidance. Neuron 13, 507-523.
+
+Peng, H., Chung, P., Long, F., Qu, L., Jenett, A., Seeds, A.M., Myers, E.W., and Simpson, J.H. (2011). BrainAligner: 3D registration atlases of Drosophila brains. Nat. Methods 8, 493-500.
+
+Sanchez-Soriano, N., Bottenberg, W., Fiala, A., Haessler, U., Kerassoviti, A., Knust, E., L?hr, R., and Prokop, A. (2005). Are dendrites in Drosophila homologous to vertebrate dendrites? Dev. Biol. 288, 126-138.
+
+Verkhusha, V.V., Otsuna, H., Awasaki, T., Oda, H., Tsukita, S., and Ito, K. (2001). An enhanced mutant of red fluorescent protein DsRed for double labeling and developmental timer of neural fiber bundle formation. J. Biol. Chem. 276, 29621-29624.
+
+Wagh, D.A., Rasse, T.M., Asan, E., Hofbauer, A., Schwenkert, I., Durrbeck, H., Buchner, S., Dabauvalle, M.C., Schmidt, M., Qin, G., et al. (2006). Bruchpilot, a protein with homology to ELKS/CAST, is required for structural integrity and function of synaptic active zones in Drosophila. Neuron 49, 833-844.
+```
+
+## Wood2018 · Larval fly CNS
+
+```text
+# Wood2018 larval CNS · Attribution and changes
+
+**Virtual Fly Brain Consortium.** *Drosophila third-instar larval CNS template and painted domains*. [Concept DOI 10.5281/zenodo.21922796](https://doi.org/10.5281/zenodo.21922796) · [VFB_00049000](https://virtualflybrain.org/reports/VFB_00049000) · [Version 1.0.3](https://github.com/VirtualFlyBrain/DrosLarvalDomains/releases/tag/v1.0.3) · [Reviewed revision](https://github.com/VirtualFlyBrain/DrosLarvalDomains/tree/8e6ee01e7ca4a71276db35b66d38a8a5d04f7391).
+
+The consortium requests credit to the repository as a whole and citation of the archive. Its [dataset declaration](evidence/dataset.json) reports no separate publication describing this template. “Wood2018” is the publisher's reference name.
+
+## Original source
+
+The larval images and domain data are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Retain the original [LICENSE](source/LICENSE), [licensing notes](source/LICENSE-NOTES.md), [repository README](source/README.md) and [release statement](evidence/release.json). The licensing notes explicitly cover the painted masks and individual domains, index table and compartment analyses. The declaration names the third-instar CNS and its distribution. No Janelia JRC2018 data are included.
+
+The notes preserve an older ShareAlike sentence below the BY heading. Their final dated paragraph explains the August 2026 move from CC BY-SA 4.0 to CC BY 4.0. [Release v1.0.3](https://github.com/VirtualFlyBrain/DrosLarvalDomains/releases/tag/v1.0.3) explicitly describes a license change only. Its terms agree with both the current legal text and the dataset declaration. The current revision changed only the README relative to that release. No original grant is modified here.
+
+[Source manifest](sources.json) identifies every selected file, the original path, release comparison, digest, retrieval date and local encoding. The NRRD masks and corresponding OBJ meshes are byte-exact after removing the additional XZ wrapper. Tables and notes retain their original bytes. The metadata extracts preserve the grant, description and release wording, omitting account and creator directories.
+
+## Brainweave adaptations
+
+29 December 2026 UTC. Brainweave selected seven masks, extracted a lossless bounding box, packed one bit per field, compared material within the masks and computed file counts. The displayed palette and discrepancy highlights are stylized. No missing positions were filled and no common registration with another specimen was supplied.
+
+The derived local crops, lookup summaries and larval comparison graphics are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Retain the original credits, license notices and descriptions of changes. Apply the same or a compatible ShareAlike license to further adaptations of these derivatives. No endorsement is implied and no warranty is given.
+
+The separate [KhanLab ZarrNii example](https://github.com/khanlab/zarrnii/tree/9b3c51e426245ba6e8204e4e01068686410fe0b8/tests/data) is referenced only for technical metadata checks. Its image rights remain unverified. This grant does not cover that image or any unrelated project holdings.
+
+
+https://github.com/VirtualFlyBrain/DrosLarvalDomains/releases/tag/v1.0.3
+
+Licence change only. No change to the data files.
+
+The licence moves from CC BY-SA 4.0 to **CC BY 4.0**, matching the licence named in Virtual Fly Brain's own publication (Court et al. 2023, *Front. Physiol.* 14:1076533, https://doi.org/10.3389/fphys.2023.1076533) and allowing deposition in the EMBL-EBI archives, which accept CC0 or CC BY 4.0 but not ShareAlike.
+
+This widens permissions; it does not narrow them. Third-party carve-outs in `LICENSE-NOTES.md` are unchanged — Janelia's JRC2018 material remains under its own CC BY-NC-SA 4.0 terms.
+
+The concept DOI `10.5281/zenodo.21922796` resolves to this version.
+
+# Licensing notes
+
+This repository holds image data, not software, and until August 2026 it carried no
+licence at all — which meant, strictly, that no reuse was permitted. The `LICENSE`
+file at the root now states the terms.
+
+## CC BY 4.0
+
+The contents are released under the Creative Commons Attribution-ShareAlike 4.0
+International licence, matching the terms Virtual Fly Brain publishes for its own
+template and domain data.
+
+This covers:
+
+- `template/` — the L3 CNS neuroglian (BP-104) template, its brain and VNC
+  sub-volumes, the LPS-oriented volume and the surface mesh
+- `combinedIndexFiles/`, `individualDomainFiles/` — the painted domain index
+  volumes and per-domain files
+- `refData/` — `IndexKey.tsv` and the loader notebooks
+- `CompartmentOverlap/` — the neuron-by-compartment overlap matrix
+
+## Attribution
+
+The template is served on Virtual Fly Brain as "L3 CNS template - Wood2018"
+(`VFB_00049000`): <https://virtualflybrain.org/reports/VFB_00049000>
+
+Until a citable publication exists, please cite this repository's archived release
+DOI and credit the Virtual Fly Brain Consortium.
+
+## Contributors
+
+Domain painting, index definitions and the compartment-overlap analysis in this
+repository are the work of several people; see the commit history. Anyone reusing
+this material should credit the repository as a whole rather than any single author.
+
+In August 2026 the licence was changed again, from CC BY-SA 4.0 to **CC BY 4.0**, to match the licence named in Virtual Fly Brain's own publication (Court et al. 2023, *Front. Physiol.* 14:1076533) and to allow deposition in EMBL-EBI archives, which accept CC0 or CC BY 4.0 but not ShareAlike. This widens permissions; it does not narrow them.
+
+
+Attribution 4.0 International
+
+=======================================================================
+
+Creative Commons Corporation ("Creative Commons") is not a law firm and
+does not provide legal services or legal advice. Distribution of
+Creative Commons public licenses does not create a lawyer-client or
+other relationship. Creative Commons makes its licenses and related
+information available on an "as-is" basis. Creative Commons gives no
+warranties regarding its licenses, any material licensed under their
+terms and conditions, or any related information. Creative Commons
+disclaims all liability for damages resulting from their use to the
+fullest extent possible.
+
+Using Creative Commons Public Licenses
+
+Creative Commons public licenses provide a standard set of terms and
+conditions that creators and other rights holders may use to share
+original works of authorship and other material subject to copyright
+and certain other rights specified in the public license below. The
+following considerations are for informational purposes only, are not
+exhaustive, and do not form part of our licenses.
+
+     Considerations for licensors: Our public licenses are
+     intended for use by those authorized to give the public
+     permission to use material in ways otherwise restricted by
+     copyright and certain other rights. Our licenses are
+     irrevocable. Licensors should read and understand the terms
+     and conditions of the license they choose before applying it.
+     Licensors should also secure all rights necessary before
+     applying our licenses so that the public can reuse the
+     material as expected. Licensors should clearly mark any
+     material not subject to the license. This includes other CC-
+     licensed material, or material used under an exception or
+     limitation to copyright. More considerations for licensors:
+     wiki.creativecommons.org/Considerations_for_licensors
+
+     Considerations for the public: By using one of our public
+     licenses, a licensor grants the public permission to use the
+     licensed material under specified terms and conditions. If
+     the licensor's permission is not necessary for any reason--for
+     example, because of any applicable exception or limitation to
+     copyright--then that use is not regulated by the license. Our
+     licenses grant only permissions under copyright and certain
+     other rights that a licensor has authority to grant. Use of
+     the licensed material may still be restricted for other
+     reasons, including because others have copyright or other
+     rights in the material. A licensor may make special requests,
+     such as asking that all changes be marked or described.
+     Although not required by our licenses, you are encouraged to
+     respect those requests where reasonable. More considerations
+     for the public:
+     wiki.creativecommons.org/Considerations_for_licensees
+
+=======================================================================
+
+Creative Commons Attribution 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree
+to be bound by the terms and conditions of this Creative Commons
+Attribution 4.0 International Public License ("Public License"). To the
+extent this Public License may be interpreted as a contract, You are
+granted the Licensed Rights in consideration of Your acceptance of
+these terms and conditions, and the Licensor grants You such rights in
+consideration of benefits the Licensor receives from making the
+Licensed Material available under these terms and conditions.
+
+
+Section 1 -- Definitions.
+
+  a. Adapted Material means material subject to Copyright and Similar
+     Rights that is derived from or based upon the Licensed Material
+     and in which the Licensed Material is translated, altered,
+     arranged, transformed, or otherwise modified in a manner requiring
+     permission under the Copyright and Similar Rights held by the
+     Licensor. For purposes of this Public License, where the Licensed
+     Material is a musical work, performance, or sound recording,
+     Adapted Material is always produced where the Licensed Material is
+     synched in timed relation with a moving image.
+
+  b. Adapter's License means the license You apply to Your Copyright
+     and Similar Rights in Your contributions to Adapted Material in
+     accordance with the terms and conditions of this Public License.
+
+  c. Copyright and Similar Rights means copyright and/or similar rights
+     closely related to copyright including, without limitation,
+     performance, broadcast, sound recording, and Sui Generis Database
+     Rights, without regard to how the rights are labeled or
+     categorized. For purposes of this Public License, the rights
+     specified in Section 2(b)(1)-(2) are not Copyright and Similar
+     Rights.
+
+  d. Effective Technological Measures means those measures that, in the
+     absence of proper authority, may not be circumvented under laws
+     fulfilling obligations under Article 11 of the WIPO Copyright
+     Treaty adopted on December 20, 1996, and/or similar international
+     agreements.
+
+  e. Exceptions and Limitations means fair use, fair dealing, and/or
+     any other exception or limitation to Copyright and Similar Rights
+     that applies to Your use of the Licensed Material.
+
+  f. Licensed Material means the artistic or literary work, database,
+     or other material to which the Licensor applied this Public
+     License.
+
+  g. Licensed Rights means the rights granted to You subject to the
+     terms and conditions of this Public License, which are limited to
+     all Copyright and Similar Rights that apply to Your use of the
+     Licensed Material and that the Licensor has authority to license.
+
+  h. Licensor means the individual(s) or entity(ies) granting rights
+     under this Public License.
+
+  i. Share means to provide material to the public by any means or
+     process that requires permission under the Licensed Rights, such
+     as reproduction, public display, public performance, distribution,
+     dissemination, communication, or importation, and to make material
+     available to the public including in ways that members of the
+     public may access the material from a place and at a time
+     individually chosen by them.
+
+  j. Sui Generis Database Rights means rights other than copyright
+     resulting from Directive 96/9/EC of the European Parliament and of
+     the Council of 11 March 1996 on the legal protection of databases,
+     as amended and/or succeeded, as well as other essentially
+     equivalent rights anywhere in the world.
+
+  k. You means the individual or entity exercising the Licensed Rights
+     under this Public License. Your has a corresponding meaning.
+
+
+Section 2 -- Scope.
+
+  a. License grant.
+
+       1. Subject to the terms and conditions of this Public License,
+          the Licensor hereby grants You a worldwide, royalty-free,
+          non-sublicensable, non-exclusive, irrevocable license to
+          exercise the Licensed Rights in the Licensed Material to:
+
+            a. reproduce and Share the Licensed Material, in whole or
+               in part; and
+
+            b. produce, reproduce, and Share Adapted Material.
+
+       2. Exceptions and Limitations. For the avoidance of doubt, where
+          Exceptions and Limitations apply to Your use, this Public
+          License does not apply, and You do not need to comply with
+          its terms and conditions.
+
+       3. Term. The term of this Public License is specified in Section
+          6(a).
+
+       4. Media and formats; technical modifications allowed. The
+          Licensor authorizes You to exercise the Licensed Rights in
+          all media and formats whether now known or hereafter created,
+          and to make technical modifications necessary to do so. The
+          Licensor waives and/or agrees not to assert any right or
+          authority to forbid You from making technical modifications
+          necessary to exercise the Licensed Rights, including
+          technical modifications necessary to circumvent Effective
+          Technological Measures. For purposes of this Public License,
+          simply making modifications authorized by this Section 2(a)
+          (4) never produces Adapted Material.
+
+       5. Downstream recipients.
+
+            a. Offer from the Licensor -- Licensed Material. Every
+               recipient of the Licensed Material automatically
+               receives an offer from the Licensor to exercise the
+               Licensed Rights under the terms and conditions of this
+               Public License.
+
+            b. No downstream restrictions. You may not offer or impose
+               any additional or different terms or conditions on, or
+               apply any Effective Technological Measures to, the
+               Licensed Material if doing so restricts exercise of the
+               Licensed Rights by any recipient of the Licensed
+               Material.
+
+       6. No endorsement. Nothing in this Public License constitutes or
+          may be construed as permission to assert or imply that You
+          are, or that Your use of the Licensed Material is, connected
+          with, or sponsored, endorsed, or granted official status by,
+          the Licensor or others designated to receive attribution as
+          provided in Section 3(a)(1)(A)(i).
+
+  b. Other rights.
+
+       1. Moral rights, such as the right of integrity, are not
+          licensed under this Public License, nor are publicity,
+          privacy, and/or other similar personality rights; however, to
+          the extent possible, the Licensor waives and/or agrees not to
+          assert any such rights held by the Licensor to the limited
+          extent necessary to allow You to exercise the Licensed
+          Rights, but not otherwise.
+
+       2. Patent and trademark rights are not licensed under this
+          Public License.
+
+       3. To the extent possible, the Licensor waives any right to
+          collect royalties from You for the exercise of the Licensed
+          Rights, whether directly or through a collecting society
+          under any voluntary or waivable statutory or compulsory
+          licensing scheme. In all other cases the Licensor expressly
+          reserves any right to collect such royalties.
+
+
+Section 3 -- License Conditions.
+
+Your exercise of the Licensed Rights is expressly made subject to the
+following conditions.
+
+  a. Attribution.
+
+       1. If You Share the Licensed Material (including in modified
+          form), You must:
+
+            a. retain the following if it is supplied by the Licensor
+               with the Licensed Material:
+
+                 i. identification of the creator(s) of the Licensed
+                    Material and any others designated to receive
+                    attribution, in any reasonable manner requested by
+                    the Licensor (including by pseudonym if
+                    designated);
+
+                ii. a copyright notice;
+
+               iii. a notice that refers to this Public License;
+
+                iv. a notice that refers to the disclaimer of
+                    warranties;
+
+                 v. a URI or hyperlink to the Licensed Material to the
+                    extent reasonably practicable;
+
+            b. indicate if You modified the Licensed Material and
+               retain an indication of any previous modifications; and
+
+            c. indicate the Licensed Material is licensed under this
+               Public License, and include the text of, or the URI or
+               hyperlink to, this Public License.
+
+       2. You may satisfy the conditions in Section 3(a)(1) in any
+          reasonable manner based on the medium, means, and context in
+          which You Share the Licensed Material. For example, it may be
+          reasonable to satisfy the conditions by providing a URI or
+          hyperlink to a resource that includes the required
+          information.
+
+       3. If requested by the Licensor, You must remove any of the
+          information required by Section 3(a)(1)(A) to the extent
+          reasonably practicable.
+
+       4. If You Share Adapted Material You produce, the Adapter's
+          License You apply must not prevent recipients of the Adapted
+          Material from complying with this Public License.
+
+
+Section 4 -- Sui Generis Database Rights.
+
+Where the Licensed Rights include Sui Generis Database Rights that
+apply to Your use of the Licensed Material:
+
+  a. for the avoidance of doubt, Section 2(a)(1) grants You the right
+     to extract, reuse, reproduce, and Share all or a substantial
+     portion of the contents of the database;
+
+  b. if You include all or a substantial portion of the database
+     contents in a database in which You have Sui Generis Database
+     Rights, then the database in which You have Sui Generis Database
+     Rights (but not its individual contents) is Adapted Material; and
+
+  c. You must comply with the conditions in Section 3(a) if You Share
+     all or a substantial portion of the contents of the database.
+
+For the avoidance of doubt, this Section 4 supplements and does not
+replace Your obligations under this Public License where the Licensed
+Rights include other Copyright and Similar Rights.
+
+
+Section 5 -- Disclaimer of Warranties and Limitation of Liability.
+
+  a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+     EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+     AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+     ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+     IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+     WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+     PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+     ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+     KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+     ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+  b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+     TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+     NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+     INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+     COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+     USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+     ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+     DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+     IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+
+  c. The disclaimer of warranties and limitation of liability provided
+     above shall be interpreted in a manner that, to the extent
+     possible, most closely approximates an absolute disclaimer and
+     waiver of all liability.
+
+
+Section 6 -- Term and Termination.
+
+  a. This Public License applies for the term of the Copyright and
+     Similar Rights licensed here. However, if You fail to comply with
+     this Public License, then Your rights under this Public License
+     terminate automatically.
+
+  b. Where Your right to use the Licensed Material has terminated under
+     Section 6(a), it reinstates:
+
+       1. automatically as of the date the violation is cured, provided
+          it is cured within 30 days of Your discovery of the
+          violation; or
+
+       2. upon express reinstatement by the Licensor.
+
+     For the avoidance of doubt, this Section 6(b) does not affect any
+     right the Licensor may have to seek remedies for Your violations
+     of this Public License.
+
+  c. For the avoidance of doubt, the Licensor may also offer the
+     Licensed Material under separate terms or conditions or stop
+     distributing the Licensed Material at any time; however, doing so
+     will not terminate this Public License.
+
+  d. Sections 1, 5, 6, 7, and 8 survive termination of this Public
+     License.
+
+
+Section 7 -- Other Terms and Conditions.
+
+  a. The Licensor shall not be bound by any additional or different
+     terms or conditions communicated by You unless expressly agreed.
+
+  b. Any arrangements, understandings, or agreements regarding the
+     Licensed Material not stated herein are separate from and
+     independent of the terms and conditions of this Public License.
+
+
+Section 8 -- Interpretation.
+
+  a. For the avoidance of doubt, this Public License does not, and
+     shall not be interpreted to, reduce, limit, restrict, or impose
+     conditions on any use of the Licensed Material that could lawfully
+     be made without permission under this Public License.
+
+  b. To the extent possible, if any provision of this Public License is
+     deemed unenforceable, it shall be automatically reformed to the
+     minimum extent necessary to make it enforceable. If the provision
+     cannot be reformed, it shall be severed from this Public License
+     without affecting the enforceability of the remaining terms and
+     conditions.
+
+  c. No term or condition of this Public License will be waived and no
+     failure to comply consented to unless expressly agreed to by the
+     Licensor.
+
+  d. Nothing in this Public License constitutes or may be interpreted
+     as a limitation upon, or waiver of, any privileges and immunities
+     that apply to the Licensor or You, including from the legal
+     processes of any jurisdiction or authority.
+
+
+=======================================================================
+
+Creative Commons is not a party to its public licenses.
+Notwithstanding, Creative Commons may elect to apply one of its public
+licenses to material it publishes and in those instances will be
+considered the “Licensor.” The text of the Creative Commons public
+licenses is dedicated to the public domain under the CC0 Public Domain
+Dedication. Except for the limited purpose of indicating that material
+is shared under a Creative Commons public license or as otherwise
+permitted by the Creative Commons policies published at
+creativecommons.org/policies, Creative Commons does not authorize the
+use of the trademark "Creative Commons" or any other trademark or logo
+of Creative Commons without its prior written consent including,
+without limitation, in connection with any unauthorized modifications
+to any of its public licenses or any other arrangements,
+understandings, or agreements concerning use of licensed material. For
+the avoidance of doubt, this paragraph does not form part of the public
+licenses.
+
+Creative Commons may be contacted at creativecommons.org.
+
+
+
+# DrosLarvalDomains
+
+[![DOI](https://zenodo.org/badge/25888333.svg)](https://zenodo.org/badge/latestdoi/25888333)
+
+Here the domains for the Drosophila Larval Brain Template are stored along with the template itself and some meta data.
+```
+
 ## Gene Ontology · curated terms and historical annotations
 
 ```text
