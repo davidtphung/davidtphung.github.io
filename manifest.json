@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1539074,
-    "sha256": "2d59458062df83f4b4e56fecb8e8cfabb46b37de23b4e697332e686e1a675951"
+    "bytes": 1542499,
+    "sha256": "ad41a0f2e6a59572c2f4503272b8192a358546f6a5caa1f13e21c748e77f1dce"
   },
   "assets": {
     "cosmos-swc-508378649": {
