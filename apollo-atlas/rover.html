@@ -1,8 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-BiaM23P3.js"></script>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-CUtNmi2f.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-BZu4aGl4.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-expedition-DV5DnMWw.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-shader-BTy5f3F7.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-CcVrf9U3.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-expedition-D6H8U1n2.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-DqAXSoTE.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-BqSd7uwv.js">
   <link rel="modulepreload" crossorigin href="./assets/leo-context-DKXKZuLO.js">
   <link rel="modulepreload" crossorigin href="./assets/history-images-DxLQmZaz.js">
@@ -10,17 +10,17 @@
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Dc0k9Jkr.js">
   <link rel="modulepreload" crossorigin href="./assets/data-CdeGFrXx.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-terrain-Bd-mlJbg.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-COOuUYd8.js">
-  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-icryvkCl.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-foil-CWtBndi4.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-BgZXVnx0.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-CHORtgQo.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-Bi19FFSb.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-foil-CjN5uGwN.js">
   <link rel="modulepreload" crossorigin href="./assets/world-replay-BZLi7mDH.js">
   <link rel="modulepreload" crossorigin href="./assets/world-hardware-data-ClLzhLdi.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-hardware-B-fXsRmx.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracking-DkI9IWnU.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-hardware-CIVJUIqr.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracking-Del2gMR_.js">
   <link rel="stylesheet" crossorigin href="./assets/history-VOSnevhD.css">
-  <link rel="stylesheet" crossorigin href="./assets/world-hardware-Cxjm3eRr.css">
-  <link rel="stylesheet" crossorigin href="./assets/rover-D3hWCszg.css">
+  <link rel="stylesheet" crossorigin href="./assets/world-hardware-BS_rkuhW.css">
+  <link rel="stylesheet" crossorigin href="./assets/rover-044vKimh.css">
 </head>
 <body class="drive">
 <nav aria-label="Lunar drive">
@@ -41,6 +41,12 @@
       <button type="button" data-jump="#radioShelf">Radio</button>
       <button type="button" data-jump="#instructions">Guide</button>
     </div>
+    <div id="practiceCameras" role="group" aria-label="Driving camera" class="mgModes">
+      <button type="button" data-cam-mode="chase">Chase</button>
+      <button type="button" data-cam-mode="seat">Cockpit</button>
+      <button type="button" data-cam-mode="cinema">Track</button>
+      <button type="button" data-cam-mode="wheel">Wheel</button>
+    </div>
     <div id="radioShelf">
      <h2>Mission audio</h2>
      <div class="selectCall"><select id="radioChoice" aria-label="Recording" disabled></select><button type="button" id="playCall" aria-pressed="false" disabled>Play</button></div>
@@ -51,13 +57,13 @@
      <small>DERIVED · Edited NASA audio with approximate captions. Plays independently of practice.</small>
     </div>
     <h2 id="instructions">Field guide</h2>
-    <p>Follow the gold marker through three gates. Slide across the steering arrows for fine turns. Drag the view to look around. Double-tap the terrain to recenter. Use Track for a low moving shot. Ride starts a guided run from the lander. Steer, brake or accelerate to take over at any time.</p>
-    <dl><dt>Ride or pause</dt><dd>P</dd><dt>Surface or voxel</dt><dd>B</dd><dt>Drive</dt><dd>Arrows or WASD</dd><dt>Brake</dt><dd>Space</dd><dt>Cockpit or chase</dt><dd>C</dd><dt>Tracking camera</dt><dd>V</dd><dt>Rover sound</dt><dd>M</dd><dt>Mission audio</dt><dd>J</dd><dt>Instruments</dt><dd>H</dd><dt>Restart</dt><dd>R</dd></dl>
+    <p>Follow the gold marker through three gates. Slide across the steering arrows for fine turns. Drag the view to look around. Double-tap the terrain to recenter. Use Track for a moving shot or Wheel to inspect the right rear tire and its tracks. Ride starts a guided run from the lander. Steer, brake or accelerate to take over at any time.</p>
+    <dl><dt>Ride or pause</dt><dd>P</dd><dt>Surface or voxel</dt><dd>B</dd><dt>Drive</dt><dd>Arrows or WASD</dd><dt>Brake</dt><dd>Space</dd><dt>Cockpit or chase</dt><dd>C</dd><dt>Tracking camera</dt><dd>V</dd><dt>Wheel camera</dt><dd>X</dd><dt>Rover sound</dt><dd>M</dd><dt>Mission audio</dt><dd>J</dd><dt>Instruments</dt><dd>H</dd><dt>Restart</dt><dd>R</dd></dl>
     <p><a id="driveReplay"></a></p><p><a id="driveWalk">Explore on foot</a></p>
     <a id="pan">See site panoramas ↗</a>
     <p>Standard gamepad · Left stick to steer, triggers to drive or reverse, south button to brake, north button to change the view.</p>
     <p><b>INFERRED</b> · Practice gates, tire imprints, cabin views, fine relief and transfers are simulated. Only Apollo 15–17 carried rovers. Equipment from several EVAs appears together.</p>
-    <p><b>DERIVED</b> · Elevation follows the survey grid. Sky positions use mid-EVA 1. The course display uses estimated local coordinates. Open Moon GPS for historical routes.</p>
+    <p><b>DERIVED</b> · Elevation follows the survey grid. Sky positions follow the selected lighting time. Select Sun &amp; shadows to compare lighting across the stay. The course uses estimated local coordinates. Open Moon GPS for historical routes.</p>
     <p id="gear"></p>
    </section>
   </details>
