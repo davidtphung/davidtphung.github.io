@@ -8,7 +8,13 @@
 // until the new HTTPS origin serves its own GPS page with no redirects.
 ;(() => {
   if (location.hostname !== 'sere.davidtphung.com' || location.pathname !== '/apollo-atlas/gps.html' ||
-      self !== top || !navigator.onLine || !window.AbortController) return
+      self !== top) return
+  // Older GoDaddy forwards can still send a browser to the HTTP address.
+  if (location.protocol === 'http:') {
+    location.replace('https://sere.davidtphung.com/apollo-atlas/gps.html' + location.search + location.hash)
+    return
+  }
+  if (!navigator.onLine || !window.AbortController) return
   const moon = 'https://moon.davidtphung.com/'
   const destination = moon + location.search + location.hash
   const key = 'moon-gps-handoff'
