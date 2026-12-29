@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1527114,
-    "sha256": "2672781c084a8ff16fa34b6050735cfbe254ca1b6636fd65f96028a88f4c5ffc"
+    "bytes": 1539074,
+    "sha256": "2d59458062df83f4b4e56fecb8e8cfabb46b37de23b4e697332e686e1a675951"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4621,6 +4621,17 @@
           "path": "window-trials-0.bad2d1561cc1790f41e3.bin",
           "length": 32178,
           "sha256": "bad2d1561cc1790f41e3d9f1510fd76063bececca43ac91b3002c1cdc58656bf"
+        }
+      ]
+    },
+    "five-signals": {
+      "bytes": 127511,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "five-signals-0.6a55c5e319a2c6d871f1.bin",
+          "length": 127511,
+          "sha256": "6a55c5e319a2c6d871f15a1f34f984fed1c12afd406e6b0287a5073df2c6ae04"
         }
       ]
     },

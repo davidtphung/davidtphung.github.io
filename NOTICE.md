@@ -1497,6 +1497,12 @@ SOFTWARE.
 NLT143 RESEARCH · R12. Five generated files. No person, recording or pretrained weights. CPU tests of Universal Brain 0.1.1 and NeuroAI 0.5.0. Group fMRI template credits and license notices are included under Spatial identity.
 ```
 
+## Five signals · Universal Brain Model
+
+```text
+NLT143 RESEARCH · 29 December 2026. Reanalysis of published NeuralBench means (Meta, MIT) and a four-second excerpt from the existing listening study (Bellier et al., CC BY 4.0, human, one listener). The guide includes versions, transformations, terms and attribution. No audio or model weights.
+```
+
 ## Timing study · displayed event extracts
 
 ```text
