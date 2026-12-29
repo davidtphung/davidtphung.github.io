@@ -35,6 +35,7 @@
   const url=new URL('https://www.youtube-nocookie.com/embed/'+id)
   url.searchParams.set('playsinline','1')
   url.searchParams.set('autoplay','1')
+  url.searchParams.set('start','0')
   if(playlist.length)url.searchParams.set('playlist',playlist.join(','))
   iframe.src=url.href
   const close=document.createElement('button')
@@ -84,7 +85,7 @@
  function addVideos(container){
   const details=document.createElement('details')
   details.style.cssText='margin:12px 0;font:14px/1.5 system-ui;color:#d7eaff'
-  details.innerHTML='<summary style="cursor:pointer;min-height:40px;padding:9px 0">Space playlist · YouTube</summary><div></div><small>Online playback via YouTube. Availability varies.</small>'
+  details.innerHTML='<summary style="cursor:pointer;min-height:44px;padding:12px 0">Space playlist · YouTube</summary><div></div><small>Online playback via YouTube. Availability varies.</small>'
   const target=details.querySelector('div')
   for(const [title,id] of [...yt,['Paste a YouTube link','']]){
    const button=document.createElement('button')
@@ -106,6 +107,7 @@
  const current=()=>players[active]
  const path=i=>ATLAS_BASE+'sound/'+tracks[i][1]+'.mp3'
  const nextIndex=()=>(index+1)%tracks.length
+ const clock=n=>Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')
  const load=(player,n)=>{
   if(player.src!==path(n)||player.error){
    player.preload='auto'
@@ -159,7 +161,7 @@
  const deck=window.atlasScore={
   titles:tracks.map(([name])=>name),video,stopVideo,videoPrompt,
   get index(){return index},
-  get duration(){return current().duration||tracks[index][2]},
+  get duration(){return Number.isFinite(current().duration)&&current().duration>0?current().duration:tracks[index][2]},
   get currentTime(){return position},
   get paused(){return current().paused},
   get volume(){return volume},
@@ -167,14 +169,18 @@
   watch(cb){listeners.add(cb)},
   pause(){serial++;players.forEach(audio=>audio.pause());notify()},
   seek(t){position=Math.max(0,Math.min(deck.duration,t));if(current().readyState)current().currentTime=position;notify('progress')},
-  async play(n=index,at,auto=false){
+  // Explicit Play always cues the first sample. Only the separately labelled
+  // Resume control may use a stored or user-selected in-page position.
+  resume(){return deck.play(index,position<deck.duration?position:0)},
+  async play(n=index,at=0,auto=false){
    if(!tracks[n])return
    stopVideo()
    const token=++serial,old=current(),prev=index
-   const blend=!old.paused&&old.readyState>=2
+   const blend=!old.paused&&old.readyState>=2&&prev!==n
+   if(!blend)players.forEach(audio=>audio.pause())
    const target=1-active
    index=n
-   position=at??(prev===n&&!old.ended?position:0)
+   position=Number.isFinite(at)&&at>0&&at<tracks[n][2]?at:0
    if(blend||prev!==n)active=target
    const fresh=current()
    try{
@@ -198,6 +204,7 @@
   }
  }
  for(const player of players){
+  player.onloadedmetadata=()=>{if(player===current())notify()}
   player.ontimeupdate=()=>{
    if(player!==current()||!player.readyState||player.seeking)return
    position=player.currentTime
@@ -219,7 +226,7 @@
    const box=document.createElement('div')
    box.dataset.scoreDownloads=''
    box.style.cssText='width:100%;font-size:14px;line-height:1.5'
-   box.innerHTML='<b>Original score · 48 kHz stereo</b>'+downloads
+   box.innerHTML='<details class="atlasDownloads"><summary style="min-height:44px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600">Downloads · 48 kHz WAV <span aria-hidden="true">⌄</span></summary>'+downloads+'</details>'
    if(onDrive){
     const select=document.createElement('select')
     select.setAttribute('aria-label','Play score track')
@@ -227,7 +234,12 @@
     tracks.forEach(([title],i)=>select.add(new Option(title,String(i))))
     select.value=String(index)
     select.onchange=()=>deck.play(+select.value,0)
-    box.prepend(select)
+    const restart=document.createElement('button')
+    restart.type='button'
+    restart.textContent='Play from start'
+    restart.dataset.restartTrack=''
+    restart.onclick=()=>deck.play()
+    box.prepend(select,restart)
    }
    if(page!=='gps.html')addVideos(box)
    const dialog=container.closest('dialog')
@@ -258,92 +270,109 @@
  const note=icon('M9 5 21 2v14a4 3 0 1 1-2-2.6V7L11 9v10a4 3 0 1 1-2-2.6Z')
  const play=icon('M6 3 21 12 6 21Z')
  const pause=icon('M6 4h4v16H6Zm8 0h4v16h-4Z')
- root.innerHTML=`<style>
- :host{all:initial;display:inline-flex;font:15px/1.45 system-ui,sans-serif;color:#fff;color-scheme:dark}
- *{box-sizing:border-box} button,a,input{cursor:pointer;font:inherit;color:inherit;touch-action:manipulation}
- button{padding:0;background:#192330;border:0;border-radius:50%;width:42px;height:42px;display:grid;place-items:center}
- button:hover{background:#33465d}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f4c26d;outline-offset:2px}
- #score-open{border:1px solid #ffffff42;background:#111923ef;color:#fff;width:40px;height:40px;box-shadow:0 2px 16px #0003}
- #score-open[data-playing=true],#score-play{background:#96d6ff;color:#06243d}
- dialog{color:#f5f8ff;background:#0d131c;border:1px solid #ffffff33;border-radius:24px;padding:20px;width:min(360px,94vw);max-height:92dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 12px 100px #000a}
- dialog::backdrop{background:#020508ad}header,section,label,.row{display:flex;align-items:center;gap:12px;justify-content:space-between}
- h2{font-size:19px;margin:0;letter-spacing:-.4px}small,.time{color:#aec1d6;font-size:13px;font-variant-numeric:tabular-nums}
- section{justify-content:center;margin:10px auto 16px}#score-play{width:52px;height:52px}#score-close{font-size:22px}
- #score-title{margin:18px 0 4px;font-weight:650;font-size:24px;letter-spacing:-.6px}input{min-width:0;flex:1;accent-color:#98d8ff;margin:0;height:28px}
- .row{border-top:1px solid #ffffff24}.track, #score-navigate{border-radius:10px;justify-content:start;display:flex;gap:8px;background:none;width:auto;flex:1;padding:0 5px;font-weight:600}
- .track[aria-current=true],a,#score-navigate{color:#98d8ff} .track:hover,#score-navigate:hover{background:#ffffff12} a{padding:10px 0;text-decoration:none;font-size:14px}p{margin:12px 0}#score-status{color:#ffd095}
+ root.innerHTML=`<style> :host{all:initial;display:inline-flex;align-items:center;font:15px/1.4 -apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif;letter-spacing:-.01em;color:#f6f8fc;color-scheme:dark}
+ *{box-sizing:border-box}
+ :is(button,input,summary,a){cursor:pointer;touch-action:manipulation;color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}
+ [hidden]{display:none!important}button,a{min-height:44px}button{padding:0;display:grid;place-items:center;width:44px;border:none;border-radius:50%;background:#ffffff0c}
+ button:hover{background:#ffffff1c}button:active{background:#ffffff26}
+ :focus-visible{outline:2px solid #93d5ff;outline-offset:1px}
+ #score-open{width:var(--atlas-tool,42px);height:var(--atlas-tool,42px);min-height:0;border:1px solid var(--atlas-tool-line,#ffffff29);background:var(--atlas-tool-bg,#141920ee);color:#eff6ff}
+ #score-open:hover{background:#2b3645}#score-open[data-playing=true],#score-play{color:#031523;background:#98d6ff}
+ dialog{margin:auto;color:inherit;font:inherit;background:linear-gradient(158deg,#191f29,#0f141c 46%);border:1px solid #ffffff26;border-radius:26px;box-shadow:0 24px 84px #0008;padding:20px 20px 8px;width:min(420px,calc(100vw - 24px));max-height:min(890px,calc(100dvh - 28px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));overscroll-behavior:contain;overflow:auto;scrollbar-width:thin}
+ dialog::backdrop{background:#02060bd1;backdrop-filter:blur(12px)}
+ header,.album,footer,section,.time,.volume,.track{display:flex;align-items:center;justify-content:space-between;gap:12px}
+ h2,h3{font-weight:680;margin:0;line-height:1.16;letter-spacing:-.036em}h2{font-size:23px}h3{font-size:clamp(20px,5.5vw,25px);margin:4px 0}
+ #score-close{font-size:23px}small,#score-order{color:#a0d4fc;font:650 10px/1.6 ui-monospace,monospace;letter-spacing:.115em}
+ .album{margin:20px 0 8px;justify-content:flex-start;gap:16px}.art{width:78px;aspect-ratio:1;border-radius:17px;overflow:hidden;background:#070a0e;border:1px solid #ffffff16;flex-shrink:0}
+ .art img{width:100%;height:100%;display:block;object-fit:cover}
+ .now span,.time,.volume,#score-resume,.track span,time,footer a{font-size:13px;color:#b5c1d0}
+ time,.time,.volume,.track span,#score-resume{font-variant-numeric:tabular-nums}
+ input{flex:1;accent-color:#96d4ff;min-width:0;margin:0;height:35px}
+ section{justify-content:center;gap:24px;margin:3px 0}
+ section button{background:none}
+ #score-play{width:54px;height:54px}#score-play:hover{background:#c5e6ff}
+ #score-resume{min-height:36px;width:fit-content;padding:0 13px;border-radius:18px;margin:6px auto;color:#a9dcff}
+ .volume{margin:3px 0 12px}output{min-width:34px;text-align:right}
+ .songs{padding:4px;border-radius:17px;background:#080c12a3;border:1px solid #ffffff0b}
+ .track{width:100%;padding:0 11px;border-radius:12px;min-height:47px;background:none;text-align:left;letter-spacing:-.016em}
+ .track b{flex:1;font-weight:560}.track svg{width:15px;height:15px;opacity:.7}
+ .track[aria-current=true]{background:#87c6ff1c;color:#a4d9ff}
+ .track[aria-current=true] span,.track[aria-current=true] time{color:#a4d9ff}
+ .track span{font:12px ui-monospace,monospace}
+ #score-status{color:#ffce87;font-size:14px}
+ #score-extras{margin-top:11px;font-size:14px}
+ summary{min-height:44px;padding:12px 0;list-style:none}summary::-webkit-details-marker{display:none}
+ summary::after{content:'＋';float:right;color:#a7bad1}details[open] summary::after{content:'−'}
+ details,footer{border-top:1px solid #ffffff16}
+ #score-extras a{display:flex!important;align-items:center;font-size:14px}a{text-decoration:none;color:#a7d9ff}
+ footer{padding-top:4px}footer a{display:inline-flex;align-items:center}#score-navigate{background:none;color:#a7d9ff;width:auto;font-size:14px}
+ @media(max-width:450px){dialog{padding:14px 14px 6px;border-radius:22px}.album{margin-top:15px;gap:12px}.art{width:62px}.track{padding-inline:9px;gap:9px;min-height:44px}}
+ @media(max-height:630px){.art{width:50px}.album{margin:10px 0 0}.now span{display:none}section{margin:0}#score-play{width:46px;height:46px}}
+
  </style>
- <button id="score-open" title="Music and WAV downloads" aria-label="Music and WAV downloads" aria-haspopup="dialog">`+note+`</button>
- <dialog aria-labelledby="score-heading"><header><div><h2 id="score-heading">Apollo Atlas</h2><small>Original score · NLT143 Research</small></div><button id="score-close" aria-label="Close music">×</button></header>
- <div id="score-title" aria-live="polite"></div>
- <label class="time"><span id="score-elapsed">0:00</span><input id="score-progress" type="range" aria-label="Track position" min="0" value="0"><span id="score-duration"></span></label>
- <section><button aria-label="Previous track" id="score-prev">`+icon('M5 4h3v16H5ZM20 4 8 12 20 20Z')+`</button><button id="score-play"></button><button aria-label="Next track" id="score-next">`+icon('M16 4h3v16h-3ZM4 4 16 12 4 20Z')+`</button></section>
- <label>Volume<input type="range" id="score-gain" min="0" max="100" value="45"></label><div id="score-status" role="status"></div>
- <p><small>Download masters · 48 kHz stereo</small></p>
- <div data-score-downloads>`+tracks.map(([name],i)=>'<div class="row"><button class="track" data-track="'+i+'">'+name+'</button><a href="'+release+name.replace(' ','-')+'.wav" aria-label="Download '+name+' WAV" download>WAV ↓</a></div>').join('')+`</div>
- <div id="score-extras">`+zip+`</div><div class="row"><button id="score-navigate">Explore Atlas →</button><a href="`+ATLAS_BASE+`offline.html">Save offline</a></div></dialog>`
+ <button id="score-open" aria-label="Music and WAV downloads" title="Music and WAV downloads" aria-haspopup="dialog">`+note+`</button>
+ <dialog aria-labelledby="score-heading">
+ <header><div><small>NLT143 RESEARCH</small><h2 id="score-heading">Moon Music</h2></div><button id="score-close" aria-label="Close music">×</button></header>
+ <div class="album"><div class="art" aria-hidden="true"><img alt="" src="`+ATLAS_BASE+`small.png"></div>
+ <div class="now"><div id="score-order"></div><h3 id="score-title" aria-live="polite"></h3><span>Apollo Atlas · Original score</span></div></div>
+ <label class="time"><span id="score-elapsed">0:00</span><input id="score-progress" type="range" aria-label="Track position" min="0" value="0" step="0.1"><span id="score-duration"></span></label>
+ <section><button aria-label="Previous track" id="score-prev">`+icon('M5 4h3v16H5ZM20 4 8 12 20 20Z')+`</button><button id="score-play" title="Play from beginning"></button><button aria-label="Next track" id="score-next">`+icon('M16 4h3v16h-3ZM4 4 16 12 4 20Z')+`</button></section>
+ <button id="score-resume" hidden></button>
+ <label class="volume">Volume<input type="range" id="score-gain" min="0" max="100" value="45"><output id="score-level" for="score-gain">45%</output></label>
+ <div id="score-status" role="status"></div>
+ <div class="songs">`+tracks.map(([name,,length],i)=>'<button class="track" aria-label="Play '+name+' from beginning" data-track="'+i+'"><span>'+String(i+1).padStart(2,'0')+'</span><b>'+name+'</b><time>'+clock(length)+'</time>'+play+'</button>').join('')+`</div>
+ <div id="score-extras"><details data-score-downloads><summary>Downloads · 48 kHz WAV</summary>`+downloads+`</details></div>
+ <footer><button id="score-navigate">Explore Atlas →</button><a href="`+ATLAS_BASE+`offline.html">Save offline</a></footer></dialog>`
  const $=id=>root.getElementById('score-'+id)
  const dialog=root.querySelector('dialog')
  const buttons=[...root.querySelectorAll('.track')]
  function refresh(event='change'){
   $('elapsed').textContent=clock(position)
   $('progress').value=position
+  const canResume=deck.paused&&position>.2&&position<deck.duration-.1
+  $('resume').hidden=!canResume
+  if(canResume)$('resume').textContent='Resume at '+clock(position)
+  $('progress').setAttribute('aria-valuetext',clock(position)+' of '+clock(deck.duration))
   if(event==='progress')return
   const [name]=tracks[index]
+  $('order').textContent='TRACK '+String(index+1).padStart(2,'0')+' / 05'
   $('title').textContent=name
   $('progress').max=deck.duration
   $('duration').textContent=clock(deck.duration)
   $('play').innerHTML=deck.paused?play:pause
-  $('play').setAttribute('aria-label',(deck.paused?'Play ':'Pause ')+name)
+  $('play').title=deck.paused?'Play from beginning':'Pause'
+  $('play').setAttribute('aria-label',deck.paused?'Play '+name+' from beginning':'Pause '+name)
   $('open').dataset.playing=String(!deck.paused)
   $('status').textContent=event==='error'?'Playback unavailable. Try again online or save the audio pack.':''
   buttons.forEach((button,i)=>button.setAttribute('aria-current',String(i===index)))
  }
- const clock=n=>Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')
  try{
   const pref=JSON.parse(sessionStorage.getItem('atlas-score'))
   if(pref&&Number.isInteger(pref.index)&&tracks[pref.index]){
    index=pref.index
-   position=Math.min(tracks[index][2],Math.max(0,+pref.position||0))
-   $('gain').value=pref.gain
+   if(Number.isFinite(+pref.gain))$('gain').value=pref.gain
   }
  }catch{}
  deck.volume=$('gain').value/100
  deck.watch(refresh)
- $('gain').oninput=()=>{deck.volume=$('gain').value/100}
+ $('level').value=$('gain').value+'%'
+ $('gain').oninput=()=>{deck.volume=$('gain').value/100;$('level').value=$('gain').value+'%'}
+ $('resume').onclick=()=>deck.resume()
  $('progress').oninput=()=>deck.seek(+$('progress').value)
  $('play').onclick=()=>deck.paused?deck.play():deck.pause()
  $('next').onclick=()=>deck.play((index+1)%tracks.length,0)
  $('prev').onclick=()=>deck.play((index+tracks.length-1)%tracks.length,0)
  buttons.forEach((button,i)=>button.onclick=()=>deck.play(i,0))
  $('close').onclick=()=>dialog.close()
- $('open').onclick=()=>dialog.showModal()
+ $('open').onclick=()=>{dialog.showModal();dialog.scrollTop=0}
+ dialog.onclick=e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.x||e.clientX>b.right||e.clientY<b.y||e.clientY>b.bottom)dialog.close()}}
  $('navigate').onclick=()=>{dialog.close();window.dispatchEvent(new Event('atlas-navigate'))}
  dialog.addEventListener('close',stopVideo)
  addVideos($('extras'))
  root.addEventListener('keydown',e=>e.stopPropagation())
  root.addEventListener('keyup',e=>e.stopPropagation())
  addEventListener('pagehide',()=>{
-  try{sessionStorage.setItem('atlas-score',JSON.stringify({index,position,gain:$('gain').value}))}catch{}
+  try{sessionStorage.setItem('atlas-score',JSON.stringify({index,gain:$('gain').value}))}catch{}
  })
  refresh()
- // Keep the compact music button close to the upper right, moving it down
- // only when the page has controls there. Toolbar slots take precedence.
- if(slot)return
- Object.assign(host.style,{position:'fixed',right:'max(12px, env(safe-area-inset-right))',zIndex:'90',top:'max(12px, env(safe-area-inset-top))'})
- function positionButton(){
-  const x=host.getBoundingClientRect().left
-  let top=12
-  for(let y=12;y<innerHeight-49;y+=48){
-   if([x+2,x+20,x+38].every(px=>[y+2,y+21,y+38].every(py=>
-    !document.elementsFromPoint(px,py).some(el=>el!==host&&el.closest('header,nav,footer,button,a,label,input,select,summary,video,audio,[role=button],h1,h2,.studio,textarea'))))){
-    top=y;break
-   }
-  }
-  host.style.top='max('+top+'px, env(safe-area-inset-top))'
- }
- addEventListener('resize',positionButton)
- addEventListener('load',positionButton)
- requestAnimationFrame(positionButton)
- setTimeout(positionButton,1200)
 })()

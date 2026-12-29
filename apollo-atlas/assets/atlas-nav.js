@@ -2,6 +2,137 @@
 ;(()=>{
  const base=new URL('../',document.currentScript.src)
  const file=document.querySelector('meta[name="moon-entry"]')?'gps.html':location.pathname.split('/').pop()||'index.html'
+ const isMission=/\/mission\/(?:index\.html)?$/.test(location.pathname)
+ document.body.dataset.atlasPage=isMission?'mission':file
+ const sheet=document.createElement('style')
+ sheet.dataset.atlasTheme=''
+ sheet.textContent=`/* One bounded utility group, anchored inside the page chrome. It never floats over the viewer. */
+:root{--atlas-accent:#9cd9ff;--atlas-sheet:#10161e;--atlas-muted:#b7c5d5;--atlas-type:-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif}
+[data-atlas-shell]{--atlas-tool:42px;--atlas-tool-bg:transparent;--atlas-tool-line:transparent}
+[data-atlas-shell] #atlas-navigation,[data-atlas-shell] #atlas-score{display:inline-flex;flex:none;pointer-events:auto;min-width:0;min-height:0}
+.atlas-utilities{display:inline-flex;flex:0 0 auto;align-items:center;gap:1px;padding:1px;border:1px solid #ffffff21;border-radius:25px;background:#161c25ed;box-shadow:0 3px 14px #0002;line-height:1;pointer-events:auto;position:relative;isolation:isolate}
+.atlas-utilities:has(#atlas-score)::after{content:"";position:absolute;width:1px;height:16px;background:#ffffff29;left:50%;top:50%;transform:translateY(-50%);pointer-events:none}
+[data-atlas-shell] :where(a,button,select,input,summary):focus-visible{outline:2px solid var(--atlas-accent);outline-offset:1px}
+header[data-atlas-shell]:is(.atlas-header,.bar){font-family:var(--atlas-type);letter-spacing:-.015em;gap:12px;padding-inline:clamp(16px,2.15vw,40px);border-bottom:1px solid #ffffff1f;background:#090d13;color:#f7f9ff;position:relative}
+header[data-atlas-shell]:is(.atlas-header,.bar) .home{font-family:var(--atlas-type);font-weight:660;letter-spacing:-.03em}
+header[data-atlas-shell] :is(.mast,.home,.utility,.cluster){min-width:0}
+header[data-atlas-shell].atlas-header:not(.walk-mast)>.mast{margin-right:auto}
+header[data-atlas-shell].atlas-header:not(.walk-mast)>nav{background:#151b24;border:1px solid #ffffff1f;border-radius:28px;padding:3px;gap:2px}
+header[data-atlas-shell].atlas-header:not(.walk-mast)>nav a{border-radius:23px;min-height:38px;font-family:inherit;font-weight:580}
+header[data-atlas-shell].atlas-header:not(.walk-mast)>nav a[aria-current]{background:var(--atlas-accent);color:#07111a}
+header[data-atlas-shell].atlas-header>.link{border-radius:24px;font-family:inherit;font-size:14px;display:inline-flex;min-height:44px;align-items:center;text-decoration:none;color:#cceaff;background:#ffffff08;border:1px solid #ffffff21}
+header[data-atlas-shell].atlas-header>.link:hover{background:#ffffff17}
+header[data-atlas-shell].bar .utility{display:flex;align-items:center;gap:9px}
+header[data-atlas-shell].bar nav a[aria-current]{color:#acdeff;background:#92d5ff17;border-radius:22px}
+header[data-atlas-shell].bar nav{min-width:0}
+header[data-atlas-shell]:is(.bar,.atlas-header) a.maker b{color:#e8f0fb}
+header[data-atlas-shell] .studio,header[data-atlas-shell] strong.studio{color:var(--atlas-accent);font-family:var(--atlas-type);letter-spacing:.09em}
+header[data-atlas-shell] .tools [data-score-slot],header[data-atlas-shell] [data-modes]{flex-shrink:0}
+body[data-atlas-page="index.html"]>header .brand{font-family:var(--atlas-type);font-size:18px;font-weight:520;letter-spacing:-.03em}
+body[data-atlas-page="index.html"]>header .brand b{font-weight:740}
+body[data-atlas-page="index.html"]>header .brand small{margin-top:5px}
+body[data-atlas-page="index.html"]>header .brand img{height:auto}
+body[data-atlas-page="index.html"]>header #journey{background:var(--atlas-accent);color:#071420}
+body[data-atlas-page="index.html"] :is(#quick,header nav,#researchTools){border-color:#ffffff24;background:#121820e8}
+body[data-atlas-page="index.html"] #quick button:hover{background:#ffffff14}
+body[data-atlas-page="index.html"] #quick #gps{color:#08141f;background:#9cd9ff;font-weight:640}
+body[data-atlas-page="index.html"] #quick #menuAll{color:#c4d2e3}
+body[data-atlas-page="index.html"] :is(#time,#phase,#day){font-variant-numeric:tabular-nums}
+body[data-atlas-page="index.html"] #play{background:#9cd9ff;color:#071420}
+body[data-atlas-page="index.html"] #journey:hover,body[data-atlas-page="index.html"] #quick #gps:hover{background:#c2e7ff}
+body[data-atlas-page="worlds.html"] #hud header[data-atlas-shell]{pointer-events:auto;gap:8px}
+body[data-atlas-page="worlds.html"] #hud header .atlas-utilities{--atlas-tool:41px}
+body[data-atlas-page="worlds.html"] #hud.walk header #walkCredit{margin-right:auto}
+body[data-atlas-page="mission"] #bar .end{flex-shrink:0;pointer-events:auto}
+body[data-atlas-page="mission"] #bar .atlas-utilities{background:#181d26de}
+body[data-atlas-page="maps.html"] header .brand{margin-left:auto}
+body[data-atlas-page="maps.html"] header .atlas-utilities{margin-left:5px}
+body[data-atlas-page="gps.html"] #mix{background:linear-gradient(155deg,#191f29,#10151c 46%);border:1px solid #ffffff26;border-radius:26px;width:min(420px,calc(100vw - 24px));padding:0 16px 14px;max-height:calc(100dvh - 30px);box-shadow:0 24px 84px #0008;font-family:var(--atlas-type);overscroll-behavior:contain}
+body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;background:#191f29;z-index:2}
+#mix .mixHead h2{font-size:23px;letter-spacing:-.035em}#mix .mixHead small{color:var(--atlas-accent);display:block;font:650 10px/1.6 ui-monospace,monospace;letter-spacing:.115em}
+#mix #tuner{background:none;border:0;padding:6px 0}
+#mix .recordArt{border-radius:17px;background-position:center;background-size:cover}
+#mix .recordArt::before,#mix .recordArt::after{display:none}
+#mix #mixPlay{color:#071320;background:var(--atlas-accent);height:52px;width:52px}
+#mix #mixPlay svg{width:21px;height:21px}
+#mix .mixTabs{background:#080d14c2;border:1px solid #ffffff0d;border-radius:18px;padding:3px}
+#mix .mixTabs button{min-height:42px;border-radius:14px}
+#mix .mixTabs button[aria-pressed=true]{background:#334356;color:#fff}
+#mix #mixQueue button[aria-current=true]{color:var(--atlas-accent);background:#87c6ff1c}
+#mix #mixProgress{accent-color:var(--atlas-accent)}
+#mix #mixResume{display:flex;margin:5px auto;color:var(--atlas-accent);font-size:13px;min-height:36px;border-radius:22px;padding-inline:14px;background:#ffffff0b}
+#mix #mixResume[hidden]{display:none}
+#mix #mixNotes{color:#bac8d9;font:13px/1.5 var(--atlas-type)}
+#mix #mixNotes a{color:var(--atlas-accent)}
+#mix [data-score-downloads]{border-top:1px solid #ffffff24}
+.atlasDownloads summary{font:550 14px/1.3 var(--atlas-type)}
+[data-restart-track]{border:1px solid #ffffff1f;border-radius:16px!important;min-height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--atlas-accent)!important;font:570 14px/1.2 var(--atlas-type)!important;width:100%!important;height:auto!important;padding:10px 12px!important;background:#9cd9ff17!important;margin-bottom:8px}
+@media(max-width:1120px){
+ header[data-atlas-shell].bar .utility .maker span{display:none}
+ header[data-atlas-shell].bar .utility .maker{font-size:12px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>nav{position:static;transform:none}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>nav a{min-width:78px;padding-inline:8px;font-size:14px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>.link{padding-inline:12px}
+ body[data-atlas-page="mission"] #bar #atlasHome{display:none}
+}
+@media(max-width:930px){
+ header[data-atlas-shell].bar nav:not(:has(#orionLab)){display:none}
+ header[data-atlas-shell]:is(.bar,.atlas-header){gap:7px;padding-inline:12px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>nav a{min-width:56px;font-size:13px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>.link{min-height:42px;font-size:13px;padding-inline:8px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>.mast{min-width:max-content}
+ body[data-atlas-page="mission"] #bar .cluster{gap:4px}
+ body[data-atlas-page="mission"] #bar .mission-credit{display:none}
+ body[data-atlas-page="maps.html"] header .brand{font-size:0}
+ body[data-atlas-page="maps.html"] header .brand b{font-size:11px}
+}
+@media(max-width:710px){
+ header[data-atlas-shell]:is(.bar,.atlas-header){padding-inline:10px;gap:6px;--atlas-tool:40px}
+ header[data-atlas-shell].bar .utility{margin-left:auto;gap:6px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>nav~.link{display:none}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>nav{margin-inline:auto}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>.mast{margin-right:0}
+ body[data-atlas-page="mission"] #bar .mission-credit{display:grid}
+ body[data-atlas-page="mission"] #bar .cluster{gap:5px}
+ body[data-atlas-page="mission"] #bar{left:max(7px,env(safe-area-inset-left));right:max(7px,env(safe-area-inset-right));gap:5px}
+ body[data-atlas-page="descent.html"] header .tools .credit{display:none}
+ body[data-atlas-page="worlds.html"] #hud header[data-atlas-shell]{gap:5px;left:10px;right:10px}
+ body[data-atlas-page="worlds.html"] #hud header .atlas-utilities{--atlas-tool:39px}
+ body[data-atlas-page="worlds.html"] #hud header #mission{min-width:0;max-width:106px;flex:1 1 92px}
+ body[data-atlas-page="worlds.html"] #hud header #brand img{width:28px}
+ body[data-atlas-page="worlds.html"] #hud header #walkCredit .studio{font-size:9px;letter-spacing:.03em}
+ body[data-atlas-page="worlds.html"] #hud header #walkCredit .maker b{font-size:11px}
+ header[data-atlas-shell].walk-mast .atlas-utilities{grid-column:-2/-1;grid-row:1}
+}
+@media(max-width:500px){
+ header[data-atlas-shell].atlas-header:not(.walk-mast) .mast{padding:0}
+ header[data-atlas-shell].atlas-header:not(.walk-mast) .mast .home img{display:none}
+ header[data-atlas-shell].atlas-header:not(.walk-mast) .mast .home .studio{letter-spacing:.055em;font-size:9px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast) .mast a.maker b{font-size:11.5px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>nav a{min-width:50px;white-space:nowrap;font-size:12.5px;padding:0 9px}
+ header[data-atlas-shell].bar .utility .maker{display:none}
+ body[data-atlas-page="mission"] #bar .mission-credit{display:none}
+ body[data-atlas-page="mission"] #bar #mbtn{min-width:0;max-width:calc(100vw - 203px);overflow:hidden}
+ body[data-atlas-page="mission"] #bar #mname{text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+ body[data-atlas-page="descent.html"] header[data-atlas-shell] .tools{gap:3px}
+ body[data-atlas-page="descent.html"] header[data-atlas-shell] .atlas-utilities{--atlas-tool:38px}
+}
+@media(max-width:478px){
+ body[data-atlas-page="earth.html"] header[data-atlas-shell].bar{padding-inline:6px;gap:4px;--atlas-tool:37px}
+ body[data-atlas-page="earth.html"] header[data-atlas-shell].bar .utility{gap:4px}
+}
+@media(max-width:375px){
+ header[data-atlas-shell].atlas-header:not(.walk-mast){gap:3px;padding-inline:6px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast)>nav a{min-width:4em;padding:0 5px;font-size:12px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast) .mast a.maker b{font-size:10px}
+ header[data-atlas-shell].atlas-header:not(.walk-mast) .mast .studio{font-size:8px!important}
+ body[data-atlas-page="worlds.html"] #hud header[data-atlas-shell]{gap:4px;left:6px;right:6px}
+ body[data-atlas-page="worlds.html"] #hud header #walkCredit{display:none}
+ body[data-atlas-page="index.html"]>header .brand{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.atlas-utilities *{transition:none!important}}
+`
+ document.head.append(sheet)
  const host=document.createElement('div')
  host.id='atlas-navigation'
  document.body.append(host)
@@ -41,6 +172,12 @@
  }
  const initial=new URLSearchParams(location.search)
  remember(Number(initial.get('m')||initial.get('site')))
+ const rememberRoute=()=>{
+  const hash=location.hash.slice(1),match=hash.match(/^(?:a|m=)(11|12|14|15|16|17)(?:\?|&|$)/)||hash.match(/[?&]m=a?(11|12|14|15|16|17)(?:&|$)/)
+  if(match)remember(+match[1])
+ }
+ rememberRoute()
+ window.addEventListener('hashchange',rememberRoute)
  window.addEventListener('atlas-landing',e=>remember(Number(e.detail)))
  document.addEventListener('change',e=>{
   if(e.target.matches('select#mission,select#site'))remember(Number(e.target.value))
@@ -65,11 +202,15 @@
   const menu=box.querySelector('#choices'),search=box.querySelector('input')
   const current=()=>{
    const params=new URLSearchParams(location.search)
-   if(file==='index.html'&&location.hash.includes('/systems'))return 'Systems web'
+   if(isMission)return ({flight:'3D mission',moon:'Lunar orbit',sites:'Landing sites',library:'Mission library',systems:'Systems web'})[location.hash.slice(2).split('?')[0]||'flight']
    if(file==='index.html')return ({layers:'Map layers',origins:'Moon origins',phase:'Moon now',orbit:'LRO orbit',field:'Site map',panorama:'Panoramas',findEvidence:'Search evidence',structure:'Archive',advanced:'Tools'})[params.get('explore')]
    if(file==='profiles.html')return location.hash.startsWith('#art')?'Artemis profiles':location.hash.includes('program=1')?'Apollo program':location.hash.startsWith('#a13')?'Apollo 13':'Flight paths'
-   if(file==='photos.html')return new URLSearchParams(location.hash.slice(1)).has('offline')?'Offline originals':'Photographs'
+   if(file==='photos.html'){
+    const view=new URLSearchParams(location.hash.slice(1))
+    return view.has('offline')?'Offline originals':({history:'Mission history',captions:'NASA captions'})[view.get('type')]||'Photographs'
+   }
    if(file==='evidence.html')return ({radio:'Mission radio',film:'Mission footage'})[params.get('tab')]||''
+   if(file==='maps.html')return ({earth:'Earth',galaxy:'Galaxy',brain:'Brain'})[params.get('view')||'earth']
    if(file==='gps.html')return params.has('missions')||document.querySelector('#missionPanel:not([hidden])')?'Missions':'Moon GPS'
    if(file==='worlds.html')return ({ladder:'Climb into Eagle',cabin:'Inside Eagle'})[params.get('board')]||(location.hash==='#rover'?'Drive the rover':'Explore the landing site')
    if(file==='ground.html')return names[scenes.indexOf(params.get('scene'))]||'Surface walk'
@@ -96,13 +237,18 @@
     driveLink,walkLink,
     ['Fly Apollo 11','From liftoff to touchdown · 14 chapters','flight11.html','fly'],
     ['Flight paths','Apollo mission timelines','profiles.html','orbit'],
+    ['3D mission','Follow the spacecraft from launch','mission/#/flight?m=a'+m+'&t=0','fly',gold],
     ['Apollo 13','Launch, accident and safe return','profiles.html#a13?elapsed=0&pad=1','fly',gold],
     ['Artemis profiles','Orion trajectories and mission plans','profiles.html#art1','orbit',gold],
     ['Apollo program','History, Florida launch pads and crew','profiles.html#a11?elapsed=0&program=1','book',lilac],
     ['LRO orbit','Replay a Lunar Reconnaissance Orbiter pass','./?explore=orbit&track=lro','orbit'],
     ['Moon origins','Formation and cultural stories','./?explore=origins','chart',lunar],
-    ['Atlases','Earth, Galaxy and Brain','maps.html?view=earth','chart']
+    ['Earth','Apollo facilities and transport routes','maps.html?view=earth','layers',lunar],
+    ['Galaxy','Stars in the solar neighborhood','maps.html?view=galaxy','orbit',lilac],
+    ['Brain','Explore anatomy in 3D','maps.html?view=brain','chart',gold]
    ],[
+    ['Landing sites','Apollo '+m+' · Surface landmarks','mission/#/sites?m=a'+m,'pin',gold],
+    ['Lunar orbit','Apollo '+m+' · Explore the Moon','mission/#/moon?m=a'+m+'&t=0','moon'],
     ['Site map','Apollo '+m+' · Crew tracks and stations','./?explore=field&m='+m,'map',lunar],
     ['Panoramas','Apollo '+m+' · Browse photo stations','./?explore=panorama&m='+m,'panorama',lilac],
     walkLink,driveLink,
@@ -118,16 +264,28 @@
     ['Search evidence','Look up records across missions','./?explore=findEvidence','glass',lunar],
     ['Archive','Browse by record type and source','./?explore=structure','layers'],
     ['Photographs','14,177 archive scans','photos.html#scans=1','photo',lilac],
+    ['Mission history','Crew, training and recovery photographs','photos.html#type=history','photo',gold],
+    ['NASA captions','41 catalog entries with source links','photos.html#type=captions','book',lilac],
     ['Mission footage','Film and television archive links','evidence.html?tab=film','film',lilac],
     ['Mission radio','Recordings and source notes','evidence.html?tab=radio','radio',lunar],
+    ['Mission library','Browse by mission','mission/#/library?m=a'+m,'book'],
     ['Reading room','Reports, transcripts and designs','documents.html','book',lilac],
     ['Observations','Crew accounts and photographic evidence','observations.html','glass',lilac],
     ['Systems web','Spacecraft and components','mission/#/systems','orbit'],
     ['Supply chain','Saturn V and contractors','works.html#map','map',gold],
     ['Offline originals','Save full-resolution photo scans','photos.html#scans=1&offline=1','save',lunar],
+    ['Samples','Rocks and the lunar sample inventory','rocks.html','chart',gold],
+    ['Lunar science','Seismometers and arrival times','science.html','chart',lunar],
+    ['Film catalog','Browse rolls, magazines and frames','film.html','film'],
+    ['Flight archive','Flight records and trajectories','flights.html','orbit'],
     ['Offline library','Save missions, panoramas and the score','offline.html','save',lunar],
     ['Tools','Advanced views and analysis','./?explore=advanced','tools']
    ]]
+   if(!q&&active===0){
+    const priority=['Moon GPS','Fly Apollo 11','Flight paths','3D mission','Surface walk','Lunar drive','Map layers','Moon now','Missions','Artemis profiles']
+    const rank=t=>priority.includes(t[0])?priority.indexOf(t[0]):priority.length
+    groups[0].sort((a,b)=>rank(a)-rank(b))
+   }
    const rows=q?[...new Set(groups.flat())].filter(r=>q.split(/\s+/).every(word=>(r[0]+' '+r[1]+' '+r[2]).toLowerCase().includes(word))):groups[active]
    menu.innerHTML=(active===1&&!q?`<label>Landing site<select>${landings.map((n,j)=>`<option value="${n}" ${m===n?'selected':''}>${n} · ${places[j]}</option>`).join('')}</select></label>`:'')+(rows.map(link).join('')||'<p role="status">No matches. Try “drive” or “radio”.</p>')
    menu.scrollTop=0
@@ -149,10 +307,11 @@
   box.querySelector('#nav-close').onclick=()=>box.close()
   box.onclick=e=>{if(e.target===box&&(e.offsetX<0||e.offsetX>box.offsetWidth||e.offsetY<0||e.offsetY>box.offsetHeight))box.close()}
   box.onclose=()=>{box.remove();if(!root.querySelector('dialog[open]'))last?.focus({preventScroll:true})}
-  if(['worlds.html','ground.html','rover.html'].includes(file)||['Site map','Panoramas'].includes(page))active=1
-  if(['documents.html','works.html','evidence.html','observations.html','photos.html','offline.html'].includes(file)||['Systems web','Search evidence','Archive','Tools'].includes(page))active=2
+  if(['worlds.html','ground.html','rover.html'].includes(file)||['Site map','Panoramas','Landing sites','Lunar orbit'].includes(page))active=1
+  if(['documents.html','works.html','evidence.html','observations.html','photos.html','offline.html'].includes(file)||['Systems web','Mission library','Search evidence','Archive','Tools'].includes(page))active=2
   render()
   if(matchMedia('(pointer:fine)').matches)search.autofocus=true
+  else box.querySelector('#nav-close').autofocus=true
   box.showModal()
  }
  root.innerHTML=`<style>
@@ -161,14 +320,17 @@
  button,select,input{font:inherit;color:inherit;background:none;border:0;min-height:44px}
  button,select{cursor:pointer}
  :focus-visible{outline:2px solid #89ceff;outline-offset:-2px}
- #modes{position:fixed;z-index:85;background:#10161ded;color:#eef7ff;box-shadow:0 2px 9px #0005;border:1px solid #ffffff38}
+ #modes{color:#eff6ff;background:var(--atlas-tool-bg,#161c25);border:1px solid var(--atlas-tool-line,#fff2);cursor:pointer;pointer-events:auto}
  #modes,#nav-close,i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%}
- #modes:hover,#nav-close:hover{background:#223044}
+ #modes{width:var(--atlas-tool,42px);height:var(--atlas-tool,42px);min-height:0}
+ #modes:hover,#nav-close:hover{background:#ffffff1c}
+ :host{display:inline-flex;align-items:center;font-family:-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif}
+ #modes svg{width:19px;height:19px}
  dialog{margin:auto;color:#f3f7ff;background:linear-gradient(160deg,#182131,#0f141deF 50%);font:500 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.18px;width:min(444px,95vw);max-width:none;height:min(696px,92dvh);overscroll-behavior:contain;box-shadow:0 25px 85px #000a;border:1px solid #ffffff29;border-radius:26px;padding:18px 16px 4px}
  dialog[open]{display:flex;flex-direction:column}
  dialog::backdrop{background:#02060bbb;backdrop-filter:blur(12px)}
  header,header a,footer,.switch,label,#choices a,.search{display:flex;align-items:center;justify-content:space-between}
- header a,.search{gap:10px}
+ header a,.search{gap:10px}header a:focus-visible{outline-offset:3px;border-radius:12px}header a img{width:39px;height:39px}
  h2{margin:0;font-size:23px;font-weight:660;letter-spacing:-.7px}
  small{font:700 10px/1.4 ui-monospace,monospace;color:#a0ceff;letter-spacing:1.3px}
  #nav-close,.search{background:#ffffff0e}
@@ -198,6 +360,15 @@
  p{color:#b5c5d6;text-align:center}
  @media(max-width:370px){dialog{padding:12px 9px 1px}.switch button{font-size:12px}#choices a{gap:8px}}
  @media(max-height:550px){header a img,header small,footer{display:none}.search{margin:4px 0}dialog{padding-top:5px}}
+ dialog[open]{width:min(440px,calc(100vw - 24px));font-family:-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif;background:linear-gradient(158deg,#191f29,#0f141c 46%);max-height:calc(100dvh - 28px - env(safe-area-inset-top) - env(safe-area-inset-bottom));border:1px solid #ffffff26;border-radius:26px;box-shadow:0 24px 84px #0008}
+ #choices a{min-height:60px;border-radius:14px}
+ #choices a[aria-current]{background:#87c6ff1c}
+ #choices a span{color:#b2c0d0;font-weight:430}
+ #choices i{color:var(--key);border-radius:13px}
+ .switch{border-radius:17px;border:1px solid #ffffff0f}.switch button{border-radius:14px;min-height:42px}
+ .switch [aria-pressed=true]{background:#334356}
+ #choices,header,.switch,.search,footer{flex-shrink:0}#choices{flex:1 1 auto;min-height:0}
+ @media(max-height:490px){dialog[open]{max-height:calc(100dvh - 10px)}header h2{font-size:18px}header{min-height:38px}.search{margin-block:3px}}
  </style>`
  root.addEventListener('keydown',e=>e.stopPropagation())
  root.addEventListener('keyup',e=>e.stopPropagation())
@@ -207,30 +378,32 @@
    e.preventDefault();show()
   }
  })
- const connect=()=>{
-  for(const el of document.querySelectorAll('[data-modes]'))el.onclick=e=>{e.preventDefault();show()}
- }
- connect()
+ // The GPS planner inserts its toolbar after the initial HTML has loaded.
+ document.addEventListener('click',event=>{
+  if(event.defaultPrevented||!event.target.closest?.('[data-modes]'))return
+  event.preventDefault()
+  show()
+ })
+ const header=document.querySelector('#hud>header,header#bar,body>header,header')
+ if(header)header.dataset.atlasShell=''
  if(document.querySelector('[data-modes]'))return
  const trigger=document.createElement('button')
  trigger.id='modes';trigger.innerHTML=svg;trigger.title='Explore Atlas modes'
  trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-label','Explore Atlas modes')
  root.append(trigger)
  trigger.onclick=show
- // Keep the control off other interactive regions in full-screen views.
- function position(){
-  const occupied='header,nav,footer,button,a,label,input,select,summary,video,audio,[role=button],h1,h2,.studio,textarea,#atlas-score'
-  for(let y=12;y<innerHeight-48;y+=48){
-   for(const x of [innerWidth-104,innerWidth-54,12]){
-    if([x+4,x+21,x+38].every(px=>[y+4,y+21,y+38].every(py=>!document.elementsFromPoint(px,py).some(el=>el!==host&&el.closest(occupied))))){
-     trigger.style.top='max('+y+'px, env(safe-area-inset-top))';trigger.style.left=x+'px';return
-    }
-   }
-  }
-  trigger.style.top='60px';trigger.style.right='12px'
+ const group=document.createElement('div')
+ group.setAttribute('role','group')
+ group.setAttribute('aria-label','Atlas tools')
+ group.className='atlas-utilities'
+ const score=document.querySelector('#atlas-score')
+ group.append(host)
+ if(score)group.append(score)
+ const slot=header?.querySelector('.utility,.cluster.end,.tools')||header
+ if(slot)slot.append(group)
+ else{
+  // Standalone embedded readers may have no masthead.
+  document.body.append(group)
+  Object.assign(group.style,{position:'fixed',zIndex:'90',top:'max(8px, env(safe-area-inset-top))',right:'max(10px, env(safe-area-inset-right))'})
  }
- addEventListener('resize',position)
- addEventListener('load',position)
- requestAnimationFrame(position)
- setTimeout(position,1300)
 })()

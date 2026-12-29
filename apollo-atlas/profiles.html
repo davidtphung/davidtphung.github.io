@@ -1,30 +1,32 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Flight profiles · Apollo Atlas</title><meta name="theme-color" content="#05090f"><meta property="og:title" content="Apollo and Artemis flight profiles"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png">
-<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/profiles-CEFBW68M.js"></script>
+<link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/profiles-BIdkHCsY.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
-  <link rel="modulepreload" crossorigin href="./assets/clocks-C8AJ2L6W.js">
-  <link rel="modulepreload" crossorigin href="./assets/extra-days-DL8vqY6L.js">
+  <link rel="modulepreload" crossorigin href="./assets/history-images-DxLQmZaz.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-a0DXMP-C.js">
+  <link rel="modulepreload" crossorigin href="./assets/history-C7lISN4y.js">
   <link rel="modulepreload" crossorigin href="./assets/early-events-CDBeAfZ6.js">
   <link rel="modulepreload" crossorigin href="./assets/three.core-C5BaIMQ3.js">
   <link rel="modulepreload" crossorigin href="./assets/three.module-DcPjSqlN.js">
-  <link rel="modulepreload" crossorigin href="./assets/leo-context-qigijuo1.js">
+  <link rel="modulepreload" crossorigin href="./assets/leo-context-Pxa6LM2a.js">
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-pack-Bzy8eFS_.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-Xb3pReGG.js">
-  <link rel="modulepreload" crossorigin href="./assets/orbit-BYr6kE_t.js">
-  <link rel="modulepreload" crossorigin href="./assets/mission-radio-pages-CUvrFmjv.js">
-  <link rel="modulepreload" crossorigin href="./assets/mission-radio-BH2ieF0I.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-Dc0k9Jkr.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-CLP99Zha.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-VPSX1W0J.js">
+  <link rel="modulepreload" crossorigin href="./assets/mission-radio-pages-DtYR0-l5.js">
+  <link rel="modulepreload" crossorigin href="./assets/mission-radio-DP7IpADD.js">
   <link rel="modulepreload" crossorigin href="./assets/observation-sky-links-CF7tOlku.js">
-  <link rel="modulepreload" crossorigin href="./assets/orbit-model-DtYiFHSo.js">
-  <link rel="modulepreload" crossorigin href="./assets/sky-studies-BM9Ws34W.js">
+  <link rel="modulepreload" crossorigin href="./assets/orbit-model-_QOru03C.js">
+  <link rel="modulepreload" crossorigin href="./assets/sky-studies-Bn5HNPfu.js">
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-B6XnUKhS.js">
   <link rel="modulepreload" crossorigin href="./assets/stereo14-DFnQeIvB.js">
   <link rel="modulepreload" crossorigin href="./assets/flight-plates-BQc14Y5T.js">
-  <link rel="modulepreload" crossorigin href="./assets/field-film-DuRlLyuY.js">
-  <link rel="modulepreload" crossorigin href="./assets/frame-context-BQDkv703.js">
+  <link rel="modulepreload" crossorigin href="./assets/photo-library-DmWCBrgo.js">
+  <link rel="modulepreload" crossorigin href="./assets/frame-context-CivaxS0J.js">
   <link rel="modulepreload" crossorigin href="./assets/local-scans-CZShSFZc.js">
-  <link rel="modulepreload" crossorigin href="./assets/scan-view-D8oOs_Rg.js">
+  <link rel="modulepreload" crossorigin href="./assets/scan-view-sDGL5EfJ.js">
+  <link rel="stylesheet" crossorigin href="./assets/history-VOSnevhD.css">
   <link rel="stylesheet" crossorigin href="./assets/mission-radio-Bi2HrBzZ.css">
   <link rel="stylesheet" crossorigin href="./assets/sky-studies-tCL-1SlK.css">
   <link rel="stylesheet" crossorigin href="./assets/scan-view-BN-2-JZW.css">
@@ -51,7 +53,7 @@
 <div id="tourInfo" role="status"></div>
 <div class="tourLinks"><a hidden id="tourDescent" href="./descent.html">Fly Eagle’s descent →</a><a hidden id="tourLanding"></a></div>
 </section>
-<div id="playback"><button id="start" aria-label="Play trajectory"></button><div><div id="reading"></div><canvas id="density" title="Timed photo density. Select a time to open the nearest frame." aria-hidden="true" hidden></canvas><input type="range" min="0" max="10000" id="scrub" aria-label="Position on flight path"></div><button id="frame">Moon fixed</button></div>
+<div id="playback"><button id="start" aria-label="Play trajectory" disabled></button><div><div id="reading"></div><canvas id="density" title="Timed photo density. Select a time to open the nearest frame." aria-hidden="true" hidden></canvas><input type="range" min="0" max="10000" id="scrub" value="0" aria-label="Position on flight path" disabled></div><button id="frame">Moon fixed</button></div>
 <section id="moments" hidden aria-label="Flight events">
 <div class="seqPick"><button id="rewindEvent" aria-label="Previous flight event">←</button><select id="seqEvent" aria-label="Choose a flight event"></select><button id="advanceEvent" aria-label="Next flight event">→</button>
 <select id="seqTime" aria-label="Flight playback rate"><option value="0">Overview</option><option value="1">1× speed</option><option value="10">10× speed</option><option value="60">60× speed</option><option value="600">600× speed</option></select></div>
