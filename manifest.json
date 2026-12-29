@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1515699,
-    "sha256": "741d072dfe7b2a2fe7736019d3b9d2d7799b450c67624f4e7de7651b6f5e2c86"
+    "bytes": 1527114,
+    "sha256": "2672781c084a8ff16fa34b6050735cfbe254ca1b6636fd65f96028a88f4c5ffc"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4610,6 +4610,17 @@
           "path": "spatial-identity-0.4b867d41f0b760c51030.bin",
           "length": 164341,
           "sha256": "4b867d41f0b760c510305f342a7673eb05d1d84a1776b1b3319501f7bc894d3c"
+        }
+      ]
+    },
+    "window-trials": {
+      "bytes": 32178,
+      "gzip": false,
+      "parts": [
+        {
+          "path": "window-trials-0.bad2d1561cc1790f41e3.bin",
+          "length": 32178,
+          "sha256": "bad2d1561cc1790f41e3d9f1510fd76063bececca43ac91b3002c1cdc58656bf"
         }
       ]
     },

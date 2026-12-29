@@ -1491,6 +1491,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Ledger · Five device inputs
+
+```text
+NLT143 RESEARCH · R12. Five generated files. No person, recording or pretrained weights. CPU tests of Universal Brain 0.1.1 and NeuroAI 0.5.0. Group fMRI template credits and license notices are included under Spatial identity.
+```
+
 ## Timing study · displayed event extracts
 
 ```text
