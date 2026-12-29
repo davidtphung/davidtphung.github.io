@@ -1396,6 +1396,101 @@ Gong et al. (2023), Natural Object Dataset (NOD) · doi:10.1038/s41597-023-02471
 Miller fingerflex, CC BY-SA 4.0 · Kalunga et al., CC0. NLT143 RESEARCH calculated aggregate voltage features and modeled changes in separate studies. No embeddings or trained weights. Keep the two Miller statements with all ECoG results.
 ```
 
+## Ledger · Spatial identity
+
+```text
+NLT143 RESEARCH · Human group reference. Derived aggregates and two example locations. No recording, group surface, individual transform or model weights. Keep notices with excerpts.
+
+HCP and Connectome Coordination Facility, HCP Pipelines. Copyright 2011-2021. No endorsement.
+
+Romuald A. Janik, hcp-utils. Copyright 2019.
+
+Glasser et al. (2016), A multi-modal parcellation of human cerebral cortex. https://doi.org/10.1038/nature18933
+
+Van Essen et al. (2012), Parcellations and hemispheric asymmetries of human cerebral cortex analyzed on surface-based atlases. https://doi.org/10.1093/cercor/bhr291
+
+TemplateFlow fsLR by Coalson, Glasser, Harms and Van Essen. Curated by Esteban.
+
+# HCP Pipelines
+
+## License (except for files/folders mentioned below in ["Other licenses"](#other-licenses)
+
+Human Connectome Project [Pipelines][Pipelines] = THIS SOFTWARE
+
+Copyright (c) 2011-2021 [The Human Connectome Project][HCP] and [The Connectome Coordination Facility][CCF]
+
+Redistribution and use in source and binary forms, with or without modification,
+is permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice,
+  this list of conditions, and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions, and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* The names of Washington University in St. Louis, the University of Minnesota,
+  Oxford University, the Human Connectome Project (or HCP), or any contributors
+  to this software may *not* be used to endorse or promote products derived
+  from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS
+OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+<!-- References -->
+
+[HCP]: https://www.humanconnectome.org
+[Pipelines]: https://github.com/Washington-University/HCPpipelines
+[CCF]: https://www.humanconnectome.org
+
+## Other licenses
+
+`global/matlab/@gifti` is copyright Guillaume Flandin, released under GPL v2+, see `global/matlab/@gifti/gifti-1.6/LICENCE`
+
+`global/matlab/cifti-matlab/@xmltreemod` is copyright Guillaume Flandin, released under LGPL v3+, see `global/matlab/cifti-matlab/@xmltreemod/LICENSE`
+
+`global/matlab/cifti-matlab/private/read_nifti2_hdr.m` is adapted from a file from ft_cifti, and is additionally copyright Robert Oostenveld, released under either BSD 2-clause or GPL v3+, see `global/matlab/cifti-matlab/LICENSE`
+
+`global/fsl/etc/matlab` is copyright The University of Oxford, released under BSD 2-clause, see `global/fsl/etc/matlab/LICENSE`
+
+`tICA/scripts/FastICA_25` is copyright Aalto University, released under GPL v2, see `tICA/scripts/FastICA_25/LICENSE`
+
+`tICA/scripts/icasso122` is copyright Juha Vesanto, Johan Himberg and the SOM toolbox programming team, released under GPL v2+, see `tICA/scripts/icasso122/README_license.txt`
+
+Compiled matlab binaries are released under some combination of these licenses, with some or all of the above copyright holders, as some of these matlab source files are compiled into them.
+
+
+MIT License
+
+Copyright (c) 2019 by Romuald A. Janik
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
 ## Timing study · displayed event extracts
 
 ```text
