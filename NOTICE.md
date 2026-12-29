@@ -2401,6 +2401,25 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
+## H01 · interneuron surfaces and preview
+
+```text
+# R75 · Credit, rights and changes
+
+**H01 human temporal cortex.** Lichtman laboratory at Harvard University and the Connectomics team at Google. Shapson-Coe A, Januszewski M, Berger DR, et al. *A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution.* Science 384, eadk4858 (2024). [Paper](https://doi.org/10.1126/science.adk4858) · [H01 release](https://h01-release.storage.googleapis.com/landing.html) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+**Public derivative.** Amy Sterling, 2026. [Source revision bcd084a](https://github.com/Dr-Ayax-Cucatto/neurobiologia/tree/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36) · [Exporter](https://github.com/Dr-Ayax-Cucatto/neurobiologia/blob/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36/scripts/fetch_h01.py) · [Original notice](../neurite_source/raw/LICENSE.txt). The unsigned author revision credits AI assistance. Its software uses MIT. The file-specific notice for `data/` and `meshes/` directs users to the H01 terms. The original bucket was unavailable in earlier review. The retained [R57 data review](../neurite_source/NOTICE.md), [H01 release evidence](../../micro/sources.json) and [geometry evidence](../../tissue/sources.json) identify CC BY 4.0. The same H01 terms apply to the geometry and derived buffers here.
+
+**Related source records.** BaxterAI, BAI LocalConnectome, supplied a published copy of the H01 soma table. Byeongsoo Kang’s H01 comparison provided an independent tabulation of labels and role counts. InquilineKea’s proofread source supplied the original role table used in the existing R42 local arrays. See [H01 notices and exact revisions](../h01/NOTICE.md) and the [proofread source notice](../../tissue/NOTICE.md). The auxiliary author totals are retained only to disclose disagreements. No third-party interpretation of physiology or connectivity is adopted.
+
+**Changes.** The author exported H01 `gs://h01-release/data/20210601/proofread_104` LOD 3 positions from nanometers to micrometers and compressed the meshes using Draco at 14 position bits. Brainweave selected a separate set by source soma type, original layer label and proximity to existing somas. Raw files remain unchanged. Decoded binaries preserve the original coordinate origin, Float32 positions and original decoded order of retained triangles. Exactly collapsed triangles are omitted from drawing. The accompanying evidence preserves their zero-based ordinals. Indices use unsigned 32-bit words. Gzip changes transport only. Omitted positions, classification errors, true tissue boundaries and physiological interpretation are unknown.
+
+Keep the source credit, terms link, original revision, recorded changes and limitations with redistributed geometry. Neither the H01 teams nor the derivative authors endorse this viewer.
+
+
+Brainweave shortened the 15 additional modeled surfaces using connected vertex groups inside 3 µm cubes. Each endpoint is an original vertex. Most links join groups. They do not represent intercellular connections. Selecting a cell restores its supplied triangles. Three named inputs lie outside their mesh bounds. Original centers and duplicates are preserved.
+```
+
 ## H01 · sampled surfaces and overview
 
 ```text

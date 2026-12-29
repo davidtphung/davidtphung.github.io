@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1929461,
-    "sha256": "c0734ea7aa8ec01ad8af0a459ea5a1b6fe86ea1827365e6ddd406bf6f4d2b3d9"
+    "bytes": 1948051,
+    "sha256": "5a7076b4cacbf696f9c66b4980ce315295115c67689f21b87ad051aad8756ea5"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4933,13 +4933,13 @@
       ]
     },
     "expansion-log": {
-      "bytes": 14684,
+      "bytes": 24297,
       "gzip": true,
       "parts": [
         {
-          "path": "expansion-log-0.c5b83f49526d781abd51.bin",
-          "length": 14684,
-          "sha256": "c5b83f49526d781abd51bf4dd1c585704255c6bce7ddbf93c299c07a1c361fcc"
+          "path": "expansion-log-0.22d7b118c33e78d29cd2.bin",
+          "length": 24297,
+          "sha256": "22d7b118c33e78d29cd255670ab8d91567db6274bf48b8b93d66cf4e1d27c328"
         }
       ]
     },
@@ -5556,6 +5556,347 @@
           "path": "ridge-4522237537-0.e715ace842b011ee151d.bin",
           "length": 38382,
           "sha256": "e715ace842b011ee151d9b88eae852a650d140bd679442eb8c0a58e2d1512ce2"
+        }
+      ]
+    },
+    "interneuron-evidence": {
+      "bytes": 9471,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-evidence-0.4fe02c3ff19b562da580.bin",
+          "length": 9471,
+          "sha256": "4fe02c3ff19b562da580b5da967bb16f267898c1675eff504ced916222487596"
+        }
+      ]
+    },
+    "interneuron-2325998949": {
+      "bytes": 104129,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-2325998949-0.4e416b3eefe3daf5ccf5.bin",
+          "length": 104129,
+          "sha256": "4e416b3eefe3daf5ccf5748f1680a80807132fc789c191dd0ad77fb71eaaeb3d"
+        }
+      ]
+    },
+    "ridge-2325998949": {
+      "bytes": 27503,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-2325998949-0.de0dec0bf6fa6ec374fe.bin",
+          "length": 27503,
+          "sha256": "de0dec0bf6fa6ec374fe2b26f65697954450e98e2df9543689cea9d660501050"
+        }
+      ]
+    },
+    "interneuron-4830551047": {
+      "bytes": 122120,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-4830551047-0.43060ea88a3b381294b3.bin",
+          "length": 122120,
+          "sha256": "43060ea88a3b381294b3efdc811241728be384cced9c7d22de0dba40f2afa415"
+        }
+      ]
+    },
+    "ridge-4830551047": {
+      "bytes": 32228,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4830551047-0.5e28f78d3c61cfdd9e22.bin",
+          "length": 32228,
+          "sha256": "5e28f78d3c61cfdd9e22a12caad95fee2b6f065a4dfd0a7422471faedeab1fde"
+        }
+      ]
+    },
+    "interneuron-4711641825": {
+      "bytes": 84232,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-4711641825-0.4572a467168c4fb19cb1.bin",
+          "length": 84232,
+          "sha256": "4572a467168c4fb19cb1d03ca916b2ef2d93b548fb2af41d3e1e1c1aa01923b8"
+        }
+      ]
+    },
+    "ridge-4711641825": {
+      "bytes": 22724,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4711641825-0.b40a1ed6c4772f951b41.bin",
+          "length": 22724,
+          "sha256": "b40a1ed6c4772f951b41651c5f170491a76ef80c26158b7afa364ea7adef87f4"
+        }
+      ]
+    },
+    "interneuron-2889815798": {
+      "bytes": 320826,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-2889815798-0.faadd0992646020a1764.bin",
+          "length": 320826,
+          "sha256": "faadd0992646020a17640788f6dda53b7f02968f5713354ef17096382a2d694b"
+        }
+      ]
+    },
+    "ridge-2889815798": {
+      "bytes": 76285,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-2889815798-0.2ac890303d630484d6b2.bin",
+          "length": 76285,
+          "sha256": "2ac890303d630484d6b20600b2e3fecd38228826b896a5e432fa941708347d72"
+        }
+      ]
+    },
+    "interneuron-4476359994": {
+      "bytes": 176866,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-4476359994-0.be79023c2bcc4ecfb3ff.bin",
+          "length": 176866,
+          "sha256": "be79023c2bcc4ecfb3ffe69a966f2cb74dd9d8b02e745b409c1cb1380219bcbd"
+        }
+      ]
+    },
+    "ridge-4476359994": {
+      "bytes": 41818,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4476359994-0.a91c9558a52021cc4304.bin",
+          "length": 41818,
+          "sha256": "a91c9558a52021cc43049b606771f6680a95077e5b1408d3c39aaeeb84a5a867"
+        }
+      ]
+    },
+    "interneuron-4467761196": {
+      "bytes": 85503,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-4467761196-0.69250b5f10776972cd60.bin",
+          "length": 85503,
+          "sha256": "69250b5f10776972cd6023007d47b8f5c3173b7db33cb38b7ec978483dbba4f9"
+        }
+      ]
+    },
+    "ridge-4467761196": {
+      "bytes": 23626,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4467761196-0.ce487eeefff57f851416.bin",
+          "length": 23626,
+          "sha256": "ce487eeefff57f851416cebfef5f662b5b27ee74582d5182095dbbace12beffb"
+        }
+      ]
+    },
+    "interneuron-3680152874": {
+      "bytes": 89514,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-3680152874-0.0a5d37810811da539721.bin",
+          "length": 89514,
+          "sha256": "0a5d37810811da539721ba6c30601a345e8831d4222806e46dcd4d6564460963"
+        }
+      ]
+    },
+    "ridge-3680152874": {
+      "bytes": 24306,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-3680152874-0.ea23eb996586457ef6f8.bin",
+          "length": 24306,
+          "sha256": "ea23eb996586457ef6f813d647530be1794b65b4c40bbb315dc09118e3edbd38"
+        }
+      ]
+    },
+    "interneuron-5061320552": {
+      "bytes": 332109,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-5061320552-0.2e6b9f0c634624b759e4.bin",
+          "length": 332109,
+          "sha256": "2e6b9f0c634624b759e486ac03b31febeda21b9c6101859ed70579d460d66320"
+        }
+      ]
+    },
+    "ridge-5061320552": {
+      "bytes": 77145,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5061320552-0.8946f5a3cf9b29be7b4e.bin",
+          "length": 77145,
+          "sha256": "8946f5a3cf9b29be7b4eb27002c146b3325c771bb18db6a7511a79a83f3f1177"
+        }
+      ]
+    },
+    "interneuron-5060444657": {
+      "bytes": 203061,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-5060444657-0.a6aeb187f3ded7cf0716.bin",
+          "length": 203061,
+          "sha256": "a6aeb187f3ded7cf0716c6de1e931f8e98591a5ec013d61fa9b844529ffed162"
+        }
+      ]
+    },
+    "ridge-5060444657": {
+      "bytes": 49506,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5060444657-0.4f5b775f0e9f6988e85e.bin",
+          "length": 49506,
+          "sha256": "4f5b775f0e9f6988e85e9ec91038b22537431217f55b40fc75feefe92c757de9"
+        }
+      ]
+    },
+    "interneuron-4853956860": {
+      "bytes": 104133,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-4853956860-0.57bd0bbcb5f0f44dabb2.bin",
+          "length": 104133,
+          "sha256": "57bd0bbcb5f0f44dabb24ffb52bb2507311bce82b0eca36e0c5b15b69d1b1bac"
+        }
+      ]
+    },
+    "ridge-4853956860": {
+      "bytes": 25485,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4853956860-0.eb6820c4cb3827ea31b5.bin",
+          "length": 25485,
+          "sha256": "eb6820c4cb3827ea31b5e6e88f7ef42fef4208e1b72b91b90fbe9f9278312a31"
+        }
+      ]
+    },
+    "interneuron-1787105373": {
+      "bytes": 91760,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-1787105373-0.20b37d92a542a1995657.bin",
+          "length": 91760,
+          "sha256": "20b37d92a542a1995657b408b0dfaafc1b730cf84534097a379b21a999d7365c"
+        }
+      ]
+    },
+    "ridge-1787105373": {
+      "bytes": 23832,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-1787105373-0.a09bd40f951f40d747ea.bin",
+          "length": 23832,
+          "sha256": "a09bd40f951f40d747ea6ef01cbef70861c8e4c08dda78484df432501c0d5cfb"
+        }
+      ]
+    },
+    "interneuron-5805562981": {
+      "bytes": 130851,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-5805562981-0.9ac180f97d964e419e43.bin",
+          "length": 130851,
+          "sha256": "9ac180f97d964e419e43c88ac83fa1fd8fc83ad88104ce8d506177612a42fd3e"
+        }
+      ]
+    },
+    "ridge-5805562981": {
+      "bytes": 31073,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5805562981-0.bcdf0984b5e2803be394.bin",
+          "length": 31073,
+          "sha256": "bcdf0984b5e2803be3948513ab80d0939623f739ff0c975154ed7ec0630146da"
+        }
+      ]
+    },
+    "interneuron-4420044370": {
+      "bytes": 58341,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-4420044370-0.062c68d93c1ad568e771.bin",
+          "length": 58341,
+          "sha256": "062c68d93c1ad568e77107a306a258791366610b7c6838620be6af12bb8e1f5d"
+        }
+      ]
+    },
+    "ridge-4420044370": {
+      "bytes": 15552,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4420044370-0.e62b92e053e321c0e435.bin",
+          "length": 15552,
+          "sha256": "e62b92e053e321c0e435c295ecef7471737c24ac1e49dacd8bba27159ea68711"
+        }
+      ]
+    },
+    "interneuron-2451406889": {
+      "bytes": 43501,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-2451406889-0.8772421153c01c54787f.bin",
+          "length": 43501,
+          "sha256": "8772421153c01c54787f671e1d78141e6e56f168baae855a458d39dea1d288f0"
+        }
+      ]
+    },
+    "ridge-2451406889": {
+      "bytes": 11686,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-2451406889-0.b29b6fdfd470ea676856.bin",
+          "length": 11686,
+          "sha256": "b29b6fdfd470ea67685663608b42180a742ee473811aee7ff75748b2f797b7d6"
+        }
+      ]
+    },
+    "interneuron-4125702786": {
+      "bytes": 150869,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "interneuron-4125702786-0.2f04ae3db0e86d961b66.bin",
+          "length": 150869,
+          "sha256": "2f04ae3db0e86d961b6637047f075fc248fd8fef14387c9d9c1d7cf90467b876"
+        }
+      ]
+    },
+    "ridge-4125702786": {
+      "bytes": 38759,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4125702786-0.14c162c598fc053c0108.bin",
+          "length": 38759,
+          "sha256": "14c162c598fc053c01085817a1bdf640ab04aa434d0f92970d7815c22015867c"
         }
       ]
     },
