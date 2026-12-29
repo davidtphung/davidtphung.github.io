@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1947831,
-    "sha256": "f04e091977cefe5b2d1d1aa956ece3bc774512a283d331d987538941e361a163"
+    "bytes": 1993896,
+    "sha256": "e6e128884cff8110a466866bf453a79bf9e68bc60f5462d1aa7af2894ba74686"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4933,13 +4933,13 @@
       ]
     },
     "expansion-log": {
-      "bytes": 33409,
+      "bytes": 35843,
       "gzip": true,
       "parts": [
         {
-          "path": "expansion-log-0.b2563a2ceb9f3d623708.bin",
-          "length": 33409,
-          "sha256": "b2563a2ceb9f3d623708a6ae9cf8df20669291071beffb91be982dd58cf66a8b"
+          "path": "expansion-log-0.3fad514b9bf6a5813133.bin",
+          "length": 35843,
+          "sha256": "3fad514b9bf6a58131332ce0dfab9641a63339a9412e25fc9ad750111650eda3"
         }
       ]
     },
