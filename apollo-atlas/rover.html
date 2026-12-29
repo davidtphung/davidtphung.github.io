@@ -1,12 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-B5bhzQMr.js"></script>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-DoY0AdvM.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-CI6Gzno1.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-BYy8xz0B.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-B3qQh21W.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-CZxIu9l3.js">
   <link rel="modulepreload" crossorigin href="./assets/world-expedition-BvCZKZza.js">
-  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CRYW2n2K.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-foil-Dv5d2QdQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-CO1RZhCW.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-shader-DoBQuwbQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-BQQqmgIx.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-foil-gUq7g6Ee.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-fRZYzAfy.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-contact-PpwZxYbN.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-BCnOFjrm.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-BqSd7uwv.js">
   <link rel="modulepreload" crossorigin href="./assets/leo-context-DKXKZuLO.js">
   <link rel="modulepreload" crossorigin href="./assets/history-images-DxLQmZaz.js">
@@ -14,17 +15,17 @@
   <link rel="modulepreload" crossorigin href="./assets/fflate.module-C6rg_abw.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-Dc0k9Jkr.js">
   <link rel="modulepreload" crossorigin href="./assets/data-CdeGFrXx.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-terrain-TGtmylI-.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-DPiQSAe0.js">
   <link rel="modulepreload" crossorigin href="./assets/world-replay-BZLi7mDH.js">
   <link rel="modulepreload" crossorigin href="./assets/world-hardware-data-ClLzhLdi.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-hardware-DUXbgABd.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-hardware-klLBUjmY.js">
   <link rel="modulepreload" crossorigin href="./assets/optical-overlay-jDi-FTMu.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracking-oPzp7xUz.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracking-CXz4hObZ.js">
   <link rel="stylesheet" crossorigin href="./assets/history-VOSnevhD.css">
-  <link rel="stylesheet" crossorigin href="./assets/world-hardware-BS_rkuhW.css">
+  <link rel="stylesheet" crossorigin href="./assets/world-hardware-Dd-rz6WC.css">
   <link rel="stylesheet" crossorigin href="./assets/optical-overlay-bM0s-5_w.css">
   <link rel="stylesheet" crossorigin href="./assets/world-tracking-DkFD3V4Y.css">
-  <link rel="stylesheet" crossorigin href="./assets/rover-CPfrkapC.css">
+  <link rel="stylesheet" crossorigin href="./assets/rover-COPJt-fN.css">
   <link rel="stylesheet" crossorigin href="./assets/byline-D04V-Zwo.css">
 </head>
 <body class="drive">
@@ -53,6 +54,8 @@
       <button type="button" data-cam-mode="wheel">Wheel</button>
       <button type="button" data-cam-mode="plate" title="Raised wheel angle (U)">Raised</button>
       <button type="button" data-cam-mode="wide">Wide</button>
+      <button type="button" data-cam-mode="driver" title="Focus on the driver’s visor (I)">Driver</button>
+      <button type="button" data-cam-mode="crew" title="Focus on the second seat (I)">Crew</button>
     </div>
     <button type="button" id="watchFilm" title="Site film (K)">
      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3Zm0 4h18M7 5l2.5 4m3-4L15 9m-5 2.8 4 2.1-4 2.3Z"/></svg>
@@ -85,8 +88,8 @@
     </div>
     <h2 id="instructions">Field guide</h2>
     <p>Follow the gold marker through three gates. Slide across the steering arrows for fine turns. Drag the view to look around. Double-tap the terrain to recenter. Use Track for a moving shot or Wheel to inspect the right rear tire and its tracks. Ride starts a guided run from the lander. Steer, brake or accelerate to take over at any time.</p>
-    <p>Wide frames the rover and lander. Review drive replays up to two minutes of your own practice. Scrub to inspect the tracks or download a CSV of vehicle and wheel readings. Restart clears the run.</p>
-    <dl><dt>Site film</dt><dd>K</dd><dt>Review or return</dt><dd>T</dd><dt>Raised wheel camera</dt><dd>U</dd><dt>Wide camera</dt><dd>F</dd><dt>Ride or pause</dt><dd>P</dd><dt>Surface or voxel</dt><dd>B</dd><dt>Drive</dt><dd>Arrows or WASD</dd><dt>Brake</dt><dd>Space</dd><dt>Cockpit or chase</dt><dd>C</dd><dt>Tracking camera</dt><dd>V</dd><dt>Wheel camera</dt><dd>X</dd><dt>Fender · 16 &amp; 17</dt><dd>O</dd><dt>Rover sound</dt><dd>M</dd><dt>Mission audio</dt><dd>J</dd><dt>Instruments</dt><dd>H</dd><dt>Restart</dt><dd>R</dd></dl>
+    <p>Driver and Crew follow the helmets. Drag to change the angle. Steering returns to Chase. Wide frames the rover and lander. Review drive replays up to two minutes of your own practice. Scrub to inspect the tracks or download a CSV of vehicle and wheel readings. Restart clears the run.</p>
+    <dl><dt>Driver, crew, chase</dt><dd>I</dd><dt>Site film</dt><dd>K</dd><dt>Review or return</dt><dd>T</dd><dt>Raised wheel camera</dt><dd>U</dd><dt>Wide camera</dt><dd>F</dd><dt>Ride or pause</dt><dd>P</dd><dt>Surface or voxel</dt><dd>B</dd><dt>Drive</dt><dd>Arrows or WASD</dd><dt>Brake</dt><dd>Space</dd><dt>Cockpit or chase</dt><dd>C</dd><dt>Tracking camera</dt><dd>V</dd><dt>Wheel camera</dt><dd>X</dd><dt>Fender · 16 &amp; 17</dt><dd>O</dd><dt>Rover sound</dt><dd>M</dd><dt>Mission audio</dt><dd>J</dd><dt>Instruments</dt><dd>H</dd><dt>Restart</dt><dd>R</dd></dl>
     <p><a id="driveReplay"></a></p><p><a id="driveWalk">Explore on foot</a></p>
     <a id="pan">See site panoramas ↗</a>
     <p>Standard gamepad · Left stick to steer, triggers to drive or reverse, south button to brake, north button to change the view.</p>
