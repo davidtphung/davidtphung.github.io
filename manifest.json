@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1981971,
-    "sha256": "3565de26b8e2b279749fd3da009120f11232863c82f44bba80e3f3dd4d46dd26"
+    "bytes": 1929461,
+    "sha256": "c0734ea7aa8ec01ad8af0a459ea5a1b6fe86ea1827365e6ddd406bf6f4d2b3d9"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4778,6 +4778,864 @@
         }
       ]
     },
+    "neurite-4711567524": {
+      "bytes": 1035406,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-4711567524-0.e5949b0adc4d5779bd8d.bin",
+          "length": 1035406,
+          "sha256": "e5949b0adc4d5779bd8d92ecc4d0ee6e4429de12531442d30df357665e7e6b0e"
+        }
+      ]
+    },
+    "neurite-layer1": {
+      "bytes": 90198,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-layer1-0.d06ec60474c60bbb46c7.bin",
+          "length": 90198,
+          "sha256": "d06ec60474c60bbb46c70385361fbf7f15aa764957365ded7ce4117d45927e0a"
+        }
+      ]
+    },
+    "neurite-layer2": {
+      "bytes": 167637,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-layer2-0.cbde3f34aa313606a2f9.bin",
+          "length": 167637,
+          "sha256": "cbde3f34aa313606a2f9b9e32ba22e74e068c166ef2ffe86e681f4a09fcbeecd"
+        }
+      ]
+    },
+    "neurite-layer3": {
+      "bytes": 128155,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-layer3-0.6c7e6a3d1050c4a51df0.bin",
+          "length": 128155,
+          "sha256": "6c7e6a3d1050c4a51df022ce1d40ec0d66acb219b14b2d4c2ce9deb6992425de"
+        }
+      ]
+    },
+    "neurite-layer4": {
+      "bytes": 121808,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-layer4-0.5ddcbaa8711a613f923f.bin",
+          "length": 121808,
+          "sha256": "5ddcbaa8711a613f923f53477daab1f9b5974dfd58521c3e2907db6a83121411"
+        }
+      ]
+    },
+    "neurite-layer5": {
+      "bytes": 135698,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-layer5-0.ab67e1cbbc8f26ce2f0e.bin",
+          "length": 135698,
+          "sha256": "ab67e1cbbc8f26ce2f0e4f9fd15d784078fa5d0b69a2c5489006bc172e149dbb"
+        }
+      ]
+    },
+    "neurite-layer6": {
+      "bytes": 122536,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-layer6-0.7266c8a67620ebd28014.bin",
+          "length": 122536,
+          "sha256": "7266c8a67620ebd280149eedc3aaae5e4087dfc444d933646c299a23bce93323"
+        }
+      ]
+    },
+    "neurite-white-matter": {
+      "bytes": 46520,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "neurite-white-matter-0.f118aa9299368df16947.bin",
+          "length": 46520,
+          "sha256": "f118aa9299368df169476b78d6ae3d9f043c6c3d871b55514ac4d275d581b084"
+        }
+      ]
+    },
+    "mni-axial-0": {
+      "bytes": 54601,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "mni-axial-0-0.81899d87a0e909ca6836.bin",
+          "length": 54601,
+          "sha256": "81899d87a0e909ca683603cce738b8f93fe4d41673c5bc508ec3bb3b6cdae9ad"
+        }
+      ]
+    },
+    "mni-axial-1": {
+      "bytes": 79076,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "mni-axial-1-0.743d222839620d58e78a.bin",
+          "length": 79076,
+          "sha256": "743d222839620d58e78af41680fc4d62ea89b71c69dee2a165fd44e090dd3015"
+        }
+      ]
+    },
+    "mni-axial-2": {
+      "bytes": 21312,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "mni-axial-2-0.5a42953abe3f60936752.bin",
+          "length": 21312,
+          "sha256": "5a42953abe3f60936752c74de28ba7e7ecb6f51b3f571d5eb9a30eb9d3a00897"
+        }
+      ]
+    },
+    "mni-axial-3": {
+      "bytes": 5774,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "mni-axial-3-0.4a94e09a8108277121b8.bin",
+          "length": 5774,
+          "sha256": "4a94e09a8108277121b8bde9294274bcbec140a9ce52813425a954590508d1fc"
+        }
+      ]
+    },
+    "mni-volume-2": {
+      "bytes": 817259,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "mni-volume-2-0.3af540ac65102f9853f7.bin",
+          "length": 817259,
+          "sha256": "3af540ac65102f9853f71b6c30fdcd76d0f0e62da7ddacf6ba183d0a8d39de5c"
+        }
+      ]
+    },
+    "mni-volume-3": {
+      "bytes": 125842,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "mni-volume-3-0.e58ef04653689d0689bb.bin",
+          "length": 125842,
+          "sha256": "e58ef04653689d0689bb5f2f6fea4616ef67de849c35ee31aaed2723f10805c9"
+        }
+      ]
+    },
+    "expansion-log": {
+      "bytes": 14684,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "expansion-log-0.c5b83f49526d781abd51.bin",
+          "length": 14684,
+          "sha256": "c5b83f49526d781abd51bf4dd1c585704255c6bce7ddbf93c299c07a1c361fcc"
+        }
+      ]
+    },
+    "cohort-metadata": {
+      "bytes": 10891,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-metadata-0.f02374bf1520572414aa.bin",
+          "length": 10891,
+          "sha256": "f02374bf1520572414aa31df5d7d9552247603c15a2a9ad8cc90a67fb510b8ef"
+        }
+      ]
+    },
+    "cohort-5136107765": {
+      "bytes": 792218,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5136107765-0.9e1b6657bb10a61617ef.bin",
+          "length": 792218,
+          "sha256": "9e1b6657bb10a61617ef274a35803f2ee9c0502c0ef1dc310d15032ef41659dc"
+        }
+      ]
+    },
+    "cohort-5352961465": {
+      "bytes": 749526,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5352961465-0.0899601a890736d1ed51.bin",
+          "length": 749526,
+          "sha256": "0899601a890736d1ed517164568939407c8de4b8fd18615135d1ff73a2b38e79"
+        }
+      ]
+    },
+    "cohort-4157825456": {
+      "bytes": 954550,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4157825456-0.a30bfbaecf6bbd913aed.bin",
+          "length": 954550,
+          "sha256": "a30bfbaecf6bbd913aed9ee85c799624b9eee64185adc1fe976d31528e1ca084"
+        }
+      ]
+    },
+    "cohort-5654281423": {
+      "bytes": 692379,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5654281423-0.57e646aa7f8d59fff29c.bin",
+          "length": 692379,
+          "sha256": "57e646aa7f8d59fff29cd40e6bbb4152f7810071e2d5744d3c98ae3a806e24d1"
+        }
+      ]
+    },
+    "cohort-3519995546": {
+      "bytes": 527820,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-3519995546-0.c14183e45d2158e21e66.bin",
+          "length": 527820,
+          "sha256": "c14183e45d2158e21e66ef99935e3f8fd57548da60b2e8681d794a62d04bc42d"
+        }
+      ]
+    },
+    "cohort-4873639924": {
+      "bytes": 1403829,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4873639924-0.ac0ea722e5ff77bde120.bin",
+          "length": 1403829,
+          "sha256": "ac0ea722e5ff77bde120ef32feca2c2c1ef621764f5649937f437672822f2f2e"
+        }
+      ]
+    },
+    "cohort-4668874666": {
+      "bytes": 405997,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4668874666-0.fe9e9f219dd670b1d7f3.bin",
+          "length": 405997,
+          "sha256": "fe9e9f219dd670b1d7f3be33759e9414ab4103ec16aa3650da0a6bc7c000234a"
+        }
+      ]
+    },
+    "cohort-4607885827": {
+      "bytes": 221835,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4607885827-0.b2b851b95baae20d9ba6.bin",
+          "length": 221835,
+          "sha256": "b2b851b95baae20d9ba6db7b24cf70de727caef11c77e47bfab49e46ab8dac2f"
+        }
+      ]
+    },
+    "cohort-5319188363": {
+      "bytes": 444645,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5319188363-0.aff8371275211cebfd58.bin",
+          "length": 444645,
+          "sha256": "aff8371275211cebfd58b922bbc0f2ac0fa7fcd32cc15c0d0ef011d5285fd7fc"
+        }
+      ]
+    },
+    "cohort-4365276903": {
+      "bytes": 220682,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4365276903-0.5c30e8272554c40dc4e0.bin",
+          "length": 220682,
+          "sha256": "5c30e8272554c40dc4e0ef1c92c5acd8b20fec6ffb75a0c675c916f23136e6f0"
+        }
+      ]
+    },
+    "cohort-4188575291": {
+      "bytes": 640528,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4188575291-0.4b3bd6ca186e70677acf.bin",
+          "length": 640528,
+          "sha256": "4b3bd6ca186e70677acf89ea5dae658dee2b5c4a0d6040d3b63a5aa9ff681ef0"
+        }
+      ]
+    },
+    "cohort-5687162964": {
+      "bytes": 353168,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5687162964-0.b5e2e04c291d1df4c93b.bin",
+          "length": 353168,
+          "sha256": "b5e2e04c291d1df4c93bac9a37f21ec75893e6052fed6fc5ce5fda7f90ce8cda"
+        }
+      ]
+    },
+    "cohort-4039221194": {
+      "bytes": 586586,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4039221194-0.cafb81b2989732f2e7d5.bin",
+          "length": 586586,
+          "sha256": "cafb81b2989732f2e7d558f3bc1ac70a99f4d0199b529c41ee42b1caf8bd10b3"
+        }
+      ]
+    },
+    "cohort-4932057570": {
+      "bytes": 204400,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4932057570-0.8fca50238ff597293c53.bin",
+          "length": 204400,
+          "sha256": "8fca50238ff597293c53c9f13b9c11f38a63c7190af95696104793033ed73fc4"
+        }
+      ]
+    },
+    "cohort-4582188328": {
+      "bytes": 783997,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4582188328-0.86709b221e3667d414f6.bin",
+          "length": 783997,
+          "sha256": "86709b221e3667d414f6d6a93ebb63a634d9adee248b8e1551db6137f5ec139d"
+        }
+      ]
+    },
+    "cohort-5439194879": {
+      "bytes": 223061,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5439194879-0.c893225e704f88b47c00.bin",
+          "length": 223061,
+          "sha256": "c893225e704f88b47c004a722507148b18f7a9ead31005c6813b5f472ef12bf3"
+        }
+      ]
+    },
+    "cohort-5015035926": {
+      "bytes": 863335,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5015035926-0.31a3db0ccda12889d1ef.bin",
+          "length": 863335,
+          "sha256": "31a3db0ccda12889d1efa2ef8ccc3c50b976c4071c7e95a8d30d44e00f04a3bc"
+        }
+      ]
+    },
+    "cohort-4437316933": {
+      "bytes": 287085,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4437316933-0.a841d1ecc998a27bdecb.bin",
+          "length": 287085,
+          "sha256": "a841d1ecc998a27bdecbfbc6f4f463494be9839e03317f97317a5da999b6139f"
+        }
+      ]
+    },
+    "cohort-3329117097": {
+      "bytes": 790593,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-3329117097-0.38394d55b5cc63212ab7.bin",
+          "length": 790593,
+          "sha256": "38394d55b5cc63212ab7522b5f225bcc83018855f372ec7a4437597526b83691"
+        }
+      ]
+    },
+    "cohort-5832764277": {
+      "bytes": 926081,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-5832764277-0.b890a0e68b2d99a485b9.bin",
+          "length": 926081,
+          "sha256": "b890a0e68b2d99a485b9cc872d475b81b5f4fed90183c8201c30bb31ce4b1c76"
+        }
+      ]
+    },
+    "cohort-3470629528": {
+      "bytes": 631324,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-3470629528-0.d98027277a327c79afea.bin",
+          "length": 631324,
+          "sha256": "d98027277a327c79afeaa05437edce8c80f522fee51115bf28b8b7c4cf490d95"
+        }
+      ]
+    },
+    "cohort-4554213569": {
+      "bytes": 305951,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4554213569-0.92dca1ac56640e2fd5c2.bin",
+          "length": 305951,
+          "sha256": "92dca1ac56640e2fd5c25e6bcd0e6421a5190770ed6d56fab6cb789f49a7daaa"
+        }
+      ]
+    },
+    "cohort-2103991145": {
+      "bytes": 628801,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-2103991145-0.30d6a34c86773b9a8013.bin",
+          "length": 628801,
+          "sha256": "30d6a34c86773b9a801333ce378e493a414e147b923aaaf845e209a6de833867"
+        }
+      ]
+    },
+    "cohort-3955003482": {
+      "bytes": 1315091,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-3955003482-0.279f26ac071850fdea77.bin",
+          "length": 1315091,
+          "sha256": "279f26ac071850fdea779025f716f00b22f27129cbfe8f39498ca5fc3851181f"
+        }
+      ]
+    },
+    "cohort-3178243558": {
+      "bytes": 86233,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-3178243558-0.0098a9c65c15c647e62c.bin",
+          "length": 86233,
+          "sha256": "0098a9c65c15c647e62cbafd9236721269b3a339cc605aec38e3d6676d6a7d9c"
+        }
+      ]
+    },
+    "cohort-3111823553": {
+      "bytes": 334375,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-3111823553-0.d67257fe2fc3b1163847.bin",
+          "length": 334375,
+          "sha256": "d67257fe2fc3b11638470c247c3950a8123ae56ce0e8382d70b4dcb710220407"
+        }
+      ]
+    },
+    "cohort-4522237537": {
+      "bytes": 305331,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "cohort-4522237537-0.60560c6e518a2ee48be9.bin",
+          "length": 305331,
+          "sha256": "60560c6e518a2ee48be9fcc9b04fbca14bff6dfec7e045f2c5a3a1cc9d2c14aa"
+        }
+      ]
+    },
+    "ridge-5136107765": {
+      "bytes": 90736,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5136107765-0.40b40bf5e2d214321681.bin",
+          "length": 90736,
+          "sha256": "40b40bf5e2d2143216812ce25eb972268611d43e89b37d998861ef0851269a54"
+        }
+      ]
+    },
+    "ridge-4711567524": {
+      "bytes": 116684,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4711567524-0.96b92269c38f23433a68.bin",
+          "length": 116684,
+          "sha256": "96b92269c38f23433a680c10627b105d8bc204d27925ed8cc0cfdc32cc92a560"
+        }
+      ]
+    },
+    "ridge-5352961465": {
+      "bytes": 88395,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5352961465-0.2a41d96c252c54ce90d8.bin",
+          "length": 88395,
+          "sha256": "2a41d96c252c54ce90d874f13f5179a3397202a431d29e2b2c9cd0adb7c03701"
+        }
+      ]
+    },
+    "ridge-4157825456": {
+      "bytes": 112054,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4157825456-0.f6694117f8d5868ed472.bin",
+          "length": 112054,
+          "sha256": "f6694117f8d5868ed472ce18b3a4c25ad358bcf0804a9a057452905456b28b4e"
+        }
+      ]
+    },
+    "ridge-5654281423": {
+      "bytes": 77780,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5654281423-0.d6b2abe47255e1011019.bin",
+          "length": 77780,
+          "sha256": "d6b2abe47255e10110193ef32f7959789fe1e217782e9dc7e9059da36320b1e9"
+        }
+      ]
+    },
+    "ridge-3519995546": {
+      "bytes": 60051,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-3519995546-0.d0f0e1735b30648ab50c.bin",
+          "length": 60051,
+          "sha256": "d0f0e1735b30648ab50c3354045545683fa51a285f933acc30bb421794664255"
+        }
+      ]
+    },
+    "ridge-4873639924": {
+      "bytes": 154860,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4873639924-0.b11e3f38c0f2f90c7294.bin",
+          "length": 154860,
+          "sha256": "b11e3f38c0f2f90c729453904e51d5e5cb00829c12b2fb66725c7e4366189738"
+        }
+      ]
+    },
+    "ridge-4668874666": {
+      "bytes": 50023,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4668874666-0.31cf96d71138c5547dd8.bin",
+          "length": 50023,
+          "sha256": "31cf96d71138c5547dd8891f9eefd898e6a4c0a7b230bb43ec6ccd90211bad32"
+        }
+      ]
+    },
+    "ridge-4607885827": {
+      "bytes": 25379,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4607885827-0.094ff7ec41b8a805d371.bin",
+          "length": 25379,
+          "sha256": "094ff7ec41b8a805d371fe2884a392d5270fddd4b5dbfd73fdadc4ed78341b30"
+        }
+      ]
+    },
+    "ridge-5319188363": {
+      "bytes": 52028,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5319188363-0.ed6d446b7165085d2ad9.bin",
+          "length": 52028,
+          "sha256": "ed6d446b7165085d2ad9a743a982e093fd8d946f2a58e5d4475b31ce87b75adb"
+        }
+      ]
+    },
+    "ridge-4365276903": {
+      "bytes": 28945,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4365276903-0.571b44edae649eb5c029.bin",
+          "length": 28945,
+          "sha256": "571b44edae649eb5c029b3d804e53ca86458a503638f66c7d2f6ebb29d7a83b3"
+        }
+      ]
+    },
+    "ridge-4188575291": {
+      "bytes": 73836,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4188575291-0.168d94ba0bfe88f34d86.bin",
+          "length": 73836,
+          "sha256": "168d94ba0bfe88f34d86548c04ea0f3a463fe17d76d03cadae3a15b66df81781"
+        }
+      ]
+    },
+    "ridge-5687162964": {
+      "bytes": 41412,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5687162964-0.e0911b52ad25f8127a77.bin",
+          "length": 41412,
+          "sha256": "e0911b52ad25f8127a770f324b1bd556086cc32ef2c60386919bf09a9ef12fb7"
+        }
+      ]
+    },
+    "ridge-4039221194": {
+      "bytes": 67988,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4039221194-0.e34f00583a5cbae1489f.bin",
+          "length": 67988,
+          "sha256": "e34f00583a5cbae1489fdfe04050a7695ec2384d291e5e26ef0ad59367a3e948"
+        }
+      ]
+    },
+    "ridge-4932057570": {
+      "bytes": 27469,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4932057570-0.1185ee5e253f324dec41.bin",
+          "length": 27469,
+          "sha256": "1185ee5e253f324dec4158ae299b706cb157bda4d20912b506b0f8f7335e54ec"
+        }
+      ]
+    },
+    "ridge-4582188328": {
+      "bytes": 91171,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4582188328-0.e68a7a534d11fa9a0c1a.bin",
+          "length": 91171,
+          "sha256": "e68a7a534d11fa9a0c1a7456e425182679a5bbfaf4070bf49b9d1e315be1c84f"
+        }
+      ]
+    },
+    "ridge-5439194879": {
+      "bytes": 28694,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5439194879-0.2e2166176133b60df64a.bin",
+          "length": 28694,
+          "sha256": "2e2166176133b60df64aca685d68b5a095e249b0e9649d768042417105c2c649"
+        }
+      ]
+    },
+    "ridge-5015035926": {
+      "bytes": 94013,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5015035926-0.566cb2faf7f524ae918a.bin",
+          "length": 94013,
+          "sha256": "566cb2faf7f524ae918a7d550c0a363e5e326414b206e3b5712891ad9591401c"
+        }
+      ]
+    },
+    "ridge-4437316933": {
+      "bytes": 35869,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4437316933-0.241eaccea546befd4c6d.bin",
+          "length": 35869,
+          "sha256": "241eaccea546befd4c6d883566ad97b7c2c9457ef8eabe451506930b9d96c8a6"
+        }
+      ]
+    },
+    "ridge-3329117097": {
+      "bytes": 89789,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-3329117097-0.9dedf3e12c0a23349c82.bin",
+          "length": 89789,
+          "sha256": "9dedf3e12c0a23349c82f85ca541994ef79d0031f7401c9f1606d739bd406b30"
+        }
+      ]
+    },
+    "ridge-5832764277": {
+      "bytes": 105226,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-5832764277-0.17dc157c07d6c8399e96.bin",
+          "length": 105226,
+          "sha256": "17dc157c07d6c8399e96ef7af6d358cf46cac6fc4578d939f50fabef40771fea"
+        }
+      ]
+    },
+    "ridge-3470629528": {
+      "bytes": 73805,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-3470629528-0.b98b79a97cdd6f49a52a.bin",
+          "length": 73805,
+          "sha256": "b98b79a97cdd6f49a52a550e8db6c01436d8eae0bac99c6fc55a00084a68f9ea"
+        }
+      ]
+    },
+    "ridge-4554213569": {
+      "bytes": 37054,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4554213569-0.9b4138c20861bc9604dc.bin",
+          "length": 37054,
+          "sha256": "9b4138c20861bc9604dc2d3227afe67a3c63e9fc2859d20a2c22dea8eedcde11"
+        }
+      ]
+    },
+    "ridge-2103991145": {
+      "bytes": 70933,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-2103991145-0.3ede3818f5ca46dea97b.bin",
+          "length": 70933,
+          "sha256": "3ede3818f5ca46dea97bc1175b61583ff07a001917c4fed98e9e573088dc2e76"
+        }
+      ]
+    },
+    "ridge-3955003482": {
+      "bytes": 142663,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-3955003482-0.b52e7cde7fe8d9a12084.bin",
+          "length": 142663,
+          "sha256": "b52e7cde7fe8d9a12084ec22d9f1e5da0f168395db25a2879656eeeb6456ca50"
+        }
+      ]
+    },
+    "ridge-3178243558": {
+      "bytes": 11225,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-3178243558-0.53d8877dc41e8acee34d.bin",
+          "length": 11225,
+          "sha256": "53d8877dc41e8acee34d59d5014ad17de45dccc586247344c507e0fed2b7ae48"
+        }
+      ]
+    },
+    "ridge-3111823553": {
+      "bytes": 41702,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-3111823553-0.3b00409ffc20fdf295ce.bin",
+          "length": 41702,
+          "sha256": "3b00409ffc20fdf295ce373425b8ba811e65bb287f9f29fd6d9701f29046aeb7"
+        }
+      ]
+    },
+    "ridge-4522237537": {
+      "bytes": 38382,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "ridge-4522237537-0.e715ace842b011ee151d.bin",
+          "length": 38382,
+          "sha256": "e715ace842b011ee151d9b88eae852a650d140bd679442eb8c0a58e2d1512ce2"
+        }
+      ]
+    },
+    "microns-aura": {
+      "bytes": 185174,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "microns-aura-0.fc8524a2324dad40fbed.bin",
+          "length": 185174,
+          "sha256": "fc8524a2324dad40fbed535c4cd8e7c46427299aeab1681e23d9139813a5547d"
+        }
+      ]
+    },
+    "microns-aura-sites": {
+      "bytes": 43878,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "microns-aura-sites-0.1c75443a1900fc5fcdf2.bin",
+          "length": 43878,
+          "sha256": "1c75443a1900fc5fcdf2db1ec513add931e0a6c038f421526ea6779dd6812618"
+        }
+      ]
+    },
+    "pn-records": {
+      "bytes": 26788,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "pn-records-0.5b0882663da14650834e.bin",
+          "length": 26788,
+          "sha256": "5b0882663da14650834e6a5aa7e4d02a2841d4faba32c7e03941d7a36cf481c0"
+        }
+      ]
+    },
+    "pn-result": {
+      "bytes": 4162,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "pn-result-0.dff54f5da72352dce2c0.bin",
+          "length": 4162,
+          "sha256": "dff54f5da72352dce2c0c1f2a436da38a1fcbd9dc82158876c84eea389ce9d27"
+        }
+      ]
+    },
+    "bg62-index": {
+      "bytes": 52407,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "bg62-index-0.bd47112d667072ec7a98.bin",
+          "length": 52407,
+          "sha256": "bd47112d667072ec7a9893be9cdc2fd07062252e158f01cded0ea53c3a9e862e"
+        }
+      ]
+    },
+    "bg62-labels": {
+      "bytes": 205005,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "bg62-labels-0.784392ea54f599d8cd0d.bin",
+          "length": 205005,
+          "sha256": "784392ea54f599d8cd0d3d15e0259a0b7eade53cc2c2546610233db967e732b2"
+        }
+      ]
+    },
+    "bg62-sections": {
+      "bytes": 88228,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "bg62-sections-0.b8993613c5a3d546e31e.bin",
+          "length": 88228,
+          "sha256": "b8993613c5a3d546e31e2466f92741819d3bd548c36cf74117049b8bea80e8f4"
+        }
+      ]
+    },
     "go-index": {
       "bytes": 814506,
       "gzip": false,
@@ -7578,6 +8436,17 @@
           "path": "volume-labels_1_mesh-0.aae65b8a7f083302804c.bin",
           "length": 2762434,
           "sha256": "aae65b8a7f083302804c57f5aa12c6c126d81a757b5557629eebc2c6f161e0c5"
+        }
+      ]
+    },
+    "witness-mouse": {
+      "bytes": 119257,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "witness-mouse-0.aed5977f38443d881263.bin",
+          "length": 119257,
+          "sha256": "aed5977f38443d881263d0f1fcb96cc8fcc5a43e948b4ff375c96858e34a4802"
         }
       ]
     }

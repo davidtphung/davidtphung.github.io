@@ -2330,6 +2330,254 @@ Creative Commons may be contacted at creativecommons.org.
 Here the domains for the Drosophila Larval Brain Template are stored along with the template itself and some meta data.
 ```
 
+## NiiVue MNI152 · population MRI template
+
+```text
+# NiiVue MNI152 · T1 population MRI template
+
+Source files were released by NiiVue in niivue-demo-images-lfs, revision 6ad85c2d3b408bb0c3ab23e052f52cb74d8f831b. NiiVue credits the ICBM 152 nonlinear atlases, 2009. The exact subtype is unspecified.
+
+https://github.com/niivue/niivue-demo-images-lfs/tree/6ad85c2d3b408bb0c3ab23e052f52cb74d8f831b
+https://github.com/niivue/niivue-demo-images-lfs/blob/6ad85c2d3b408bb0c3ab23e052f52cb74d8f831b/README.md#L51
+https://github.com/yrmo/mni152/blob/199c03195a2473e38c14ec20e9586cbd389040dc/LICENSE#L26
+https://nist.mni.mcgill.ca/icbm-152-nonlinear-atlases-2009/
+
+Cite Fonov V et al. NeuroImage 54(1), 313–327 (2011), https://doi.org/10.1016/j.neuroimage.2010.07.033 and Fonov V et al. NeuroImage 47(Suppl. 1), S102 (2009), https://doi.org/10.1016/S1053-8119(09)70884-5.
+
+Brainweave decoded four axial levels and two whole-volume levels from the original OME-Zarr data. The viewer carries their original binary64 intensities with X fastest, losslessly compressed for transfer. Colors, display windows and screen interpolation are display choices. The millimeter grid is derived by matching the supplied transforms and the complete finest axial image to the companion NIfTI sform. The Zarr headers omit the units. The alternate NIfTI qform gives a different origin. This is one local template frame. No registration to any other specimen, person or template is implied.
+
+Retain the Collins and Rorden notices with copies. The texts are in mni/LICENSE-corroboration and mni/LICENSE-NiiVue beside the source files, and included in the viewer's notices.
+
+
+mni152.nii
+mni152.nii is a low-resolution derivative of the ICBM 152 nonlinear
+atlases, 2009.
+Source: https://nist.mni.mcgill.ca/icbm-152-nonlinear-atlases-2009/
+
+Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre,
+Montreal Neurological Institute, McGill University.
+Permission to use, copy, modify, and distribute this software and its
+documentation for any purpose and without fee is hereby granted,
+provided that the above copyright notice appear in all copies.
+The authors and McGill University make no representations about the
+suitability of this software for any purpose. It is provided "as is"
+without express or implied warranty. The authors are not responsible
+for any data loss, equipment damage, property loss, or injury to
+subjects or patients resulting from the use or misuse of this software
+package.
+
+When using a 2009 atlas, cite Fonov et al., NeuroImage 54(1), 313–327,
+2011 (doi:10.1016/j.neuroimage.2010.07.033) and Fonov et al.,
+NeuroImage 47(Suppl. 1), S102, 2009 (doi:10.1016/S1053-8119(09)70884-5).
+
+mni152.nii is also the file redistributed by NiiVue demo images
+(https://github.com/niivue/niivue-demo-images), under the BSD 2-Clause
+License. The Collins notice above still applies to the image.
+
+BSD 2-Clause License
+
+Copyright (c) 2022, Chris Rorden
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+## H01 · sampled surfaces and overview
+
+```text
+# R60 · Source credit and changes
+
+**H01, human temporal cortex.** Lichtman laboratory at Harvard University and the Connectomics team at Google. Shapson-Coe A, Januszewski M, Berger DR, et al. *A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution.* Science 384, eadk4858 (2024). [DOI](https://doi.org/10.1126/science.adk4858) · [Original H01 release](https://h01-release.storage.googleapis.com/landing.html) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+**Derivative exporter.** Amy Sterling, 2026. [Public revision bcd084a](https://github.com/Dr-Ayax-Cucatto/neurobiologia/tree/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36) · [Export procedure](https://github.com/Dr-Ayax-Cucatto/neurobiologia/blob/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36/scripts/fetch_h01.py) · [Original notice](../neurite_source/raw/LICENSE.txt). The original commit is unsigned and credits AI assistance. This educational derivative explicitly places the geometry under the H01 terms and reserves its MIT license for the software. The [data-specific R57 record](../neurite_source/NOTICE.md) and [proofread geometry notice](../../tissue/sources.json) document CC BY 4.0. The earlier review could not access the original release bucket. No attempt to reach that route was made here.
+
+**Identity and transformations.** The original June 2021 proofread mesh source is `gs://h01-release/data/20210601/proofread_104`. The upstream derivative exported XYZ nanometers as micrometers and applied Draco compression at 14 position bits. Brainweave selected 28 segment IDs for display, reused [one previously verified source](../neurite_source/manifest.json) and retained 27 additional GLBs unchanged. [Checksums and immutable URLs](access.jsonl) · [Commit tree entries](tree.json) · [Original manifest](../neurite_source/raw/cell-manifest.json). For the new display products, Brainweave decoded positions and indices, excluded exactly collapsed triangles from drawing, represented indices as unsigned 32-bit words and gzip-compressed one buffer per cell. No placement fitting, new anatomical labels or inferred links.
+
+**Related anchors.** The position checks use the prior H01 extracts credited in [R42](../column/h01/README.md) and the [H01 notice](../h01/NOTICE.md), including InquilineKea’s proofread table, BaxterAI’s BAI LocalConnectome soma table and Byeongsoo Kang’s H01 comparison records. Each describes the same fragment. All named-role positions remain independent of the simplified surface geometry.
+
+Retain the source attribution, license link, revision, changes and uncertainty on redistribution. No endorsement is implied.
+
+
+Brainweave derives reduced geometry by merging source triangle neighbors in 6 µm cubes. Links can connect groups rather than adjacent original vertices. Isolated components are dots. The selected cell retains its supplied drawable triangles. No anatomical gaps were filled.
+```
+
+## MICrONS · mouse cell credit and scope
+
+```text
+# R63 · MICrONS credit and scope
+
+**MICrONS Consortium.** *Functional connectomics spanning multiple areas of mouse visual cortex.* Nature 640, 435–447 (2025). [Publication](https://doi.org/10.1038/s41586-025-08790-w) · [Cortical mm³ project](https://www.microns-explorer.org/cortical-mm3). One segment from one mouse, local visual cortex only. The publication supplies context. The source of these exact bytes is the separate publication below.
+
+**Amy Sterling, whatisabrain-data, 2026.** [Fixed revision](https://github.com/amyleesterling/whatisabrain-data/tree/241b5f7055601650f567c1f02142118394f02a6a) · [Data license](https://github.com/amyleesterling/whatisabrain-data/blob/241b5f7055601650f567c1f02142118394f02a6a/LICENSE.md) · [Pack description](https://github.com/amyleesterling/whatisabrain-data/blob/241b5f7055601650f567c1f02142118394f02a6a/README.md) · [Coordinates and provenance](https://github.com/amyleesterling/whatisabrain-data/blob/241b5f7055601650f567c1f02142118394f02a6a/mouse/data/microns/cube.json). Public data derivative from `minnie65_public` materialization 1300, 13 January 2025. The pack reports extraction on 7 September 2026. No viewer code or imagery has been reused.
+
+**Reuse boundary.** Sterling's license covers the data and meshes, assigns the MICrONS pack to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and separately requires owner permission for any commercial use. CC BY 4.0 itself permits commercial use. The two statements leave commercial reuse unresolved here. This application uses the pack for attributed **noncommercial research and education**. Seek owner clarification before commercial reuse. The repository README names the MICrONS pack and its directory. The pack manifest identifies the exact mesh and site file. The separate [mouse notice](https://github.com/amyleesterling/whatisabrain-data/blob/241b5f7055601650f567c1f02142118394f02a6a/mouse/NOTICE.txt) omits this pack. The primary portal's terms could not be independently rechecked. Retain attribution, the terms link, these qualifications and modification history. No endorsement is implied.
+
+**Changes and limits.** Sterling's pack centers the cube, flips Y, simplifies a level-2 surface to 20,000 triangles and quantizes predicted synapse centers to 1 µm. Brainweave selected one cell, root `864691135948123745`, converted its display vertices from millimeters to micrometers and widened triangle indices to 32 bits. All source rows and their incoming or outgoing flags remain in order. Repeated faces and coincident positions are retained. The pack supplies no linked activity, partner identifiers, row confidence or skeleton for this display. Coincidence cannot establish a connection or identify an autapse. No registration to another brain is supplied.
+```
+
+## Fly hemibrain · projection neuron partners
+
+```text
+# R70 · Attribution and reuse
+
+**Published derivative.** [emmamtk, Punal2026-PNBoutons, Figure 3 hemibrain output](https://github.com/emmamtk/Punal2026-PNBoutons/tree/3f2ba647a99d81c7fe10a51f575042a8d41ed559), version `3f2ba647a99d81c7fe10a51f575042a8d41ed559`. The [publisher's description](raw/README.md) credits Scheffer et al. (2020) for the hemibrain and Thornton-Kolbe et al. (2025) for prior bouton clustering and collateral annotation. The data publication carries a repository-level [CC0 1.0 Universal dedication](raw/LICENSE) · [terms](https://creativecommons.org/publicdomain/zero/1.0/). The [original ZIP](https://github.com/emmamtk/Punal2026-PNBoutons/blob/3f2ba647a99d81c7fe10a51f575042a8d41ed559/hemibrain%20output.zip) and the local `raw/hemibrain-output.zip` have identical bytes.
+
+**Upstream hemibrain.** Janelia FlyEM, Howard Hughes Medical Institute. Scheffer LK et al., *A connectome and analysis of the adult Drosophila central brain.* eLife 9:e57443 (2020). [Article](https://doi.org/10.7554/eLife.57443) · [publisher's XML](https://github.com/elifesciences/elife-article-xml/blob/0b31fe85fe6e211e9fb3348e0fdcc7ddc4a4c256/articles/elife-57443-v3.xml) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [FlyBrainLab data notice](https://github.com/FlyBrainLab/datasets/blob/c9b8e6530f32d19c351214f3ec12eb9ff24ef9cc/README.md#hemibrain) identifies CC BY 4.0 for the original data. [Galaxy's earlier record](../../galaxy/NOTICE.md) agrees for v1.2. The article's own license is a separate grant. Neither the original data portal nor the exact neuPrint version behind the added table was independently verified.
+
+**Changes.** Brainweave selected all rows of `newbouton_synapses.csv` in the hemibrain output. It preserved published XYZ strings, relabeling and body IDs, represented binary partner entries sparsely, joined matching bouton and update records, computed directed totals and tested row identity. The unrelated FlyWire material was excluded. Carry the attribution, license links, source revision and change notice with derivatives. The deposit's CC0 dedication covers rights the publisher could waive. Retain upstream attribution and any other applicable third-party rights. No endorsement is implied.
+```
+
+## Allen mouse reference · BrainGlobe derivative and terminology
+
+```text
+# R62 · Adult mouse CCFv3 regional labels
+
+**© Allen Institute for Brain Science.** The Allen CCFv3 data used here are distributed under the Creative Commons Attribution 4.0 International license. Preserve the attribution, original grant, license link and changes when sharing this derivative. The license includes its disclaimer of warranties and limitation of liability.
+
+https://creativecommons.org/licenses/by/4.0/
+
+Wang Q, Ding S-L, Li Y, Royall J, Feng D, Lesnar P, et al. The Allen Mouse Brain Common Coordinate Framework: A 3D Reference Atlas. Cell 181(4), 936–953.e20 (2020). https://doi.org/10.1016/j.cell.2020.04.007
+
+**Source derivative.** Matias Andina, bregma·lambda, initial release 11 May 2026, commit ae61a9333245007642b4938e4344f946412b9d45. Its atlas directory credits the Allen CCFv3 obtained through BrainGlobe and expressly names the 100 µm annotation, images, boundaries, coordinates and labels under CC BY 4.0. The project's separate CC BY-NC-ND 4.0 software and interface are excluded. The publisher's [original grant](data/DATA-LICENSE) accompanies these data.
+
+https://github.com/matiasandina/bregmalambda/tree/ae61a9333245007642b4938e4344f946412b9d45/atlas
+
+Claudi F, Petrucco L, Tyson AL, Branco T, Margrie TW, Portugues R. BrainGlobe Atlas API: a common interface for neuroanatomical atlases. Journal of Open Source Software 5(54), 2668 (2020). https://doi.org/10.21105/joss.02668
+
+**Terminology.** Allen Institute, 2017 and 2020 Allen adult mouse terminologies under CC BY 4.0, via Allen Neural Dynamics. The published data notices and source hashes are recorded independently of the software license.
+
+https://github.com/AllenNeuralDynamics/aind-atlas-terminology/blob/3e12286ace0a08a0a8fd254c8352a307fdaba40f/README.md#L78
+
+**Comparison fields.** Mouse-region display codes and counts use Brainweave's existing [Cell Locator 0.3.0-2022-07-25](https://github.com/BICCN/cell-locator/releases/tag/0.3.0-2022-07-25) derivatives, © 2018 Allen Institute. Retain the [BSD 3-Clause terms](../../digital/data/LICENSE-CellLocator.txt) alongside any copies.
+
+**Changes.** Selected the complete released 100 µm categorical array, three center-index 50 µm grayscale PNGs, two DV boundary arrays, a structure list and two terminology tables. Original file contents remain unchanged. Brainweave decoded the PNG samples without rescaling, retained their published raster order, joined the 2017 hierarchy and computed cross-grid counts, exact comparisons and uncertainty flags. Display styles and selection markers are added locally. No publisher endorsement is implied. The files describe a population reference. Array addresses cannot establish anatomical side, individual anatomy or intervention coordinates.
+
+
+Atlas-derived data files in this directory
+==========================================
+
+The slice PNG images, annotation_100um.u32.bin, structures.json,
+brain_surface_dv_idx.json / .npy, brain_bottom_dv_idx.npy and
+coords.json are derived from the Allen Mouse Brain Common Coordinate
+Framework (CCFv3), retrieved via brainglobe-atlasapi.
+
+The Allen CCFv3 is © Allen Institute for Brain Science and is
+distributed under the Creative Commons Attribution 4.0 International
+license (CC-BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+
+This license is inherited by all files in this directory. CC-BY 4.0
+permits use, redistribution and the creation of derivative works
+(including for commercial purposes) provided that appropriate
+attribution is given.
+
+Required citation for any use of these files:
+
+    Wang Q, Ding S-L, Li Y, Royall J, Feng D, Lesnar P, et al.
+    The Allen Mouse Brain Common Coordinate Framework: A 3D
+    Reference Atlas. Cell. 2020 May 14;181(4):936-953.e20.
+    https://www.sciencedirect.com/science/article/pii/S0092867420304025
+
+The files in this directory are licensed independently of the rest of
+the bregma·lambda project. They are NOT covered by the CC-BY-NC-ND
+license that applies to the project's code and UI; CC-BY 4.0 is more
+permissive.
+
+
+CellLocator
+-----------
+
+BSD 3-Clause License
+
+Copyright (c) 2018, Allen Institute
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+Slicer Custom App Template
+--------------------------
+
+Copyright (c) Kitware, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0.txt
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+
+
+3D Slicer
+---------
+
+Licensed under the 3D Slicer Contribution and Software License Agreement. The 3D Slicer license is a BSD style license, with extensions to cover contributions and other issues specific to 3D Slicer. You may obtain a copy of the License at
+
+    https://www.slicer.org/LICENSE
+
+The Software is provided "AS IS" and neither Brigham nor any contributor to the software (each a "Contributor") shall have any obligation to provide maintenance, support, updates, enhancements or modifications thereto. BRIGHAM AND ALL CONTRIBUTORS SPECIFICALLY DISCLAIM ALL EXPRESS AND IMPLIED WARRANTIES OF ANY KIND INCLUDING, BUT NOT LIMITED TO, ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL BRIGHAM OR ANY CONTRIBUTOR BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY ARISING IN ANY WAY RELATED TO THE SOFTWARE, EVEN IF BRIGHAM OR ANY CONTRIBUTOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. TO THE MAXIMUM EXTENT NOT PROHIBITED BY LAW OR REGULATION, YOU FURTHER ASSUME ALL LIABILITY FOR YOUR USE, REPRODUCTION, MAKING OF DERIVATIVE WORKS, DISPLAY, LICENSE OR DISTRIBUTION OF THE SOFTWARE AND AGREE TO INDEMNIFY AND HOLD HARMLESS BRIGHAM AND ALL CONTRIBUTORS FROM AND AGAINST ANY AND ALL CLAIMS, SUITS, ACTIONS, DEMANDS AND JUDGMENTS ARISING THEREFROM.
+```
+
+## H01 · mesh credit and limitations
+
+```text
+# R57 · Credit and reuse terms
+
+**H01, human temporal cortex.** Lichtman laboratory at Harvard University and the Connectomics team at Google. Shapson-Coe A, Januszewski M, Berger DR, et al. *A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution.* Science 384, eadk4858 (2024). [Paper](https://doi.org/10.1126/science.adk4858) · [H01 release](https://h01-release.storage.googleapis.com/landing.html) · [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+**Public derivative by Amy Sterling, 2026.** [Source revision](https://github.com/Dr-Ayax-Cucatto/neurobiologia/tree/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36) · [Methods and limits](https://github.com/Dr-Ayax-Cucatto/neurobiologia/blob/bcd084a7815b729321a1b6a0d9e67ea1cbbf8f36/README.md) · [Original license notice, retained verbatim](raw/LICENSE.txt) · [Immutable paths and digests](pins.json). Public Git history attributes this original revision to Sterling. It is unsigned and credits AI assistance. This educational derivative describes the same H01 material. The educational project’s MIT grant covers its code. Its data notice specifically assigns `data/` and `meshes/` to the H01 terms. No upstream analysis code was copied into the viewer.
+
+**Basis of reuse.** H01 geometry and the derived display buffers here use **CC BY 4.0**. The data attribution follows the file-specific notice above, the [existing H01 record](../h01/NOTICE.md), the [pinned H01 release notices](../../micro/sources.json) and the [proofread geometry notice](../../tissue/sources.json). The original bucket was inaccessible in the earlier audit and was not retried. These are upstream data notices, without independent review of a live primary license page. The exact terms link, original study and derivative credit must accompany reuse. Keep the changes and limitations with the data. No endorsement is implied.
+
+**What changed.** The public derivative exported one release’s cell and layer meshes from XYZ nanometers into micrometers and compressed them with Draco. Brainweave retained the original bytes of one cell mesh, seven layer meshes, two mesh manifests, one 104-cell table and the notice. Brainweave decoded the positions and triangles, retained the original XYZ origin, omitted exactly collapsed triangles from the drawing buffers, represented indices as unsigned 32-bit integers and gzip-compressed each surface separately. No remeshing, inferred branches, reconstruction of missing faces or new anatomical labels. Individual source IDs, transforms and uncertainty remain in the [catalogue](manifest.json).
+
+**Independent anchors.** R42 uses the H01 `proofread_104` table and mask from [InquilineKea](https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2). The soma comparison uses BAI LocalConnectome by [BaxterAI](https://github.com/bairesearch/LocalConnectome/tree/994b386a0b12a95e1cd7dde20d29d2fadfcf8bda/datasetsH01) and H01 tables in [Byeongsoo Kang’s release](https://github.com/shoo99/which-h01/tree/600cf2303faa37dede356845d85d6c8290f754fb). All describe the same H01 fragment. Existing [source-specific notices](../h01/NOTICE.md) apply.
+
+Public Galvani and NeuroAR material was reviewed separately. No data from those reviews enter these surfaces or buffers. Public access to a file alone conveys no permission to use it.
+```
+
 ## Gene Ontology · curated terms and historical annotations
 
 ```text
