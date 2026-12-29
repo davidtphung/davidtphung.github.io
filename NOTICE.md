@@ -1176,6 +1176,12 @@ https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb
 Changes by Brainweave on 2026-12-28 UTC include lossless repacking, table indexes, derived counts, an internal position check, fitted display surfaces, false color, physical coordinates and a separate prediction experiment. All original CSV rows are retained. Contact roles refer to the listed segment. A connected partner, physiological sign, spatial registration to a whole-brain reference and correspondence with any molecular model remain GAP. No endorsement implied.
 ```
 
+## Atomic lens · PDB 6HUP
+
+```text
+One engineered human receptor with a llama MB38 binder, revision 7, 2024-11-13. CC0. MODELED coordinates fitted to EMD-0283, 3.58 Å. https://doi.org/10.2210/pdb6hup/pdb · https://doi.org/10.1038/s41586-018-0832-5
+```
+
 ## H01 · anatomy and contact patterns
 
 ```text

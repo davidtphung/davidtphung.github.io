@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1984341,
-    "sha256": "89d257eb749f99bd1ceef625dc481de9a865b64921e0f18d826b5fb13cb91eef"
+    "bytes": 1985716,
+    "sha256": "b86b23c5296cda426bf2da4f2964204c2878d851d3f2863aa78d25f1dd89079b"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4118,6 +4118,17 @@
         }
       ]
     },
+    "complex-6hup": {
+      "bytes": 357666,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "complex-6hup-0.3757b6c01b37e94fb569.bin",
+          "length": 357666,
+          "sha256": "3757b6c01b37e94fb5694071fb134564bacc5dd319873527704f7d9dfea329ea"
+        }
+      ]
+    },
     "fragment-synanno": {
       "bytes": 2530027,
       "gzip": false,
@@ -4933,13 +4944,13 @@
       ]
     },
     "expansion-log": {
-      "bytes": 38191,
+      "bytes": 40423,
       "gzip": true,
       "parts": [
         {
-          "path": "expansion-log-0.913497f11508d94447e5.bin",
-          "length": 38191,
-          "sha256": "913497f11508d94447e58dc0d4a57d790131bebfff0baa64442fd0d458cc465a"
+          "path": "expansion-log-0.416a3d82d7e32879f451.bin",
+          "length": 40423,
+          "sha256": "416a3d82d7e32879f451dceb826280695557dcd3f9c798494c80b54c58ce8772"
         }
       ]
     },
