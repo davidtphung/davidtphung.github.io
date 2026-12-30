@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1985716,
-    "sha256": "b86b23c5296cda426bf2da4f2964204c2878d851d3f2863aa78d25f1dd89079b"
+    "bytes": 1990039,
+    "sha256": "50f09d84b6cb25bebcb0d28a3a9e3c632645eda1b0b27209975b1d21abe3a167"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4129,6 +4129,17 @@
         }
       ]
     },
+    "h01-fields": {
+      "bytes": 624416,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "h01-fields-0.e0406300687333d0d392.bin",
+          "length": 624416,
+          "sha256": "e0406300687333d0d3929a7ba9fe999cc2807d1be62cb8a9af0d937b679ec425"
+        }
+      ]
+    },
     "fragment-synanno": {
       "bytes": 2530027,
       "gzip": false,
@@ -4944,13 +4955,13 @@
       ]
     },
     "expansion-log": {
-      "bytes": 40423,
+      "bytes": 43575,
       "gzip": true,
       "parts": [
         {
-          "path": "expansion-log-0.416a3d82d7e32879f451.bin",
-          "length": 40423,
-          "sha256": "416a3d82d7e32879f451dceb826280695557dcd3f9c798494c80b54c58ce8772"
+          "path": "expansion-log-0.758d594ab7aa75417da0.bin",
+          "length": 43575,
+          "sha256": "758d594ab7aa75417da0eaeac1555ea14e6cb3a2a0d4e3934b0971a6b187155a"
         }
       ]
     },
