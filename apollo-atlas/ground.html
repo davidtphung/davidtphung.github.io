@@ -6,39 +6,39 @@
  <meta name="description" content="Follow all six Apollo landing sites from ground level. Explore surveyed elevation, crew routes, rover tracks and station photographs.">
  <meta name="theme-color" content="#080a0d"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg">
  <link rel="icon" href="./mark.svg">
-  <script type="module" crossorigin src="./assets/ground-CBN1v3MG.js"></script>
+  <script type="module" crossorigin src="./assets/ground-Cuwo6zcX.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-dnRDd-Oo.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-BqSd7uwv.js">
-  <link rel="modulepreload" crossorigin href="./assets/panorama-evidence-D_y8As_T.js">
+  <link rel="modulepreload" crossorigin href="./assets/photo-library-Ds9mNVCM.js">
+  <link rel="modulepreload" crossorigin href="./assets/panorama-evidence-Ds2DVJdR.js">
   <link rel="modulepreload" crossorigin href="./assets/optical-overlay-jDi-FTMu.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.core-B3qQh21W.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-CZxIu9l3.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracking-CXz4hObZ.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-contact-PpwZxYbN.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-expedition-C1dLJkrq.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-shader-BD4U4Guw.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-CqMoeJ8I.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-CTML69tJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-tracking-B1f_vd38.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-contact-BgRZr6rQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/drivetrain-CIlaCdin.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-DBR7ikOV.js">
   <link rel="modulepreload" crossorigin href="./assets/leo-context-DKXKZuLO.js">
   <link rel="modulepreload" crossorigin href="./assets/history-images-DxLQmZaz.js">
   <link rel="modulepreload" crossorigin href="./assets/history-qkMqbWqG.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-pack-dnRDd-Oo.js">
   <link rel="modulepreload" crossorigin href="./assets/data-BV02mlJS.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-terrain-CSsP_HU2.js">
-  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-BQQqmgIx.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-foil-YEYXU6B3.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-replay-BZLi7mDH.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-wrp6MOCE.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-CyM20Mqp.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-DRzAJJq-.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-foil-DVvfs0_j.js">
+  <link rel="modulepreload" crossorigin href="./assets/routes-Dv9rxluN.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-BAeyOCLy.js">
   <link rel="modulepreload" crossorigin href="./assets/world-hardware-data-ClLzhLdi.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-hardware-CLgtJCxz.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-tracks-BtA-orjm.js">
-  <link rel="modulepreload" crossorigin href="./assets/gps-model-tPt8RdDY.js">
-  <link rel="modulepreload" crossorigin href="./assets/surveyor-projection-DBfnFqZk.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-stereo-BL0KFHUX.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-hardware-BU-nc4D3.js">
+  <link rel="modulepreload" crossorigin href="./assets/rover-sound-BYzUwv8W.js">
+  <link rel="modulepreload" crossorigin href="./assets/surveyor-projection-BTBReiiS.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-stereo-CZAuFYkg.js">
   <link rel="stylesheet" crossorigin href="./assets/panorama-evidence-BrIwkuNm.css">
   <link rel="stylesheet" crossorigin href="./assets/optical-overlay-bM0s-5_w.css">
   <link rel="stylesheet" crossorigin href="./assets/world-tracking-DkFD3V4Y.css">
   <link rel="stylesheet" crossorigin href="./assets/history-VOSnevhD.css">
   <link rel="stylesheet" crossorigin href="./assets/world-hardware-Dd-rz6WC.css">
-  <link rel="stylesheet" crossorigin href="./assets/ground-CANsKh0X.css">
+  <link rel="stylesheet" crossorigin href="./assets/ground-CYx8Fjss.css">
 </head>
 <body>
 <main>
@@ -95,7 +95,7 @@
   <div class="metrics">
    <div><small>Elevation</small><strong id="elevation">—</strong></div>
    <div><small>From LM</small><b id="relative">—</b></div>
-   <div><small>Grade</small><b id="grade">—</b></div>
+   <div><small id="gradeLabel">Grade</small><b id="grade">—</b></div>
    <div class="clock"><small id="mode">Ground view</small><b id="time">—</b></div>
   </div>
   <div class="chart"><canvas id="profile" width="1120" height="110"></canvas>
@@ -105,7 +105,7 @@
    <button id="prev" title="Previous station" aria-label="Previous station"><i data-icon="prev"></i></button>
    <button id="start" title="Play route" aria-label="Play route"><i data-icon="play"></i></button>
    <button id="next" title="Next station" aria-label="Next station"><i data-icon="next"></i></button>
-   <span id="progress"></span><button id="rate" title="Change tour speed" aria-label="Change tour speed">1×</button>
+   <span id="progress"></span><span id="braking" hidden><small>Brake to stop</small><b id="stopLength">—</b></span><button id="rate" title="Change tour speed" aria-label="Change tour speed">1×</button>
    <button id="guide" title="Select station"><i data-icon="list"></i><span>Stops</span></button>
   </div>
  </section>
@@ -117,6 +117,7 @@
   <button data-move="d" aria-label="Turn right"><i data-icon="right"></i></button>
   <button id="brake" data-move=" " aria-label="Brake"><i data-icon="pause"></i></button>
  </section>
+ <div id="guideVoice" aria-live="polite" aria-atomic="true"></div>
  <div id="cue" role="status"></div>
  <div id="loading" class="glass" role="status">Loading terrain…</div>
 </main>

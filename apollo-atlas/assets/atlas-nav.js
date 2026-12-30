@@ -130,6 +130,55 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
  body[data-atlas-page="worlds.html"] #hud header #walkCredit{display:none}
  body[data-atlas-page="index.html"]>header .brand{font-size:15px}
 }
+/* Keep independent credits and buttons operable without covering each other. */
+@media(max-height:540px) and (orientation:landscape){
+ body[data-atlas-page="index.html"]>header .brand small{display:block}
+ body[data-atlas-page="index.html"] .legend{display:flex;left:auto;right:1.75vw;bottom:2px}
+ body[data-atlas-page="index.html"] .legend a.by{display:flex;min-height:32px;font-size:11px;margin:0}
+}
+@media(max-width:930px){
+ body[data-atlas-page="mission"] #bar .mission-credit{display:flex;flex:none}
+ body[data-atlas-page="mission"] #bar #mbtn{max-width:126px;min-width:0;gap:5px;padding-inline:7px}
+ body[data-atlas-page="mission"] #bar #mname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+@media(max-width:859px) and (min-width:600px) and (max-height:520px){
+ body[data-atlas-page="mission"] #opts{left:calc(var(--sl) + 249px);right:calc(var(--sr) + 205px);max-width:calc(100vw - 454px - var(--sl) - var(--sr))}
+}
+@media(max-width:500px){
+ body[data-atlas-page="mission"] #bar{gap:4px;--atlas-tool:36px}
+ body[data-atlas-page="mission"] #bar .cluster{gap:3px}
+ body[data-atlas-page="mission"] #bar #sbtn,body[data-atlas-page="mission"] #bar #shbtn{width:38px}
+ body[data-atlas-page="mission"] #bar #mbtn .acc{display:none}
+ body[data-atlas-page="mission"] #bar .mission-credit{padding-inline:2px}
+ body[data-atlas-page="mission"] #bar .mission-credit .studio{font-size:8.8px;letter-spacing:.2px}
+ body:is([data-atlas-page="flights.html"],[data-atlas-page="observations.html"],[data-atlas-page="works.html"]) header.bar{--atlas-tool:36px;gap:4px;padding-inline:7px}
+ body:is([data-atlas-page="flights.html"],[data-atlas-page="observations.html"],[data-atlas-page="works.html"]) header.bar .utility{gap:4px}
+ body:is([data-atlas-page="flights.html"],[data-atlas-page="observations.html"],[data-atlas-page="works.html"]) header.bar .utility .maker{display:inline-flex;font-size:11px}
+}
+@media(max-width:375px){
+ body[data-atlas-page="mission"] #bar{--atlas-tool:33px}
+ body[data-atlas-page="mission"] #bar #sbtn,body[data-atlas-page="mission"] #bar #shbtn{width:34px}
+ body[data-atlas-page="mission"] #bar #mbtn{padding-inline:3px}
+ body[data-atlas-page="mission"] #bar #mbtn svg{display:none}
+ body[data-atlas-page="mission"] #bar #mname{font-size:14px}
+ body[data-atlas-page="worlds.html"] #hud header #walkCredit{display:grid;flex:none}
+ body[data-atlas-page="worlds.html"] #hud header #mission{font-size:12px;padding-inline:3px}
+ body:is([data-atlas-page="flights.html"],[data-atlas-page="observations.html"],[data-atlas-page="works.html"]) header.bar .home img{display:none}
+ body:is([data-atlas-page="flights.html"],[data-atlas-page="observations.html"],[data-atlas-page="works.html"]) header.bar .home .studio{font-size:9px;letter-spacing:.5px}
+}
+@media(max-width:710px){
+ body[data-atlas-page="descent.html"] header .tools .credit{display:block}
+}
+@media(max-width:440px){
+ body[data-atlas-page="descent.html"] header{display:grid;grid-template-columns:1fr auto auto auto;gap:0 4px}
+ body[data-atlas-page="descent.html"] header .identity{font-size:0;grid-area:1/1;min-height:24px;justify-self:start}
+ body[data-atlas-page="descent.html"] header .identity strong{font-size:10px;margin:0}
+ body[data-atlas-page="descent.html"] header .identity img{display:none}
+ body[data-atlas-page="descent.html"] header[data-atlas-shell] .tools{display:contents}
+ body[data-atlas-page="descent.html"] header .tools .credit{font-size:0;grid-area:2/1;text-align:left;margin:0}
+ body[data-atlas-page="descent.html"] header .tools .credit a{display:inline-flex;align-items:center;min-height:24px;font-size:12px}
+ body[data-atlas-page="descent.html"] header .tools :is(button,.atlas-utilities){grid-row:1/3}
+}
 @media(prefers-reduced-motion:reduce){.atlas-utilities *{transition:none!important}}
 `
  document.head.append(sheet)
