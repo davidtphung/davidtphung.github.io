@@ -1,0 +1,88 @@
+{
+  "schema": "brainwave.status/1",
+  "runs": [
+    {
+      "action": "defer",
+      "sequence": 1,
+      "ended": "2026-12-30T07:22:08.847Z",
+      "sha256": "4788aa6edc31a4d9b2ec40bf1412f259357002e88f3b8ae5bad35ec72db3264d",
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "action": "defer",
+      "sequence": 2,
+      "ended": "2026-12-30T07:25:02.092Z",
+      "sha256": "0022325ef4414af6450bbcbf9289914231d6ccfbab97fe14359fc703047cd823",
+      "previous": "4788aa6edc31a4d9b2ec40bf1412f259357002e88f3b8ae5bad35ec72db3264d"
+    },
+    {
+      "action": "defer",
+      "sequence": 3,
+      "ended": "2026-12-30T08:25:32.326Z",
+      "sha256": "8a5c9b7eea4a2215c1c4d91eb0b7a13eb9a5c674bf31a3d8ba9df2e24f6d754b",
+      "previous": "0022325ef4414af6450bbcbf9289914231d6ccfbab97fe14359fc703047cd823"
+    },
+    {
+      "action": "defer",
+      "sequence": 4,
+      "ended": "2026-12-30T09:26:16.769Z",
+      "sha256": "12c0f87a334e9c7651e950ccd48d0a931607d97a6e56c5488f196f1b9d7d10cc",
+      "previous": "8a5c9b7eea4a2215c1c4d91eb0b7a13eb9a5c674bf31a3d8ba9df2e24f6d754b"
+    },
+    {
+      "action": "defer",
+      "sequence": 5,
+      "ended": "2026-12-30T10:26:41.832Z",
+      "sha256": "fac965f32f5120dc57cf64869b0b13472865eb1705e327f56bb38da07b875902",
+      "previous": "12c0f87a334e9c7651e950ccd48d0a931607d97a6e56c5488f196f1b9d7d10cc"
+    }
+  ],
+  "weekly": {
+    "action": "adapt",
+    "after_grid": 32,
+    "before_grid": 0,
+    "development": {
+      "0": {
+        "p95": 64746,
+        "work": 2589840
+      },
+      "16": {
+        "p95": 1680,
+        "work": 17429
+      },
+      "32": {
+        "p95": 1173,
+        "work": 11681
+      },
+      "64": {
+        "p95": 2226,
+        "work": 20432
+      },
+      "8": {
+        "p95": 3499,
+        "work": 39072
+      }
+    },
+    "heldout": {
+      "before": {
+        "p95": 64746,
+        "work": 2589840
+      },
+      "exact": 40,
+      "proposal": {
+        "p95": 1373,
+        "work": 12344
+      },
+      "queries": 40
+    },
+    "layout_sha256": "02f7eedccb4c0b258a2e446c349ecd011fa96779dbf16e841a6f1fe019a2d906",
+    "period": "2026-W53",
+    "points": 64746,
+    "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+    "proposed_grid": 32,
+    "protocol": 1,
+    "renderer_head": "4216576aa27c2254eb170b3f1bd88e2f7d7caa0d816a082b957940d35ed39e95",
+    "utc": "2026-12-30T10:42:56.281051+00:00",
+    "head": "63132cd2a48fbb8f64d442339ecdc3c82be96d71712da620581d64b425476dc7"
+  }
+}
