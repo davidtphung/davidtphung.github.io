@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "version": "0.2.0",
   "index": {
-    "bytes": 1990039,
-    "sha256": "50f09d84b6cb25bebcb0d28a3a9e3c632645eda1b0b27209975b1d21abe3a167"
+    "bytes": 1991239,
+    "sha256": "c75604b62e5618df4cb273eab92784a77d9271e8388f6287f921a5b856073853"
   },
   "assets": {
     "cosmos-swc-508378649": {
@@ -4130,13 +4130,35 @@
       ]
     },
     "h01-fields": {
-      "bytes": 624416,
+      "bytes": 633197,
       "gzip": true,
       "parts": [
         {
-          "path": "h01-fields-0.e0406300687333d0d392.bin",
-          "length": 624416,
-          "sha256": "e0406300687333d0d3929a7ba9fe999cc2807d1be62cb8a9af0d937b679ec425"
+          "path": "h01-fields-0.cf50864932e20920b1d1.bin",
+          "length": 633197,
+          "sha256": "cf50864932e20920b1d1bbd10c2b50db976c9b0f644dc6fcedbeb965064f7c45"
+        }
+      ]
+    },
+    "lab-h01": {
+      "bytes": 308959,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "lab-h01-0.46899d56ba150b3f9214.bin",
+          "length": 308959,
+          "sha256": "46899d56ba150b3f9214130dbbcc3eb51e19bcd95192d909c9ae054509b0bf6b"
+        }
+      ]
+    },
+    "comparative-index": {
+      "bytes": 18195,
+      "gzip": true,
+      "parts": [
+        {
+          "path": "comparative-index-0.053d33bbe9223c882172.bin",
+          "length": 18195,
+          "sha256": "053d33bbe9223c882172e3a5c410698216d84c023b400827897242fa26f9101c"
         }
       ]
     },
@@ -4955,13 +4977,13 @@
       ]
     },
     "expansion-log": {
-      "bytes": 43575,
+      "bytes": 45494,
       "gzip": true,
       "parts": [
         {
-          "path": "expansion-log-0.758d594ab7aa75417da0.bin",
-          "length": 43575,
-          "sha256": "758d594ab7aa75417da0eaeac1555ea14e6cb3a2a0d4e3934b0971a6b187155a"
+          "path": "expansion-log-0.5a201512c0105f3b4fac.bin",
+          "length": 45494,
+          "sha256": "5a201512c0105f3b4fac600e903c4db51d51debb37e31c1dc343f052a35a128f"
         }
       ]
     },
