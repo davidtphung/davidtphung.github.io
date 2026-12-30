@@ -254,6 +254,7 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
    if(isMission)return ({flight:'3D mission',moon:'Lunar orbit',sites:'Landing sites',library:'Mission library',systems:'Systems web'})[location.hash.slice(2).split('?')[0]||'flight']
    if(file==='index.html')return ({layers:'Map layers',origins:'Moon origins',phase:'Moon now',orbit:'LRO orbit',field:'Site map',panorama:'Panoramas',findEvidence:'Search evidence',structure:'Archive',advanced:'Tools'})[params.get('explore')]
    if(file==='profiles.html')return location.hash.startsWith('#art')?'Artemis profiles':location.hash.includes('program=1')?'Apollo program':location.hash.startsWith('#a13')?'Apollo 13':'Flight paths'
+   if(file==='tv.html')return 'Track Challenger'
    if(file==='photos.html'){
     const view=new URLSearchParams(location.hash.slice(1))
     return view.has('offline')?'Offline originals':({history:'Mission history',captions:'NASA captions'})[view.get('type')]||'Photographs'
@@ -301,6 +302,7 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
     ['Site map','Apollo '+m+' · Crew tracks and stations','./?explore=field&m='+m,'map',lunar],
     ['Panoramas','Apollo '+m+' · Browse photo stations','./?explore=panorama&m='+m,'panorama',lilac],
     walkLink,driveLink,
+    ['Track Challenger','Apollo 17 · Aim the lunar TV camera','tv.html','panorama',gold],
     ['Explore the landing site','Suit, lander and photography','worlds.html?m='+m,'chart',lunar],
     ['Drive the rover','Apollo '+drive+' · '+places[landings.indexOf(drive)],'worlds.html?m='+drive+'#rover','drive',gold],
     ['Climb into Eagle','Apollo 11 · Ladder and hatch','worlds.html?m=11&board=ladder','fly'],
@@ -356,7 +358,7 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
   box.querySelector('#nav-close').onclick=()=>box.close()
   box.onclick=e=>{if(e.target===box&&(e.offsetX<0||e.offsetX>box.offsetWidth||e.offsetY<0||e.offsetY>box.offsetHeight))box.close()}
   box.onclose=()=>{box.remove();if(!root.querySelector('dialog[open]'))last?.focus({preventScroll:true})}
-  if(['worlds.html','ground.html','rover.html'].includes(file)||['Site map','Panoramas','Landing sites','Lunar orbit'].includes(page))active=1
+  if(['worlds.html','ground.html','rover.html','tv.html'].includes(file)||['Site map','Panoramas','Landing sites','Lunar orbit'].includes(page))active=1
   if(['documents.html','works.html','evidence.html','observations.html','photos.html','offline.html'].includes(file)||['Systems web','Mission library','Search evidence','Archive','Tools'].includes(page))active=2
   render()
   if(matchMedia('(pointer:fine)').matches)search.autofocus=true

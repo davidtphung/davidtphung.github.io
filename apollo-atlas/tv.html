@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#0b0d10">
+ <title>Tracking Challenger · Apollo 17 · Moon GPS</title>
+ <meta name="description" content="Follow the last Apollo liftoff through the rover camera, hear the crew and try aiming from Earth with the radio delay.">
+ <link rel="icon" href="./mark.svg"><link rel="apple-touch-icon" href="./touch.png">
+  <script type="module" crossorigin src="./assets/tv-DQfPjMkK.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-BlZNmT9i.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-JoZoKTkb.js">
+  <link rel="modulepreload" crossorigin href="./assets/drivetrain-DKWsjufL.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-shader-CwhYdRuD.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-D6Hg8nb6.js">
+  <link rel="modulepreload" crossorigin href="./assets/leo-context-QDWVhugh.js">
+  <link rel="modulepreload" crossorigin href="./assets/history-images-DxLQmZaz.js">
+  <link rel="modulepreload" crossorigin href="./assets/history-BTXn4OZi.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-dnRDd-Oo.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-Cw9KTFmN.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-C7LtrT8b.js">
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-B14qFt1Y.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-foil-C2VZHQ9S.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-CW0Vf0jz.js">
+  <link rel="modulepreload" crossorigin href="./assets/routes-7rCrH5ye.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-roving-CFRby-wO.js">
+  <link rel="stylesheet" crossorigin href="./assets/history-VOSnevhD.css">
+  <link rel="stylesheet" crossorigin href="./assets/tv-BhOf9e22.css">
+  <link rel="stylesheet" crossorigin href="./assets/byline-D04V-Zwo.css">
+</head>
+<body>
+<a class="skip" href="#play">Skip to playback</a>
+<header>
+ <a class="home" aria-label="Moon GPS" href="./gps.html?m=17"><img src="./mark.svg" alt="" width="28" height="28"><span>Moon GPS</span></a>
+ <div class="credit"><strong class="studio">NLT143 RESEARCH</strong><a href="https://x.com/davidtphung" class="maker" target="_blank" rel="noopener noreferrer">Built by <b>@davidtphung</b></a></div>
+ <div class="tools"><a class="exit" href="./rover.html?site=17">Drive Apollo 17 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6m0 11V6H7"/></svg></a></div>
+</header>
+<main>
+ <h1 class="sr">Tracking Challenger · Apollo 17 liftoff</h1>
+ <section class="console" aria-label="Apollo 17 television">
+  <nav aria-label="Viewpoint" class="selector" id="angles">
+   <button data-view="lens" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10 5-3v10l-5-3z"/></svg>TV camera</button>
+   <button data-view="rover" aria-pressed="false">At the rover</button>
+   <button data-view="close" aria-pressed="false">Camera rig</button>
+  </nav>
+  <div class="monitor" id="monitor">
+   <canvas id="picture" width="720" height="540" aria-label="Inferred reconstruction of the Apollo 17 television broadcast. The stage separates at 9.2 seconds, rises above the valley, then pitches west."></canvas>
+   <div id="receiver" role="status"><span id="receiveMsg">Loading Taurus–Littrow…</span><button type="button" id="retry" hidden>Retry 3D</button></div>
+   <div class="top"><div><i></i><span id="liveLabel">Replay</span></div><span id="time">T−09.2</span></div>
+   <span id="reconstruction">INFERRED · 3D</span>
+   <div id="gate" aria-hidden="true" hidden><i></i></div>
+   <div id="guideDot" aria-hidden="true" hidden></div>
+   <span id="focusGuide" hidden></span>
+   <button id="expand" aria-pressed="false" aria-label="Expand picture" title="Expand picture (F)">
+    <svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+   </button>
+   <div id="comparison" hidden>
+    <div id="paper"><img id="reference" src="./history-images/S72-55421.webp" width="312" height="318" alt="NASA S72-55421, bright cabin above the abandoned lower stage, with a sloping ridge behind."></div>
+    <span class="seam" aria-hidden="true"><b>‹ ›</b></span>
+    <span id="plateName" class="source" aria-hidden="true">NASA · S72-55421</span><span class="model" aria-hidden="true">3D</span>
+    <input id="wipe" min="0" max="100" value="50" type="range" aria-label="Reveal NASA still over the corresponding reconstructed crop">
+    <button id="uncrop">Back to replay</button>
+   </div>
+  </div>
+  <div class="transport">
+   <div class="spool">
+    <button id="play" class="primary" aria-label="Play" title="Play or pause (Space)" disabled>
+     <svg viewBox="0 0 24 24"><path id="glyph" d="M6 4L20 12L6 20Z"/></svg><span>Play</span>
+    </button>
+    <button id="restart" title="Start again (R)" aria-label="Play from beginning"><svg viewBox="0 0 24 24"><path d="M5 9a8 8 0 1 1 .5 8M4 3v6h6"/></svg></button>
+    <div class="track">
+     <div class="ruler"><i class="flash"></i><i class="pitchover"></i></div>
+     <input type="range" aria-label="Playback position" id="seek" min="0" max="36.33" step="0.01" value="0">
+    </div>
+    <output id="stamp" for="seek" aria-live="off">0:00</output>
+    <button id="sound" title="Mission audio (M)" aria-label="Mission audio" aria-pressed="true">
+     <svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="waves" d="M16.5 8a6 6 0 0 1 0 8m2.8-11a10 10 0 0 1 0 14"/><path id="cross" d="m16 9 6 6m0-6-6 6"/></svg>
+    </button>
+   </div>
+   <div class="caption">
+    <span id="voice">NASA</span><span id="words" aria-live="off">Mission audio · 36 seconds</span>
+    <button id="openScript" title="Mission transcript" aria-label="Mission transcript" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M4 6h15M4 12h15M4 18h9"/></svg></button>
+   </div>
+   <span class="sr" id="announce" role="status"></span>
+  </div>
+  <div id="expandedControls" hidden></div>
+ </section>
+ <aside>
+  <div class="intro">
+   <span class="eyebrow">Apollo 17 <i></i> 14 Dec 1972</span>
+   <h2>Tracking Challenger</h2>
+   <p id="intro">The crew has left the rover behind. Its camera turns to follow the last Apollo liftoff.</p>
+  </div>
+  <div class="selector" id="modes" role="group" aria-label="Camera control">
+   <button id="watch" aria-pressed="true">Watch replay</button>
+   <button id="control" aria-pressed="false" disabled>Take control</button>
+  </div>
+  <div id="story">
+   <dl class="readings" aria-label="Modeled camera geometry">
+    <div><dt>Azimuth</dt><dd id="azimuth">288.0°</dd></div>
+    <div><dt>Elevation</dt><dd id="elevation">3.6°</dd></div>
+    <div><dt>Field of view</dt><dd id="field">10.3°</dd></div>
+   </dl>
+   <div class="chapters">
+    <h3>Flight sequence</h3>
+    <button data-cue="0" aria-current="true"><time>00:00</time><span>Ready to stage</span><i></i></button>
+    <button data-cue="9.2"><time>00:09</time><span>First flash</span><i></i></button>
+    <button data-cue="19.65"><time>00:20</time><span>Pitchover call</span><i></i></button>
+    <button data-cue="29.45"><time>00:29</time><span>Thirty seconds</span><i></i></button>
+   </div>
+   <button type="button" id="compare" disabled>
+    <img id="matchThumb" src="./history-images/S72-55421.webp" alt="" width="64" height="64">
+    <span><b id="matchTitle">Compare the NASA still</b><small id="matchLabel">S72-55421 · About 1.47 s after the flash</small></span>
+    <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+   </button>
+   <p id="parkingNote" hidden><b>DERIVED</b> · The view is fitted to the tires and lander in AS17-143-21933. This EVA 3 photo predates liftoff by hours. Sunlight, tire edges and equipment differ. <a href="./photos.html#id=AS17-143-21933&amp;scan=field">See full photograph →</a></p>
+   <p id="compareNote" hidden><b>DERIVED</b> · Slide across the aligned crop. The print matches frames 318–322 of the same broadcast. Brightness and scale differ. <a href="https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf#page=259" target="_blank" rel="noopener">NASA SP-4029 ↗</a></p>
+  </div>
+  <div id="desk" hidden>
+   <div class="difficulty">
+    <label for="lens">Lens</label><select id="lens"><option value="wide">Wide · 38°</option><option value="normal">Medium · 21°</option><option value="follow">Replay zoom</option></select>
+    <label class="assist"><input id="guide" type="checkbox" checked> Guide</label>
+   </div>
+   <div id="latency" class="latency">
+    <div><strong id="signal">Earth to rover</strong><small id="eta">2.48 s return</small></div>
+    <div class="delayTrack" aria-hidden="true"><i></i><b id="packet"></b></div>
+   </div>
+   <div id="paddle" class="paddle" role="group" aria-label="Hold to aim. Use the arrow keys or hold these buttons.">
+    <button id="left" data-direction="left" aria-label="Pan left"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+    <button id="up" data-direction="up"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>Tilt up</button>
+    <button id="right" data-direction="right" aria-label="Pan right"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <button id="down" data-direction="down"><svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>Tilt down</button>
+   </div>
+   <p id="instruct">Press Play. Hold Tilt up on “two” and release as the static begins. Your stops take time to arrive too.</p>
+   <dl class="results">
+    <div><dt>In frame</dt><dd id="seen">—</dd></div>
+    <div><dt>Centered</dt><dd id="center">—</dd></div>
+    <div><dt>Best streak</dt><dd id="best">—</dd></div>
+   </dl>
+   <div id="finish" role="status" hidden><p id="result"></p><button id="again">Try again</button><button id="review">Review my run</button></div>
+  </div>
+  <div class="more">
+   <button id="notes" aria-haspopup="dialog">Sources &amp; method</button>
+   <button id="share">Copy link</button>
+  </div>
+  <p id="alert" role="status" hidden></p>
+ </aside>
+</main>
+<dialog id="research" aria-labelledby="notesTitle">
+ <div class="modalHead"><h2 id="notesTitle">Sources &amp; method</h2><button data-close aria-label="Close sources">×</button></div>
+ <div class="scroll">
+  <figure>
+   <img src="./field/AS17-143-21933.webp" alt="NASA image of the parked lunar rover facing the lander.">
+   <figcaption><a href="./photos.html#id=AS17-143-21933&amp;scan=field">AS17-143-21933</a> · NASA · Apollo Lunar Surface Journal</figcaption>
+  </figure>
+  <h3>The camera on the Moon</h3>
+  <p><b>VERIFIED</b> · The rover carried a color television camera with a 12.5–75 mm lens. NASA specified 350° of pan, −45° to +85° of tilt and about 3° per second. The <a href="./documents.html#id=A17_PressKit&amp;page=128&amp;line=24">Apollo 17 press kit</a> planned a tilt command about two seconds ahead of ignition.</p>
+  <p><b>DERIVED</b> · The mapped camera station is about 135 m from Challenger. At liftoff the modeled light time from that station to Earth’s center is 1.24 s. A command has to reach the rover and the image has to come back. That gives the exercise its 2.48 s delay. Ground-station geometry and electronics add unknown differences.</p>
+  <p><b>INFERRED</b> · The parked rover has its radiator covers open. <a href="./documents.html#id=AS17_TEC&amp;page=1742&amp;line=6">Cernan reported opening them</a> at the parking site. The covers could <a href="./documents.html#id=A17_PressKit&amp;page=117">close automatically</a>. Their position at liftoff is uncertain.</p>
+  <h3>How the replay works</h3>
+  <p><b>VERIFIED</b> · The <a href="./sound/radio/challengerOff.mp3">NASA radio excerpt</a> comes from the <a href="https://apollojournals.org/alsj/a17/a17.launch.html" rel="noopener" target="_blank">Surface Journal ↗</a>. “Abort stage” is part of the <a href="./documents.html#id=AS17_TEC&amp;page=1888&amp;line=25">planned departure sequence</a>. <a href="./documents.html#id=JSC_07904&amp;page=26&amp;line=44">The mission report</a> gives liftoff at 185 h 21 min 37 s elapsed, or 188:01:37 on the adjusted mission clock.</p>
+  <p><b>DERIVED</b> · We aligned a 36.33 s recording with 1,092 broadcast frames. Our playback clock starts at the first audio sample. The first flash is at 9.20 s. The position of one bright patch had a root mean square error of about 1.2 pixels on 255 held-out frames at 320 × 240. Both the NASA still and the moving view come from the same broadcast.</p>
+  <p><b>INFERRED</b> · An ascent model moves the upper stage above a stationary descent stage. The TV path, the direction of the parked rover, the material finishes and flying fragments are estimates. The horizon misses the image by up to 18 pixels at 11 test points. At the 1,500 ft voice call the model has risen about 1,214 ft. The audio and captions preserve the disagreement.</p>
+  <h3>Playing from Earth</h3>
+  <p><b>INFERRED</b> · We treat the field angles as horizontal. The training view limits travel to the mapped sector inside the camera’s stops. Replay zoom uses the fitted lens. Scoring samples the cabin 30 times per second from the flash. Centered means inside the middle half of the frame in both directions.</p>
+  <p>Use the arrow keys to aim. Space plays or pauses, R starts again, M mutes the radio and F expands the view. Hold a direction for continuous movement. A keyboard or screen-reader activation also sends a short pulse.</p>
+  <p><a href="./observations.html#id=a17-salute&amp;pair=on&amp;lander=0">Check the lander orientation</a> · <a href="./ground.html?m=17&amp;frame=AS17-143-21933">Visit the station</a> · <a href="./offline.html#tv">Save offline</a></p>
+ </div>
+</dialog>
+<dialog id="script" aria-labelledby="scriptTitle">
+ <div class="modalHead"><h2 id="scriptTitle">Mission audio</h2><button data-close aria-label="Close transcript">×</button></div>
+ <div class="scroll"><p>DERIVED · Approximate cue times. Select a line to hear the original recording from there.</p>
+  <div id="transcript"></div>
+  <a href="./documents.html#id=AS17_TEC&amp;page=1892&amp;line=5">NASA technical transcript · tape 124/2 →</a>
+ </div>
+</dialog>
+  <script data-atlas-score="1" src="./assets/atlas-score.js"></script>
+  <script data-atlas-nav="1" src="./assets/atlas-nav.js"></script>
+</body></html>
