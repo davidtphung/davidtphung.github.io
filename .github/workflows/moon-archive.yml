@@ -1,0 +1,37 @@
+name: Publish verified Moon Atlas edition
+on:
+  push:
+    branches: [moon-archive-delivery-b206ba6]
+    paths: ['.github/workflows/moon-archive.yml','assemble.py']
+permissions:
+  contents: write
+jobs:
+  package:
+    if: github.repository == 'davidtphung/davidtphung.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 65e1e46dd997702eff74a783f4c9123ac36f32e8
+          path: release
+          persist-credentials: false
+          sparse-checkout: apollo-atlas
+      - name: Verify all paths against the signed-off tree and Atlas inventory
+        run: |
+          python3 assemble.py
+          sha256sum -c Offline-SHA256.txt
+          unzip -tq Moon-Atlas-offline.zip
+      - name: Attach verified files to this edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=davidtphung/davidtphung.github.io
+          tag=moon-archive-b206ba6
+          test "$(gh api repos/$repo/releases/505786520 --jq '[.tag_name,.draft,.target_commitish]|@tsv')" = "$(printf '%s\t%s\t%s' "$tag" true 65e1e46dd997702eff74a783f4c9123ac36f32e8)"
+          gh release upload "$tag" --repo "$repo" Moon-Atlas-offline.zip Offline-SHA256.txt
+          test "$(gh api repos/$repo/releases/505786520 --jq '.assets[]|select(.name=="Moon-Atlas-offline.zip")|.digest')" = "sha256:$(cut -d ' ' -f1 Offline-SHA256.txt)"
