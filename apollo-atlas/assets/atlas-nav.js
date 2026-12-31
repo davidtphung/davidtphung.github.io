@@ -312,6 +312,7 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
      return q||n===m?[[names[j],'Photo reconstruction · Apollo '+n,'ground.html?m='+n+'&scene='+s,'photo',lilac]]:[]
     })
    ],[
+    ['Moon Archive','Imagery, 3D models and datasets','research.html','layers',lunar],
     ['Search evidence','Look up records across missions','./?explore=findEvidence','glass',lunar],
     ['Archive','Browse by record type and source','./?explore=structure','layers'],
     ['Photographs','14,177 archive scans','photos.html#scans=1','photo',lilac],
@@ -359,7 +360,7 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
   box.onclick=e=>{if(e.target===box&&(e.offsetX<0||e.offsetX>box.offsetWidth||e.offsetY<0||e.offsetY>box.offsetHeight))box.close()}
   box.onclose=()=>{box.remove();if(!root.querySelector('dialog[open]'))last?.focus({preventScroll:true})}
   if(['worlds.html','ground.html','rover.html','tv.html'].includes(file)||['Site map','Panoramas','Landing sites','Lunar orbit'].includes(page))active=1
-  if(['documents.html','works.html','evidence.html','observations.html','photos.html','offline.html'].includes(file)||['Systems web','Mission library','Search evidence','Archive','Tools'].includes(page))active=2
+  if(['research.html','documents.html','works.html','evidence.html','observations.html','photos.html','offline.html'].includes(file)||['Systems web','Mission library','Search evidence','Archive','Tools'].includes(page))active=2
   render()
   if(matchMedia('(pointer:fine)').matches)search.autofocus=true
   else box.querySelector('#nav-close').autofocus=true
