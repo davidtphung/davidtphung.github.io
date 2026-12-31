@@ -1,0 +1,45 @@
+﻿mission,title,url,label,rights,confidence
+Apollo 4,Apollo 4 · NASA,https://www.nasa.gov/mission/apollo-4/,VERIFIED,NASA mission history,medium
+Apollo 4,Jonathan McDowell · GCAT launch points,https://github.com/jonheller1/gcatdb/blob/6b520a71348cde2d7a8d832b2b507bafacc722da/exports/csv_files.zip,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 4,McDowell · GCAT spacecraft and stages,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/satcat.tsv#L3034-L3035,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 4,GCAT · launch epochs,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/launchlog.tsv#L1355,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 4,JPL DE421 · Moon and Sun,https://ssd.jpl.nasa.gov/planets/eph_export.html,DERIVED,Ephemeris calculations,medium
+Apollo 4,IERS EOP C04 · Earth orientation,https://hpiers.obspm.fr/iers/eop/eopc04/,DERIVED,Orientation calculations,medium
+Apollo 4,NASA TN D-5399 · Flight report,https://ntrs.nasa.gov/citations/19690029435,VERIFIED,US government · NASA report,high
+Apollo 4,TN D-5399 · PDF copy,https://raw.githubusercontent.com/ElectricallyInclined/ApolloAero/9aa62408d4163ac0e3e0b46a33f564f6579a2acf/ReconstructedReentryData/19690029435.pdf,VERIFIED,US government · NASA report,high
+Apollo 4,NASA TM X-58091 · Radiative heating,https://ntrs.nasa.gov/citations/19720017314,INFERRED,Metadata and factual citation only,medium
+Apollo 4,Ried et al. · Table I transcription,https://github.com/shiropai/starship-sim/blob/8cec355deef3f7495f1c06c4cf7bb85e927046cc/data/reference/c108_validation/apollo4_flight_state.yaml,DERIVED,Metadata and factual citation only,medium
+Apollo 4,NASA SP-4206 · Flight testing,https://github.com/foolip/stagestosaturn/blob/0216ea4839b0ce1e8ab7aa074dbca546cdc61b45/ch12.htm#L571-L614,INFERRED,Metadata and factual citation only,medium
+Apollo 4,NASA media catalog · AS04-01-200,https://github.com/rmluck/NASA-Media-Explorer/blob/269cdbf8608c1cca7f97b19bea8b7b51b0cff64e/data/nasa_full_corpus/nasa_data_1967.json#L179,INFERRED,Metadata and factual citation only,medium
+Apollo 5,Apollo 5 · NASA,https://www.nasa.gov/mission/apollo-5/,VERIFIED,NASA mission history,medium
+Apollo 5,Jonathan McDowell · GCAT launch points,https://github.com/jonheller1/gcatdb/blob/6b520a71348cde2d7a8d832b2b507bafacc722da/exports/csv_files.zip,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 5,McDowell · GCAT spacecraft and stages,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/satcat.tsv#L3108-L3110,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 5,GCAT · launch epochs,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/launchlog.tsv#L1384,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 5,JPL DE421 · Moon and Sun,https://ssd.jpl.nasa.gov/planets/eph_export.html,DERIVED,Ephemeris calculations,medium
+Apollo 5,IERS EOP C04 · Earth orientation,https://hpiers.obspm.fr/iers/eop/eopc04/,DERIVED,Orientation calculations,medium
+Apollo 5,Apollo 5 · NSSDC 1968-007B,https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1968-007B,INFERRED,Metadata and factual citation only,medium
+Apollo 5,NASA SP-4206 · AS-204,https://github.com/foolip/stagestosaturn/blob/0216ea4839b0ce1e8ab7aa074dbca546cdc61b45/ch11.htm#L976-L1037,INFERRED,Metadata and factual citation only,medium
+Apollo 5,GCAT · A/AC.105/INF.187 elements,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/psatcat.tsv#L830-L831,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 6,Apollo 6 · NASA,https://www.nasa.gov/mission/apollo-6/,VERIFIED,NASA mission history,medium
+Apollo 6,Jonathan McDowell · GCAT launch points,https://github.com/jonheller1/gcatdb/blob/6b520a71348cde2d7a8d832b2b507bafacc722da/exports/csv_files.zip,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 6,McDowell · GCAT spacecraft and stages,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/satcat.tsv#L3172-L3173,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 6,GCAT · launch epochs,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/launchlog.tsv#L1414,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo 6,JPL DE421 · Moon and Sun,https://ssd.jpl.nasa.gov/planets/eph_export.html,DERIVED,Ephemeris calculations,medium
+Apollo 6,IERS EOP C04 · Earth orientation,https://hpiers.obspm.fr/iers/eop/eopc04/,DERIVED,Orientation calculations,medium
+Apollo 6,NASA SP-4206 · Failed restart,https://github.com/foolip/stagestosaturn/blob/0216ea4839b0ce1e8ab7aa074dbca546cdc61b45/ch12.htm#L738-L790,INFERRED,Metadata and factual citation only,medium
+Apollo 6,SP-4205 · Alternate test,https://www.hq.nasa.gov/office/pao/History/SP-4205/ch10-5.html,INFERRED,Metadata and factual citation only,medium
+Apollo 6,NASA media caption index,https://github.com/rmluck/NASA-Media-Explorer/blob/269cdbf8608c1cca7f97b19bea8b7b51b0cff64e/data/nasa_full_corpus/nasa_data_1968.json,INFERRED,Metadata and factual citation only,medium
+Apollo 6,JSC scene list · 127 rows,https://github.com/Nctz/Blue-Marble-P-Tech/blob/a5ddb5f7996e0aa1beac863d5efbf1c38dffc9c6/images.json,DERIVED,Metadata and factual citation only,medium
+Apollo 6,Apollo 6 parking orbit · secondary account,https://github.com/MalvinaNikandrou/visual-assistant-eval/blob/f5161638dc1ff6f4bc80c6d29f9218ff87ca8bf6/tasks/obr/data/original/537_Apollo%206_original.txt,INFERRED,Metadata and factual citation only,low
+Apollo-Soyuz,Apollo-Soyuz Test Project · NASA,https://www.nasa.gov/history/45-years-ago-apollo-returns-home-to-end-astp/,VERIFIED,NASA mission history,medium
+Apollo-Soyuz,Jonathan McDowell · GCAT launch points,https://github.com/jonheller1/gcatdb/blob/6b520a71348cde2d7a8d832b2b507bafacc722da/exports/csv_files.zip,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo-Soyuz,McDowell · GCAT spacecraft and stages,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/satcat.tsv#L8032-L8035,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo-Soyuz,GCAT · launch epochs,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/launchlog.tsv#L2758-L2760,DERIVED,CC BY 4.0 · Selected and converted,medium
+Apollo-Soyuz,JPL DE421 · Moon and Sun,https://ssd.jpl.nasa.gov/planets/eph_export.html,DERIVED,Ephemeris calculations,medium
+Apollo-Soyuz,IERS EOP C04 · Earth orientation,https://hpiers.obspm.fr/iers/eop/eopc04/,DERIVED,Orientation calculations,medium
+Apollo-Soyuz,NASA TM X-74149 · JSC-10607,https://ntrs.nasa.gov/citations/19760023154,INFERRED,Metadata and factual citation only,medium
+Apollo-Soyuz,Docking report extracts,https://github.com/chipi/orrery/blob/3e80142146510bb2280605dda41687fe9f5cdaa3/static/data/docking-profiles/apollo-soyuz.json,INFERRED,Metadata and factual citation only,medium
+Apollo-Soyuz,Entry report extracts,https://github.com/chipi/orrery/blob/3e80142146510bb2280605dda41687fe9f5cdaa3/static/data/descent-profiles/apollo-soyuz.json,INFERRED,Metadata and factual citation only,medium
+Apollo-Soyuz,GeoNames · settlements,https://www.geonames.org/,DERIVED,CC BY 4.0 · Selected place coordinates,medium
+Apollo-Soyuz,Offline city index · v3.0.2,https://pypi.org/project/geonamescache/3.0.2/,DERIVED,GeoNames CC BY 4.0,medium
+Apollo-Soyuz,GCAT · docking module,https://github.com/sizhewang25/jonathon-space-archive/blob/baaae2e88576c03efde373c0c410ca78462daf73/data/satcat.tsv#L8044,DERIVED,CC BY 4.0 · Selected and converted,medium

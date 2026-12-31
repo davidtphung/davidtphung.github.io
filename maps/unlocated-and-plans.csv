@@ -1,0 +1,6 @@
+﻿category,label,name,year,source,country
+missing,DERIVED,Luna 9,1966,https://github.com/vasturiano/globe.gl/blob/6820a9c794bddde8e842bb203eaa698f6ed7adfe/example/moon-landing-sites/moon_landings.json,
+missing,DERIVED,Luna 13,1966,https://github.com/vasturiano/globe.gl/blob/6820a9c794bddde8e842bb203eaa698f6ed7adfe/example/moon-landing-sites/moon_landings.json,
+plans,DERIVED,Artemis,,https://www.nasa.gov/humans-in-space/artemis/,United States
+plans,DERIVED,Commercial Lunar Payload Services,,https://www.nasa.gov/commercial-lunar-payload-services/,United States
+plans,DERIVED,Chang’e 7,,https://github.com/chipi/orrery/commit/908ca0d946501a2bca760f7265411d493177752f,China
