@@ -1,0 +1,37 @@
+name: Collect NASA lunar assets
+on:
+  push:
+    branches: [moon-nasa-delivery-b206ba6]
+    paths: ['.github/workflows/nasa-archive.yml','collect.py','models.json.gz']
+permissions:
+  contents: write
+jobs:
+  nasa:
+    if: github.repository == 'davidtphung/davidtphung.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Collect 50 directories at the pinned NASA revision
+        run: |
+          set -euo pipefail
+          git init NASA
+          git -C NASA remote add origin https://github.com/nasa/NASA-3D-Resources.git
+          git -C NASA sparse-checkout init --cone
+          python3 collect.py --paths | git -C NASA sparse-checkout set --stdin
+          git -C NASA fetch --depth 1 --filter=blob:none origin 11ebb4ee043715aefbba6aeec8a61746fad67fa7
+          git -C NASA checkout --detach FETCH_HEAD
+          python3 collect.py
+          sha256sum -c NASA-SHA256.txt
+      - name: Publish only the verified NASA selection
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=davidtphung/davidtphung.github.io
+          tag=moon-archive-b206ba6
+          test "$(gh api repos/$repo/releases/505786520 --jq '.tag_name')" = "$tag"
+          gh release upload "$tag" --repo "$repo" NASA-Moon-assets.zip NASA-SHA256.txt
+          test "$(gh api repos/$repo/releases/505786520 --jq '.assets[]|select(.name=="NASA-Moon-assets.zip")|.digest')" = "sha256:$(cut -d ' ' -f1 NASA-SHA256.txt)"
