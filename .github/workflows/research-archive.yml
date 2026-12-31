@@ -1,0 +1,43 @@
+name: Moon research catalog
+on:
+  push:
+    branches: [moon-research-delivery-b206ba6]
+    paths: ['.github/workflows/research-archive.yml','Moon-Research.zip']
+permissions:
+  contents: write
+jobs:
+  catalog:
+    if: github.repository == 'davidtphung/davidtphung.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the research archive
+        run: |
+          set -euo pipefail
+          echo 'ed113b344e53e835d1ed5d20651219129a1583e53e2319893cb5f6b144d6ce7f  Moon-Research.zip' > Research-SHA256.txt
+          sha256sum -c Research-SHA256.txt
+          unzip -q Moon-Research.zip -d catalog
+          cd catalog
+          sha256sum -c SHA256SUMS.txt
+          python3 - <<'PY'
+          import json, csv, pathlib, re
+          s=pathlib.Path('Open Moon Archive.html').read_text()
+          rows=json.loads(s.split('type="application/json">')[1].split('</script>')[0])['rows']
+          assert len(rows)==56117
+          for path,n in [('photos/frame-crosswalk',18131),('photos/scan-editions',14177),('research/docs-index',1476),('research/film-index',283),('research/nasa-3d',137),('maps/photo-outlines',11400)]:
+            assert len(list(csv.DictReader(open(path+'.csv',encoding='utf-8-sig'))))==n
+          print('PASS',len(rows))
+          PY
+      - name: Attach research edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=davidtphung/davidtphung.github.io
+          tag=moon-archive-b206ba6
+          test "$(gh api repos/$repo/releases/505786520 --jq '.tag_name')" = "$tag"
+          gh release upload "$tag" --repo "$repo" Moon-Research.zip Research-SHA256.txt
+          test "$(gh api repos/$repo/releases/505786520 --jq '.assets[]|select(.name=="Moon-Research.zip")|.digest')" = "sha256:$(cut -d ' ' -f1 Research-SHA256.txt)"
