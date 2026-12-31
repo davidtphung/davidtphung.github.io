@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{background:#050507;color:white;font:16px/1.55 system-ui;margin:auto;max-width:980px;padding:4vw}header,form,nav{display:flex;gap:9px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}b{font-size:23px;letter-spacing:-1px}small,p,details{color:#b7b8c4}button,input,select{background:#141419;color:white;border:1px solid #33333d;border-radius:14px;font:inherit;padding:9px 14px;max-width:100%}button{cursor:pointer}button:hover,input:focus{border-color:#4f7cff}button[aria-pressed=true],form button{color:black;background:white}input{flex:1;min-width:120px;accent-color:#6c4cf1}canvas{width:100%;display:block;background:radial-gradient(ellipse,#151423,transparent 70%);cursor:crosshair}h1{font-size:clamp(25px,4vw,44px);letter-spacing:-.05em;margin:26px 0 0}a{color:white}#read{font:14px monospace;color:#ddd;margin:14px 0}summary{cursor:pointer}details{margin-top:18px}
 </style>
-<header><b>Brainwave</b><a href="https://sere.davidtphung.com/brainwave/#galaxy/k=L1">Galaxy ↗</a><small>NLT143 RESEARCH　 /　 SIGNAL LAB</small></header>
+<header><b>Brainwave</b><a href="./index.html#galaxy/k=L1">Galaxy ↗</a><small>NLT143 RESEARCH　 /　 SIGNAL LAB</small></header>
 <h1>Galaxy · Signal Lab</h1><p>Try “play piano”, “listen to music”, “speak”, “touch”, “heartbeat” or “synapses”.</p>
 <form><input id=q aria-label="Scenario" value="play piano" maxlength=150><button>Run ↗</button></form>
 <p id=note role=status></p>
@@ -68,7 +68,7 @@ function change(i){
  $('#scope').textContent=[
  'SIMULATED · One human contact layout · Pulses on selected labels only',
  'MEASURED · One human listener · Recorded high-frequency activity',
- 'SIMULATED · Heart only · Illustrative waveform at 75 bpm · No patient data',
+ 'MEASURED · MIT-BIH 208 · ECG replay · MLII · 360 Hz · One participant',
  'PREDICTED · Human temporal cortex · One patient · Inputs to segment 6644185383 · White exc / violet inh · Blank voxels unknown','Device monitor · local only · no recording to disk'][i]
  $('#angle').disabled=i===2
  if(i===0)pick=contacts.findIndex(c=>active.test(c.source_label))
@@ -77,16 +77,18 @@ function change(i){
 buttons.forEach((b,i)=>b.onclick=()=>change(i))
 $('form').onsubmit=e=>{
  e.preventDefault();let v=$('#q').value.toLowerCase()
- if(/synap|h01|voxel/.test(v))return change(3)
- if(/ganglion|openbci/.test(v))return change(4)
- if(/heartbeat|ekg|ecg/.test(v))return change(2)
- if(/recorded music/.test(v))return change(1)
- let a=[]
- if(/music|listen|hear|piano|guitar|speak/.test(v))a.push('superiortemporal')
- if(/walk|move|piano|guitar|speak/.test(v))a.push('precentral')
- if(/touch|piano|guitar/.test(v))a.push('postcentral')
- if(/speech|speak/.test(v))a.push('parsopercularis')
- if(!a.length){playing=false;return say('No scenario match. Previous view paused. Try a listed example.')}
+ const words=new Set(v.match(/[a-z0-9]+/g)||[])
+ const has=(list)=>list.split(' ').some(word=>words.has(word))
+ if(has('synapse synapses h01 voxel voxels'))return change(3)
+ if(has('ganglion openbci'))return change(4)
+ if(has('heart heartbeat heartbeats ekg ecg'))return change(2)
+ if(has('recorded')&&has('music'))return change(1)
+ const a=[]
+ if(has('music listen listening hear hearing piano guitar speak speaking'))a.push('superiortemporal')
+ if(has('walk walking move moving piano guitar speak speaking'))a.push('precentral')
+ if(has('touch touching piano guitar'))a.push('postcentral')
+ if(has('speech speak speaking'))a.push('parsopercularis')
+ if(!a.length){change(0);playing=false;active=/$^/;pick=0;return say('No scenario match. No regions selected. Try a listed example.')}
  active=new RegExp(a.join('|'));change(0)
 }
 tile.onchange=()=>pick=0
@@ -157,5 +159,6 @@ function draw(now){
  $('#read').textContent=mode===3?'Voxel '+r.slice(0,3)+' · '+r[3]+' → 6644185383 · '+r[4]+' · annotation '+r[5]+' · '+rows.length+' sites in tile':t.toFixed(2)+' s · '+(r?'E'+r.id+' · '+r.source_label+' · ':mode===0?'SIMULATED drive · ':'ECG mV · ')+value(pick,t).toFixed(3)+' · last 6 s'
  if(playing)requestAnimationFrame(draw);else setTimeout(()=>requestAnimationFrame(draw),90)
 }
+if(location.protocol==='file:')document.querySelector('header a').href='https://sere.davidtphung.com/brainwave/#galaxy/k=L1'
 change(0);requestAnimationFrame(draw)
 </script>
