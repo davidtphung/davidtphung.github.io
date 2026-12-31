@@ -1,17 +1,17 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-LyCtxTgg.js"></script>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lunar drive · Apollo Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./mark.svg"><meta name="twitter:image" content="https://sere.davidtphung.com/apollo-atlas/small.png"><meta name="twitter:image:alt" content="Apollo Atlas orbital Moon emblem"><meta property="og:image:alt" content="Apollo Atlas lunar globe with six landing sites"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@davidtphung"><meta property="og:image" content="https://sere.davidtphung.com/apollo-atlas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:title" content="Lunar drive · Apollo Atlas"><link rel="apple-touch-icon" href="./touch.png">  <script type="module" crossorigin src="./assets/rover-c6mGONwM.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/three.core-Cc1Ytdh1.js">
   <link rel="modulepreload" crossorigin href="./assets/three.module-DnZQiuzW.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-contact-C4OHKYyY.js">
-  <link rel="modulepreload" crossorigin href="./assets/drivetrain-DKWsjufL.js">
-  <link rel="modulepreload" crossorigin href="./assets/earth-material-CThKWHKh.js">
   <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-Du72R67h.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-foil-AVdgEGn5.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-C_haYNpG.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-seq-DeoSdV3C.js">
+  <link rel="modulepreload" crossorigin href="./assets/drivetrain-uExTEB05.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-foil-D3qNtR5P.js">
   <link rel="modulepreload" crossorigin href="./assets/clocks-zQnH-5Lc.js">
-  <link rel="modulepreload" crossorigin href="./assets/routes-DjBw8ifL.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-roving-CZTA_U7K.js">
+  <link rel="modulepreload" crossorigin href="./assets/routes-BlvCn1Dw.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-roving-sEML3HtN.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-contact-C4OHKYyY.js">
+  <link rel="modulepreload" crossorigin href="./assets/earth-material-CThKWHKh.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-gear-finish-CT4wNAcH.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-seq-BYSwHbps.js">
   <link rel="modulepreload" crossorigin href="./assets/optical-overlay-jDi-FTMu.js">
   <link rel="modulepreload" crossorigin href="./assets/world-tracking-CjftQ7Sx.js">
   <link rel="modulepreload" crossorigin href="./assets/world-shader-D-RqaQ4A.js">
@@ -20,15 +20,15 @@
   <link rel="modulepreload" crossorigin href="./assets/history-BllPPeD0.js">
   <link rel="modulepreload" crossorigin href="./assets/data-pack-dnRDd-Oo.js">
   <link rel="modulepreload" crossorigin href="./assets/data-Rwp0oYAE.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-terrain-BpdKYMhZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-terrain-BLmM7itZ.js">
   <link rel="modulepreload" crossorigin href="./assets/world-hardware-data-ClLzhLdi.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-hardware-0bB6CYYO.js">
-  <link rel="modulepreload" crossorigin href="./assets/rover-sound-DWHKd05g.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-hardware-DuprIN6L.js">
+  <link rel="modulepreload" crossorigin href="./assets/rover-sound-D1830goZ.js">
   <link rel="stylesheet" crossorigin href="./assets/optical-overlay-bM0s-5_w.css">
   <link rel="stylesheet" crossorigin href="./assets/world-tracking-DkFD3V4Y.css">
   <link rel="stylesheet" crossorigin href="./assets/history-VOSnevhD.css">
   <link rel="stylesheet" crossorigin href="./assets/world-hardware-Dd-rz6WC.css">
-  <link rel="stylesheet" crossorigin href="./assets/rover-BoxqE2bS.css">
+  <link rel="stylesheet" crossorigin href="./assets/rover-Be_Z20j_.css">
   <link rel="stylesheet" crossorigin href="./assets/byline-D04V-Zwo.css">
 </head>
 <body class="drive">
@@ -82,18 +82,41 @@
      <small>VERIFIED · Historical sequence. INFERRED · Hardware appearance and dust. The selected stage is independent of practice time and lighting.</small>
     </details>
     <div id="radioShelf">
-     <h2>Mission audio</h2>
+     <div class="radioHead"><h2>Mission radio</h2><span id="callCount"></span></div>
+     <div class="radioModes">
+      <select id="radioBand" aria-label="Recording collection" disabled><option>Site picks</option></select>
+      <label><input id="callAdvance" type="checkbox">Play next</label>
+     </div>
      <div class="selectCall"><select id="radioChoice" aria-label="Recording" disabled></select><button type="button" id="playCall" aria-pressed="false" disabled>Play</button></div>
+     <div class="radioMeter"><progress id="callProgress" aria-label="Recording progress" value="0" max="1"></progress><span id="callTime"></span></div>
      <div id="callMeta"></div>
      <div id="callInfo" aria-live="polite"></div>
-     <div class="listenLinks"><a id="callSource" target="_blank" rel="noopener noreferrer"></a><a id="callRoute" hidden>Open route cue</a><a id="tvStation" href="./tv.html" hidden>Track Challenger →</a></div>
      <details hidden><summary>Read captions</summary><div id="callText"></div></details>
-     <small>DERIVED · Edited NASA audio with approximate captions. Plays independently of practice.</small>
+     <div class="listenLinks"><a id="callSource" target="_blank" rel="noopener noreferrer"></a><a id="callRecord" hidden>Flight record</a><a id="callRoute" hidden>Route cue</a></div>
+     <small id="callRights"></small>
+     <small>DERIVED · Edited audio and approximate captions. Playback is independent of your drive.</small>
+     <div class="radioWatch">
+      <a href="./photos.html#type=history&amp;id=S72-55170"><img src="./history-images/S72-55170.webp" width="46" height="46" loading="lazy" decoding="async" alt=""><span>Houston<small>Fender repair</small></span></a>
+      <a id="tvStation" href="./tv.html"><span>Challenger<small>TV replay ↗</small></span></a>
+     </div>
     </div>
     <h2 id="instructions">Field guide</h2>
+    <div id="powerPanel" role="group" aria-labelledby="powerTitle" tabindex="-1" hidden>
+     <strong id="powerTitle">Rover battery</strong>
+     <dl>
+      <dt>Charge remaining</dt><dd id="chargeLeft"></dd>
+      <dt>Drive consumption</dt><dd id="chargeRate"></dd>
+      <dt>Estimated range</dt><dd id="chargeRange"></dd>
+     </dl>
+     <small>DERIVED · Simulated range uses the vehicle-only rate in <a href="https://ntrs.nasa.gov/citations/19750013242" target="_blank" rel="noopener noreferrer">NASA JSC-09423, table 4-IX</a>. It excludes other loads and terrain effects.</small>
+     <p>INFERRED · In reserve practice, start with just enough charge to reach the first gate in a straight line. Drive manually. Amber warns when the estimated range falls short of the remaining course.</p>
+     <button type="button" id="reserveRun">Start on reserve</button>
+     <button type="button" id="fullRun">Restart with full charge</button>
+     <small>Both options clear the recorded run. Ride and Restart also restore full charge.</small>
+    </div>
     <p>Follow the gold marker through three gates. Slide across the steering arrows for fine turns. Drag the view to look around. Double-tap the terrain to recenter. Use Track for a moving shot or Wheel to inspect the right rear tire and its tracks. Ride starts a guided run from the lander. Drive coach lets you repeat this course with updated approach speeds. Steer, brake or accelerate to take over at any time.</p>
     <p>Driver and Crew follow the helmets. Drag to change the angle. Steering returns to Chase. Wide frames the rover and lander. Review drive replays up to two minutes of your own practice. Scrub to inspect the tracks or download a CSV of vehicle and wheel readings. Restart clears the run.</p>
-    <dl><dt>Driver, crew, chase</dt><dd>I</dd><dt>Site film</dt><dd>K</dd><dt>Review or return</dt><dd>T</dd><dt>Raised wheel camera</dt><dd>U</dd><dt>Wide camera</dt><dd>F</dd><dt>Ride or pause</dt><dd>P</dd><dt>Drive coach</dt><dd>L</dd><dt>Surface or voxel</dt><dd>B</dd><dt>Drive</dt><dd>Arrows or WASD</dd><dt>Brake</dt><dd>Space</dd><dt>Cockpit or chase</dt><dd>C</dd><dt>Tracking camera</dt><dd>V</dd><dt>Wheel camera</dt><dd>X</dd><dt>Fender · 16 &amp; 17</dt><dd>O</dd><dt>Rover sound</dt><dd>M</dd><dt>Mission audio</dt><dd>J</dd><dt>Instruments</dt><dd>H</dd><dt>Restart</dt><dd>R</dd></dl>
+    <dl><dt>Missions and camera views</dt><dd>N</dd><dt>Driver, crew, chase</dt><dd>I</dd><dt>Site film</dt><dd>K</dd><dt>Review or return</dt><dd>T</dd><dt>Raised wheel camera</dt><dd>U</dd><dt>Wide camera</dt><dd>F</dd><dt>Ride or pause</dt><dd>P</dd><dt>Drive coach</dt><dd>L</dd><dt>Surface or voxel</dt><dd>B</dd><dt>Drive</dt><dd>Arrows or WASD</dd><dt>Brake</dt><dd>Space</dd><dt>Cockpit or chase</dt><dd>C</dd><dt>Tracking camera</dt><dd>V</dd><dt>Wheel camera</dt><dd>X</dd><dt>Fender · 16 &amp; 17</dt><dd>O</dd><dt>Rover sound</dt><dd>M</dd><dt>Mission audio</dt><dd>J</dd><dt>Instruments</dt><dd>H</dd><dt>Restart</dt><dd>R</dd></dl>
     <p><a id="driveReplay"></a></p><p><a id="driveWalk">Explore on foot</a></p>
     <a id="pan">See site panoramas ↗</a>
     <p>Standard gamepad · Left stick to steer, triggers to drive or reverse, south button to brake, north button to change the view.</p>
@@ -111,6 +134,11 @@
  <div class="place"><strong id="local"></strong><span hidden id="fenderTag" role="status"></span><span id="tip" role="status">Loading lunar terrain…</span><button id="coachReport" type="button" hidden aria-controls="driveCoach">View feedback <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
  <div id="target" hidden aria-hidden="true"><i></i></div>
  <aside class="telemetry" aria-label="Instruments">
+  <div id="contactNotice" role="status" aria-atomic="true"></div>
+  <button type="button" id="drivePower" aria-controls="powerPanel" title="Battery and reserve practice" hidden>
+   <span class="batteryCell" aria-hidden="true"><i id="batteryFill"></i></span><span id="chargeReadout"></span>
+  </button>
+  <span id="powerWarning" role="status" aria-atomic="true"></span>
   <div id="speed"><strong id="velocity">0.0</strong> km/h</div>
   <div class="meter"><div id="bar"></div></div>
   <div class="dials"><span>HDG <b id="hdg"></b></span><span>SLOPE <b id="grade"></b></span></div>
@@ -132,7 +160,7 @@
   </svg>
  </aside>
 </div>
-<div id="radioOverlay" hidden><div><b>NASA · Recording</b><div id="radioLine" aria-live="polite"></div></div><button type="button" id="endCall" aria-label="Stop recording"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6Z"/></svg></button></div>
+<div id="radioOverlay" hidden><div><b id="callMission">NASA · Recording</b><div id="radioLine" aria-live="polite"></div></div><button type="button" id="endCall" aria-label="Stop recording"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6Z"/></svg></button></div>
 <section id="showFilm" aria-label="Simulated site film" hidden>
  <div class="filmTitle">
   <div><span id="filmSite"></span><strong id="filmShot"></strong></div>
