@@ -1,4 +1,4 @@
-import{v as O,d as A,_ as P,G as B}from"./three.core-Cc1Ytdh1.js";import{B as R,w as I}from"./world-foil-D3qNtR5P.js";function Z(){const e=new O({color:16776695,depthWrite:!1});e.onBeforeCompile=o=>{o.vertexShader=`varying vec2 solarXY;
+import{v as O,d as A,_ as P,G as B}from"./three.core-Cc1Ytdh1.js";import{B as R,w as I}from"./world-foil-BYsJDMfN.js";function Z(){const e=new O({color:16776695,depthWrite:!1});e.onBeforeCompile=o=>{o.vertexShader=`varying vec2 solarXY;
 `+o.vertexShader.replace("#include <begin_vertex>",`#include <begin_vertex>
 solarXY=position.xy;`),o.fragmentShader=`varying vec2 solarXY;
 `+o.fragmentShader.replace("#include <color_fragment>",`
