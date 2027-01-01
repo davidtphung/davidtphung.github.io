@@ -64,8 +64,6 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
 #mix #mixResume[hidden]{display:none}
 #mix #mixNotes{color:#bac8d9;font:13px/1.5 var(--atlas-type)}
 #mix #mixNotes a{color:var(--atlas-accent)}
-#mix [data-score-downloads]{border-top:1px solid #ffffff24}
-.atlasDownloads summary{font:550 14px/1.3 var(--atlas-type)}
 [data-restart-track]{border:1px solid #ffffff1f;border-radius:16px!important;min-height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--atlas-accent)!important;font:570 14px/1.2 var(--atlas-type)!important;width:100%!important;height:auto!important;padding:10px 12px!important;background:#9cd9ff17!important;margin-bottom:8px}
 @media(max-width:1120px){
  header[data-atlas-shell].bar .utility .maker span{display:none}
@@ -260,7 +258,7 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
     return view.has('offline')?'Offline originals':({history:'Mission history',captions:'NASA captions'})[view.get('type')]||'Photographs'
    }
    if(file==='evidence.html')return ({radio:'Mission radio',film:'Mission footage'})[params.get('tab')]||''
-   if(file==='maps.html')return ({earth:'Earth',galaxy:'Galaxy',brain:'Brain'})[params.get('view')||'earth']
+   if(file==='maps.html')return params.get('view')==='galaxy'?'Galaxy':'Earth'
    if(file==='gps.html')return params.has('missions')||document.querySelector('#missionPanel:not([hidden])')?'Missions':'Moon GPS'
    if(file==='worlds.html')return ({ladder:'Climb into Eagle',cabin:'Inside Eagle'})[params.get('board')]||(location.hash==='#rover'?'Drive the rover':'Explore the landing site')
    if(file==='ground.html')return names[scenes.indexOf(params.get('scene'))]||'Surface walk'
@@ -294,8 +292,7 @@ body[data-atlas-page="gps.html"] #mix .mixHead{padding-block:14px 10px;backgroun
     ['LRO orbit','Replay a Lunar Reconnaissance Orbiter pass','./?explore=orbit&track=lro','orbit'],
     ['Moon origins','Formation and cultural stories','./?explore=origins','chart',lunar],
     ['Earth','Apollo facilities and transport routes','maps.html?view=earth','layers',lunar],
-    ['Galaxy','Stars in the solar neighborhood','maps.html?view=galaxy','orbit',lilac],
-    ['Brain','Explore anatomy in 3D','maps.html?view=brain','chart',gold]
+    ['Galaxy','Stars in the solar neighborhood','maps.html?view=galaxy','orbit',lilac]
    ],[
     ['Landing sites','Apollo '+m+' · Surface landmarks','mission/#/sites?m=a'+m,'pin',gold],
     ['Lunar orbit','Apollo '+m+' · Explore the Moon','mission/#/moon?m=a'+m+'&t=0','moon'],

@@ -4,11 +4,7 @@
  const ATLAS_BASE=new URL('../',document.currentScript.src).href
  const tracks=[['Still Sea','stillsea',202],['Long Traverse','traverse',211],['Porch Light','eagle',192],['Earthrise','earthrise',189],['Orbit','orbit',223]]
  const page=document.querySelector('meta[name="moon-entry"]')?'gps.html':location.pathname.split('/').pop()
- const release='https://github.com/davidtphung/davidtphung.github.io/releases/download/moon-score-v2/'
- const wav=name=>release+name.replace(' ','-')+'.wav'
  const overlap=12
- const zip='<a style="display:block;color:#9bd1ff;padding:8px 0" href="'+release+'Apollo-Atlas.mp3" download>Continuous mix · 16:09 ↓ MP3</a><a style="display:block;color:#9bd1ff;padding:8px 0" href="'+release+'Moon-Score.zip" download>Logic import kit · WAVs, cues &amp; effects ↓</a>'
- const downloads=tracks.map(([name])=>'<a style="display:block;min-height:36px;padding:8px 0;color:#92cdff" href="'+wav(name)+'" download>'+name+' ↓ WAV</a>').join('')+zip
  const yt=[
   ['Space Oddity · David Bowie','iYYRH4apXDo'],
   ['Rocket Man · Elton John','DtVBCG6ThDk'],
@@ -217,16 +213,16 @@
   player.onended=()=>{if(player===current())void deck.play(nextIndex(),0)}
  }
  addEventListener('pagehide',()=>{deck.pause();stopVideo()})
- const native={'rover.html':'#brief','ground.html':'#listen','worlds.html':'a[href$="/Apollo-Atlas.mp3"]','gps.html':'#mixNotes'}[page]
+ // Moon GPS supplies its own score, mission radio and embedded video controls.
+ if(page==='gps.html')return
+ const native={'rover.html':'#brief','ground.html':'#listen','worlds.html':'#scoreNow'}[page]
  if(native){
   function attach(){
-   const el=document.querySelector(native)
-   if(!el||document.querySelector('[data-score-downloads]'))return
-   const container=page==='worlds.html'?el.parentElement:el
+   const container=document.querySelector(native)
+   if(!container||document.querySelector('[data-score-player]'))return
    const box=document.createElement('div')
-   box.dataset.scoreDownloads=''
+   box.dataset.scorePlayer=''
    box.style.cssText='width:100%;font-size:14px;line-height:1.5'
-   box.innerHTML='<details class="atlasDownloads"><summary style="min-height:44px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600">Downloads · 48 kHz WAV <span aria-hidden="true">⌄</span></summary>'+downloads+'</details>'
    if(onDrive){
     const select=document.createElement('select')
     select.setAttribute('aria-label','Play score track')
@@ -241,7 +237,7 @@
     restart.onclick=()=>deck.play()
     box.prepend(select,restart)
    }
-   if(page!=='gps.html')addVideos(box)
+   addVideos(box)
    const dialog=container.closest('dialog')
    if(dialog)dialog.addEventListener('close',stopVideo,{once:true})
    if(page==='rover.html'){
@@ -252,13 +248,10 @@
    }else container.after(box)
   }
   attach()
-  if(onDrive)deck.watch(state=>{if(state==='progress')return;const s=document.querySelector('[data-score-downloads] select');if(s)s.value=String(index)})
+  if(onDrive)deck.watch(state=>{if(state==='progress')return;const s=document.querySelector('[data-score-player] select');if(s)s.value=String(index)})
   if(page==='rover.html')return
-  const observer=new MutationObserver(()=>{
-   attach()
-   if(page==='gps.html'&&document.querySelector('[data-score-downloads]'))observer.disconnect()
-  })
-  observer.observe(page==='gps.html'?document.body:document.querySelector('dialog')||document.body,{childList:true,subtree:page!=='gps.html'})
+  const observer=new MutationObserver(attach)
+  observer.observe(document.querySelector('dialog')||document.body,{childList:true,subtree:true})
   return
  }
  const slot=document.querySelector('[data-score-slot]')
@@ -304,13 +297,13 @@
  summary{min-height:44px;padding:12px 0;list-style:none}summary::-webkit-details-marker{display:none}
  summary::after{content:'＋';float:right;color:#a7bad1}details[open] summary::after{content:'−'}
  details,footer{border-top:1px solid #ffffff16}
- #score-extras a{display:flex!important;align-items:center;font-size:14px}a{text-decoration:none;color:#a7d9ff}
+ a{text-decoration:none;color:#a7d9ff}
  footer{padding-top:4px}footer a{display:inline-flex;align-items:center}#score-navigate{background:none;color:#a7d9ff;width:auto;font-size:14px}
  @media(max-width:450px){dialog{padding:14px 14px 6px;border-radius:22px}.album{margin-top:15px;gap:12px}.art{width:62px}.track{padding-inline:9px;gap:9px;min-height:44px}}
  @media(max-height:630px){.art{width:50px}.album{margin:10px 0 0}.now span{display:none}section{margin:0}#score-play{width:46px;height:46px}}
 
  </style>
- <button id="score-open" aria-label="Music and WAV downloads" title="Music and WAV downloads" aria-haspopup="dialog">`+note+`</button>
+ <button id="score-open" aria-label="Open music player" title="Open music player" aria-haspopup="dialog">`+note+`</button>
  <dialog aria-labelledby="score-heading">
  <header><div><small>NLT143 RESEARCH</small><h2 id="score-heading">Moon Music</h2></div><button id="score-close" aria-label="Close music">×</button></header>
  <div class="album"><div class="art" aria-hidden="true"><img alt="" src="`+ATLAS_BASE+`small.png"></div>
@@ -321,7 +314,7 @@
  <label class="volume">Volume<input type="range" id="score-gain" min="0" max="100" value="45"><output id="score-level" for="score-gain">45%</output></label>
  <div id="score-status" role="status"></div>
  <div class="songs">`+tracks.map(([name,,length],i)=>'<button class="track" aria-label="Play '+name+' from beginning" data-track="'+i+'"><span>'+String(i+1).padStart(2,'0')+'</span><b>'+name+'</b><time>'+clock(length)+'</time>'+play+'</button>').join('')+`</div>
- <div id="score-extras"><details data-score-downloads><summary>Downloads · 48 kHz WAV</summary>`+downloads+`</details></div>
+ <div id="score-extras"></div>
  <footer><button id="score-navigate">Explore Atlas →</button><a href="`+ATLAS_BASE+`offline.html">Save offline</a></footer></dialog>`
  const $=id=>root.getElementById('score-'+id)
  const dialog=root.querySelector('dialog')
