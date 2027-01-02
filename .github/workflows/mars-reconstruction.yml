@@ -29,7 +29,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install image libraries
-        run: python3 -m pip install --only-binary=:all: --no-input numpy==2.2.6 opencv-python-headless==4.12.0.88 pillow==12.2.0 requests==2.33.1
+        run: |
+          python3 -m pip install --only-binary=:all: --no-input numpy==2.2.6 opencv-python-headless==4.12.0.88 pillow==12.2.0 requests==2.33.1
       - name: Match, triangulate and checkpoint onto a data-only branch
         env:
           ROVER: ${{ matrix.rover }}
