@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#050608">
+ <title>Moon GPS · Surface view</title>
+ <meta name="description" content="Look around the Apollo panoramas. Follow reconstructed astronaut and rover traverses at all six landing sites.">
+ <link rel="icon" href="./mark.svg">
+  <script type="module" crossorigin src="./assets/street-D6UmZHOV.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-DTpK0bVd.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-DOmXh4Xo.js">
+  <link rel="modulepreload" crossorigin href="./assets/drivetrain-Bs1CCVuT.js">
+  <link rel="modulepreload" crossorigin href="./assets/clocks-zQnH-5Lc.js">
+  <link rel="modulepreload" crossorigin href="./assets/routes-CqmtOMwr.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-pack-dnRDd-Oo.js">
+  <link rel="modulepreload" crossorigin href="./assets/photo-library-Pl1E2p5K.js">
+  <link rel="stylesheet" crossorigin href="./assets/street-ByI_9v5C.css">
+</head>
+<body>
+<main id="stage">
+ <canvas id="view" tabindex="0" aria-label="Lunar surface. Drag or use arrow keys to look around. Press plus or minus to zoom, and W or S to move on a track."></canvas>
+ <div id="still" hidden></div>
+ <div class="shade"></div>
+ <div class="top">
+  <div class="glass brand"><a href="./gps.html" aria-label="Back to Moon GPS"><i data-icon="back"></i><span>Moon GPS</span></a><button id="pick" aria-haspopup="dialog"><span id="mission">Apollo 17</span><i data-icon="down"></i></button></div>
+  <button id="compass" aria-label="Reset viewing angle" title="Reset view"><canvas width="432" height="86" id="tape"></canvas></button>
+  <div class="glass tools"><button id="share" aria-label="Share this view" title="Share view"><i data-icon="share"></i></button><button id="info" aria-label="Sources and controls" title="Sources and controls"><i data-icon="info"></i></button><div data-score-slot></div><button data-modes aria-label="Explore Apollo Atlas" title="Explore Apollo Atlas"><i data-icon="grid"></i></button></div>
+ </div>
+ <section class="title">
+  <div id="eyebrow"></div>
+  <h1 id="place"></h1>
+  <button id="credit" title="Evidence and camera position" aria-haspopup="dialog"></button>
+  <button id="switchPlate" class="glass" hidden><i data-icon="stack"></i><span></span></button>
+ </section>
+ <div class="glass zoom"><button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button><button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button><button id="reset" title="Reset view" aria-label="Reset view"><i data-icon="target"></i></button></div>
+ <div id="notice" role="status"></div>
+ <div class="glass inset">
+  <button id="routeMap" title="Drop onto this route or select a stop" aria-label="Route map. Select a point to travel there or press Enter to choose a stop"><canvas id="mini"></canvas></button>
+  <button id="list" aria-haspopup="dialog"><i data-icon="path"></i><span>Route stops</span><i data-icon="up"></i></button>
+ </div>
+ <section id="console" aria-label="Surface navigation">
+  <div id="station" class="glass">
+   <button id="prev" title="Previous stop" aria-label="Previous stop"><i data-icon="back"></i></button>
+   <button id="stops" aria-haspopup="dialog"><span id="where"></span><small id="distance"></small></button>
+   <button id="next" title="Next stop" aria-label="Next stop"><i data-icon="next"></i></button>
+  </div>
+  <div class="glass" id="motion" hidden>
+   <button id="go" aria-label="Follow path"><i data-icon="play"></i></button>
+   <label><span><b id="progress"></b><small id="remain"></small></span><input id="seek" type="range" min="0" max="10000" value="0" aria-label="Distance along reconstructed route"></label>
+   <button id="pace" title="Change playback speed" aria-label="Change playback speed">1×</button>
+  </div>
+  <div class="glass modes" role="group" aria-label="View">
+   <button id="photo"><i data-icon="camera"></i><span>Photo</span></button>
+   <button id="walk"><i data-icon="person"></i>Walk</button>
+   <button id="drive"><i data-icon="rover"></i>Drive</button>
+  </div>
+ </section>
+ <div id="viewTools"><button class="glass" id="cockpit" hidden><i data-icon="seat"></i><span>Cockpit</span></button><a class="glass" id="manual" hidden>Free roam <i data-icon="external"></i></a></div>
+ <aside><strong>NLT143 RESEARCH</strong><a href="https://x.com/davidtphung" target="_blank" rel="noopener">Built by @davidtphung</a></aside>
+</main>
+<dialog id="drawer" aria-labelledby="panelTitle">
+ <div class="bar"><h2 id="panelTitle"></h2><button id="close" aria-label="Close"><i data-icon="close"></i></button></div>
+ <div id="sheet"></div>
+</dialog>
+  <script data-atlas-score="1" src="./assets/atlas-score.js"></script>
+  <script data-atlas-nav="1" src="./assets/atlas-nav.js"></script>
+</body>
+</html>
