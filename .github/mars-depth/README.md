@@ -1,0 +1,9 @@
+# Mars Atlas Navcam stream
+
+Independent educational visualization by NLT143 RESEARCH, built by @davidtphung. Imagery and camera metadata from NASA/JPL-Caltech, with no endorsement implied. [NASA media guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+
+The scheduled worker examines the Curiosity and Perseverance traverses. It checks exact sol and numeric site and drive against published NASA Navcam records. Only complete, paired observations with compatible poses enter the solver. It uses the original calibration, compact rectification, bidirectional semi-global matching, a local correlation test and conservative face masks. Uncertain measurements leave holes. Calibration and range estimates are unsuitable for navigation.
+
+The two independent data branches mars-depth-msl and mars-depth-mars2020 each have one index.json and immutable files named for their SHA-256 digests. Each .ms3 file starts with a little-endian uint32 JSON byte length and UTF-8 metadata, followed by the listed frames in order. Each frame contains imageBytes of WebP, then gridBytes of GZIP-compressed little-endian disparity and connectivity words. The URLs and digests of the NASA source files, ordered left then right, are in the header. The top two bits flag supported triangles and the lower fourteen contain disparity in sixteenths of a pixel. A zero word has no measured depth. Frames failing the depth test can still contribute original photograph directions with an empty mesh.
+
+Jobs use GitHub's default branch only to read this processing kit. Only the corresponding data branch receives changes. The 15 original bundled stops are skipped. Unchecked stops take priority. Failed downloads retry later and missing imagery is periodically checked for late arrivals. The camera, pose and frame limits intentionally leave some locations without meshes. Active program updates and capture times can differ by months or years.
