@@ -402,6 +402,15 @@
       "inputSHA256": "16a1aa66c3f48c1bca252795827db7b417876217aff0f5e1aff18027fab2327b"
     },
     {
+      "path": "./stereo/gale-5100.bin",
+      "sha256": "adf09d7ef217d14e427b2afa3c8f26dc2050ab30e4f63629d8412d92a8aa32e5",
+      "bytes": 1097272,
+      "credit": "NASA/JPL-Caltech · Stereo processing by NLT143 RESEARCH",
+      "purpose": "Curiosity sol 5100 Navcam B disparities and mesh connectivity",
+      "role": "derived",
+      "source": "./stations/index.json"
+    },
+    {
       "path": "./jezero/relief.png",
       "role": "derived",
       "purpose": "Illustrative elevation shading",
