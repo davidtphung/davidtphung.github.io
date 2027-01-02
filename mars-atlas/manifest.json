@@ -369,6 +369,39 @@
       "role": "original"
     },
     {
+      "path": "./jezero/regional.png",
+      "sha256": "01128abe89a62d83cbdcffc1a22fe79a6f1cf116e56660bdba9ef0f872d88673",
+      "bytes": 197320,
+      "credit": "USGS Astrogeology, NASA/JPL-Caltech/MSSS via Snehal707/MarsShield",
+      "purpose": "Jezero regional elevation grid · approximately 60 m per cell",
+      "role": "derived",
+      "source": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/mars2020_trn/CTX/JEZ_ctx_B_soc_008_DTM_MOLAtopography_DeltaGeoid_20m_Eqc_latTs0_lon0.tif",
+      "mirror": "https://github.com/Snehal707/MarsShield/tree/92fa3b18db49d042263d41354feae44cda81ff53/web/public/data/regions/jezero",
+      "inputSHA256": "f383ac219754324aa65fc5573c5d0218013cd88f754364a9ae0bedc11c67d4ae"
+    },
+    {
+      "path": "./jezero/jezero-detail.png",
+      "sha256": "e3eb9c2244df608619e5e9d5d01c2f9821269aeec2ef0ba53658d302478a9833",
+      "bytes": 282328,
+      "credit": "USGS Astrogeology, NASA/JPL-Caltech/MSSS via Slender117 MartianRoute",
+      "purpose": "Perseverance CTX 20 m terrain grid",
+      "role": "derived",
+      "source": "https://doi.org/10.5066/P906QQT8",
+      "mirror": "https://github.com/Slender117/MartianRoute_SpaceAppsChallenge2026/tree/a401b49d2292b8de8c2e515a71f613ccb7714ea9/data/raw/jezero",
+      "inputSHA256": "16a1aa66c3f48c1bca252795827db7b417876217aff0f5e1aff18027fab2327b"
+    },
+    {
+      "path": "./jezero/jezero-detail.json",
+      "sha256": "a5e7e742ecade8e3c4a27d02aaea2b50bf32d06811ef7dac6746802da580f47e",
+      "bytes": 2168,
+      "credit": "USGS Astrogeology, NASA/JPL-Caltech/MSSS via Slender117 MartianRoute",
+      "purpose": "Perseverance CTX 20 m terrain metadata",
+      "role": "derived",
+      "source": "https://doi.org/10.5066/P906QQT8",
+      "mirror": "https://github.com/Slender117/MartianRoute_SpaceAppsChallenge2026/tree/a401b49d2292b8de8c2e515a71f613ccb7714ea9/data/raw/jezero",
+      "inputSHA256": "16a1aa66c3f48c1bca252795827db7b417876217aff0f5e1aff18027fab2327b"
+    },
+    {
       "path": "./jezero/relief.png",
       "role": "derived",
       "purpose": "Illustrative elevation shading",
