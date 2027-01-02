@@ -1,0 +1,77 @@
+name: Refresh public Mars observations
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: publish-mars-signals
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/claw'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: claw
+          persist-credentials: false
+          sparse-checkout: |
+            mars-atlas/feeds/publish.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Exercise parser and retention checks
+        run: node mars-atlas/feeds/publish.mjs --test
+      - name: Read the prior JSON without checking out its branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          remote_git() {
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' "$@"
+          }
+          state="$RUNNER_TEMP/mars-signals"
+          mkdir "$state"
+          if remote_git ls-remote --exit-code origin refs/heads/mars-signals > /dev/null; then
+            remote_git fetch --no-tags --depth=1 origin refs/heads/mars-signals
+            parent=$(git rev-parse --verify 'FETCH_HEAD^{commit}')
+            blob=$(git rev-parse --verify "$parent:latest.json")
+            test "$(git ls-tree "$parent")" = "$(printf '100644 blob %s\tlatest.json' "$blob")"
+            test "$(git cat-file -s "$blob")" -le 65536
+            git cat-file blob "$blob" > "$state/previous.json"
+            printf '%s\n' "$parent" > "$state/parent"
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+          fi
+      - name: Fetch bounded public metadata and validate every output field
+        run: node mars-atlas/feeds/publish.mjs --collect "$RUNNER_TEMP/mars-signals"
+      - name: Fast-forward the isolated data branch only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          state="$RUNNER_TEMP/mars-signals"
+          test -s "$state/latest.json"
+          test "$(wc -c < "$state/latest.json")" -le 65536
+          blob=$(git hash-object -w -- "$state/latest.json")
+          tree=$(printf '100644 blob %s\tlatest.json\n' "$blob" | git mktree)
+          parents=()
+          if [ -f "$state/parent" ]; then
+            parent=$(cat "$state/parent")
+            if [ "$tree" = "$(git rev-parse "$parent^{tree}")" ]; then exit 0; fi
+            parents=(-p "$parent")
+          fi
+          commit=$(git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit-tree "$tree" "${parents[@]}" -m 'Refresh public Mars observation metadata')
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
+            push origin "$commit:refs/heads/mars-signals"
