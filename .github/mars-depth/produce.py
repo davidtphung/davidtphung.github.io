@@ -41,24 +41,27 @@ def waypoints(rover):
     try:
         data = json.loads(nasa._download(source, 5_000_000))
         for f in data['features']:
-            p = f['properties']
-            if p.get('drive_type', 'final') != 'final' or p.get('final', 'y') != 'y':
+            try:
+                p = f['properties']
+                if p.get('drive_type', 'final') != 'final' or p.get('final', 'y') != 'y':
+                    continue
+                if not re.fullmatch(r'\d{1,5}_\d{1,7}', str(p.get('RMC', ''))):
+                    continue
+                if not re.fullmatch(r'\d{1,5}', str(p.get('sol', ''))):
+                    continue
+                sol = int(p['sol'])
+                site, drive = map(int, p['RMC'].split('_'))
+                if not 0 <= sol <= 50000 or (site, drive) != (int(p.get('site', site)), int(p.get('drive', drive))):
+                    continue
+                lon, lat = map(float, f['geometry']['coordinates'][:2])
+                if not ((rover == 'msl' and -7 < lat < -3 and 135 < lon < 140) or
+                        (rover == 'mars2020' and 16 < lat < 21 and 75 < lon < 80)):
+                    continue
+                if rover == 'mars2020' and sol > 13 and p.get('dist_total_m') == 0 and 'final' not in p:
+                    continue
+                points.add((sol, f'{site}_{drive}'))
+            except (ValueError, IndexError, KeyError, TypeError, AttributeError):
                 continue
-            if not re.fullmatch(r'\d{1,5}_\d{1,7}', str(p.get('RMC', ''))):
-                continue
-            if not re.fullmatch(r'\d{1,5}', str(p.get('sol', ''))):
-                continue
-            sol = int(p['sol'])
-            site, drive = map(int, p['RMC'].split('_'))
-            if not 0 <= sol <= 50000 or (site, drive) != (int(p.get('site', site)), int(p.get('drive', drive))):
-                continue
-            lon, lat = map(float, f['geometry']['coordinates'][:2])
-            if not ((rover == 'msl' and -7 < lat < -3 and 135 < lon < 140) or
-                    (rover == 'mars2020' and 16 < lat < 21 and 75 < lon < 80)):
-                continue
-            if rover == 'mars2020' and sol > 13 and p.get('dist_total_m') == 0 and 'final' not in p:
-                continue
-            points.add((sol, f'{site}_{drive}'))
     except Exception as e:
         print('Using bundled waypoints after', type(e).__name__)
     return sorted(points, key=lambda p: (p[0], *map(int, p[1].split('_'))), reverse=True)
@@ -78,8 +81,10 @@ def fetch(rover, sol):
         ids = {row['imageid'] for row in items}
         if items and not ids-seen:
             raise ValueError('Repeated page')
-        rows.extend(items)
-        seen.update(ids)
+        for item in items:
+            if item['imageid'] not in seen:
+                seen.add(item['imageid'])
+                rows.append(item)
         if (total is not None and len(rows) >= int(total)) or (total is None and len(items) < size):
             return rows
         if not items:
@@ -146,7 +151,11 @@ def pack(pairs, seconds):
     failures = 0
     if not selected:
         return None, 0
+    if seconds <= 0:
+        return None, len(selected)
     first = selected[0]
+    if any((p.rover,p.sol,p.rmc)!=(first.rover,first.sol,first.rmc) for p in pairs):
+        raise ValueError("Station mismatch")
     deadline = time.monotonic() + seconds
     with ThreadPoolExecutor(max_workers=1) as pool:
         job = pool.submit(nasa.acquire, first)
@@ -167,7 +176,7 @@ def pack(pairs, seconds):
                 continue
             try:
                 frame, tex, grid = process(pair, images)
-                if len(payload)+len(tex)+len(grid) > MAX_BYTES-1_000_000:
+                if len(payload)+len(tex)+len(grid) > MAX_BYTES-1_000_004:
                     failures += 1
                     continue
                 payload.extend(tex)
@@ -245,6 +254,8 @@ def main():
                 lastsol = sol
             pairs = nasa.stereo_pairs(rover, sol, rows, rmc)
             found = len(pairs)
+            # Finish a started station rather than repeatedly cutting a large
+            # 32-pair stop at a checkpoint. The wrapper reserves 11 minutes.
             result, failures = pack(pairs, 165)
             errors = 0 if not failures or result else errors+1
         except Exception as error:
