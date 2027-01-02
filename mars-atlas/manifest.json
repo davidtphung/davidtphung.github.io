@@ -316,6 +316,36 @@
       "credit": "Mars Atlas from USGS TRN and Fahad Irshad elevation grid",
       "sha256": "03769ffbda193b90833eab6a56f0f36163acbc9a62a36d809e4793b3120c4e3d",
       "bytes": 69658
+    },
+    {
+      "source": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
+      "inputSHA256": "10db7c03a5e63a5a3b3e7baa6243aa4918ba045fa8ff0a731d0217491adc727f",
+      "sha256": "439da4e16aae7ebc569386e11d0b5dd4617f7cb3975c8253a26078256f4efa32",
+      "purpose": "Perseverance · articulated adaptation",
+      "credit": "NASA 3D Resources",
+      "role": "adapted 3D model",
+      "path": "./assets/rover-aEJtdgne.glb",
+      "bytes": 2188672
+    },
+    {
+      "source": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Curiosity%20Rover%20(MSL)/Curiosity%20Rover%20(MSL)%20(Dirty).blend",
+      "inputSHA256": "7e946b8f1825caf37113a44539dc5a9f9835bec162ba425b3357ed6c1abe6606",
+      "sha256": "d4634603d2b1057ccde7c6dac421eba089ddea05753b818f88fba6a0c9f0f51b",
+      "purpose": "Curiosity · frame 179",
+      "credit": "NASA 3D Resources",
+      "role": "adapted 3D model",
+      "path": "./assets/curiosity-web-Btu_pzKZ.glb",
+      "bytes": 1168104
+    },
+    {
+      "source": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mars%20Exploration%20Rover%20-%20Spirit%20and%20Opportunity/Mars%20Exploration%20Rover%20-%20Spirit%20and%20Opportunity.blend",
+      "inputSHA256": "1f1e2b246aca461d6d1d2b5f9ac9dff7fd225d242fc000131277457815e160c2",
+      "sha256": "8592aee4fdb26f1bce49a815343f26edebb0e292c5f8cda063e28e6c0e1b27c0",
+      "purpose": "Spirit / Opportunity · frame 1600",
+      "credit": "NASA 3D Resources",
+      "role": "adapted 3D model",
+      "path": "./assets/mer-BM9RpVd0.glb",
+      "bytes": 1598000
     }
   ]
 }
