@@ -1,0 +1,33 @@
+{
+  "file": "wide.png",
+  "width": 287,
+  "height": 320,
+  "west": 137.1225,
+  "south": -4.9255,
+  "east": 137.7298,
+  "north": -4.249,
+  "metersPerPixel": 125,
+  "scale": 20,
+  "offset": -4650,
+  "minMeters": -4630,
+  "maxMeters": 350,
+  "encoding": "Height in metres = red * scale + offset. Read at native size. All cells valid.",
+  "grid": "North up, east-positive longitude, degrees. Bounds are outer edges. Pixels are cell centers.",
+  "processing": "Full 25 m nominal DEM averaged by fractional overlap in the source grid. Rounded to 20 m steps. No added detail.",
+  "caution": "Overview only. Quantization error up to 10 m relative to each cell mean. Not for navigation.",
+  "credit": "NASA/JPL-Caltech/University of Arizona via Mars Trek and Marswalk Radar (nazarenofolica)",
+  "source": "https://trek.nasa.gov/mars/trekarcgis/rest/services/Gale_DEM_SMG_1m/ImageServer",
+  "mirror": "https://github.com/nazarenofolica/marswalk-radar/tree/9b5ab3e919eea53cd524ee68f944b54349c39c2a",
+  "input": "https://raw.githubusercontent.com/nazarenofolica/marswalk-radar/9b5ab3e919eea53cd524ee68f944b54349c39c2a/data/raw/gale/dem/dem_context.tif",
+  "inputSha256": "aaaf8ad5c78ec8649015f64dae762388ba3d57f0a4f3015fb3548227520123f6",
+  "sidecar": "https://raw.githubusercontent.com/nazarenofolica/marswalk-radar/9b5ab3e919eea53cd524ee68f944b54349c39c2a/data/raw/gale/dem/dem_context.json",
+  "sidecarSha256": "5ef8644a3667d2401425a9a2d6db793b1dcf46e8c68950758dfa9a6338cef4e9",
+  "sourceWindow": [
+    0,
+    0,
+    1437,
+    1601
+  ],
+  "bytes": 15580,
+  "sha256": "0b2da38ac3bb6bf7fd9830cb1340494ebccd7ae1601d18d32c0a41799914c773"
+}

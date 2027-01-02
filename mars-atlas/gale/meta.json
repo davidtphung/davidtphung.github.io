@@ -1,0 +1,99 @@
+{
+  "encoding": "Height in metres = (256 * red + green) * scale + offset. Blue unused.",
+  "grid": "North up, east-positive longitude, degrees. Bounds are outer edges. Pixels are cell centers.",
+  "caution": "Two distinct elevation products. Datum differences and localization errors remain unresolved. Do not blend heights or use for navigation.",
+  "regional": {
+    "file": "regional.png",
+    "width": 379,
+    "height": 701,
+    "west": 137.31986193458596,
+    "south": -4.856202061211743,
+    "east": 137.48003361169103,
+    "north": -4.559995627732667,
+    "metersPerPixel": 25,
+    "scale": 0.5,
+    "offset": -5000,
+    "minMeters": -4531.0,
+    "maxMeters": -2481.5,
+    "credit": "NASA/JPL-Caltech/University of Arizona via Mars Trek and Marswalk Radar (nazarenofolica)",
+    "source": "https://trek.nasa.gov/mars/trekarcgis/rest/services/Gale_DEM_SMG_1m/ImageServer",
+    "mirror": "https://github.com/nazarenofolica/marswalk-radar/tree/9b5ab3e919eea53cd524ee68f944b54349c39c2a",
+    "input": "https://raw.githubusercontent.com/nazarenofolica/marswalk-radar/9b5ab3e919eea53cd524ee68f944b54349c39c2a/data/raw/gale/dem/dem_context.tif",
+    "inputSha256": "aaaf8ad5c78ec8649015f64dae762388ba3d57f0a4f3015fb3548227520123f6",
+    "sourceWindow": [
+      467,
+      736,
+      379,
+      701
+    ],
+    "bytes": 170968,
+    "sha256": "c79cbc2b094be182f495ea320316eb25f56d12ee7935c3fcbe7700016a80f8d0",
+    "waypointCheck": {
+      "n": 1400,
+      "signedMedianMeters": 7.959,
+      "medianAbsMeters": 8.204,
+      "p95AbsMeters": 17.437,
+      "rmsMeters": 10.206,
+      "maxAbsMeters": 20.858,
+      "firstSol": 3,
+      "lastSol": 5109,
+      "lastDifferenceMeters": 17.151
+    }
+  },
+  "local": {
+    "file": "local.png",
+    "width": 600,
+    "height": 650,
+    "west": 137.36538115319868,
+    "south": -4.838652953643586,
+    "east": 137.41599296777304,
+    "north": -4.783823487854712,
+    "metersPerPixel": 5,
+    "scale": 0.1,
+    "offset": -5000,
+    "minMeters": -3918.8,
+    "maxMeters": -3255.4,
+    "credit": "USGS Astrogeology, NASA/JPL-Caltech/University of Arizona via Ariadne, Team Alien X (omarabady1)",
+    "source": "https://astrogeology.usgs.gov/search/map/mars_msl_gale_merged_dem_1m",
+    "mirror": "https://github.com/omarabady1/marswalk-planner/tree/28345b0c910a41c4bd00ea0daef9865b4e0998e2",
+    "input": "https://raw.githubusercontent.com/omarabady1/marswalk-planner/28345b0c910a41c4bd00ea0daef9865b4e0998e2/data/cost_grid.bin.gz",
+    "inputSha256": "6b41d97b2eed905ac4daf6a27665717170790b4f52f97fb918bfcb55c70f91aa",
+    "sourceWindow": [
+      220,
+      0,
+      600,
+      650
+    ],
+    "bytes": 305800,
+    "sha256": "b15c19d3dc713b2b76b02c9546fb44d3d246f2265d1131205d2f2c5eeb9a2194",
+    "waypointCheck": {
+      "n": 232,
+      "signedMedianMeters": -0.008,
+      "medianAbsMeters": 0.097,
+      "p95AbsMeters": 0.497,
+      "rmsMeters": 0.228,
+      "maxAbsMeters": 1.128,
+      "firstSol": 4166,
+      "lastSol": 5109,
+      "lastDifferenceMeters": -0.221
+    }
+  },
+  "regionalMinusLocal": {
+    "n": 15351,
+    "signedMedianMeters": 16.241,
+    "medianAbsMeters": 16.241,
+    "p95AbsMeters": 21.771,
+    "rmsMeters": 16.146,
+    "maxAbsMeters": 31.581
+  },
+  "localMinusUSGSCheck": {
+    "n": 24450,
+    "signedMedianMeters": -0.038,
+    "medianAbsMeters": 0.196,
+    "p95AbsMeters": 0.98,
+    "rmsMeters": 0.474,
+    "maxAbsMeters": 5.06,
+    "source": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mars/MSL/MSL_Gale_DEM_Mosaic_1m_v3.tif",
+    "mirror": "https://raw.githubusercontent.com/jAmikA78/Odyssey-Cartography/e08ebd1cefe9c192f2cebc49ce1a921f277efe4a/public/data/gale/data/elevation.f32"
+  }
+}

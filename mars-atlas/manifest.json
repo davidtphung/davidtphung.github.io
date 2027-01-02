@@ -309,6 +309,66 @@
       "role": "derived"
     },
     {
+      "path": "./gale/regional.png",
+      "sha256": "c79cbc2b094be182f495ea320316eb25f56d12ee7935c3fcbe7700016a80f8d0",
+      "bytes": 170968,
+      "credit": "NASA/JPL-Caltech/University of Arizona via Mars Trek and Marswalk Radar (nazarenofolica)",
+      "purpose": "Gale terrain · numerical 25 m grid",
+      "source": "https://trek.nasa.gov/mars/trekarcgis/rest/services/Gale_DEM_SMG_1m/ImageServer",
+      "role": "derived",
+      "mirror": "https://github.com/nazarenofolica/marswalk-radar/tree/9b5ab3e919eea53cd524ee68f944b54349c39c2a",
+      "inputSHA256": "aaaf8ad5c78ec8649015f64dae762388ba3d57f0a4f3015fb3548227520123f6"
+    },
+    {
+      "path": "./gale/local.png",
+      "sha256": "b15c19d3dc713b2b76b02c9546fb44d3d246f2265d1131205d2f2c5eeb9a2194",
+      "bytes": 305800,
+      "credit": "USGS Astrogeology, NASA/JPL-Caltech/University of Arizona via Ariadne, Team Alien X (omarabady1)",
+      "purpose": "Gale terrain · numerical 5 m grid",
+      "source": "https://astrogeology.usgs.gov/search/map/mars_msl_gale_merged_dem_1m",
+      "role": "derived",
+      "mirror": "https://github.com/omarabady1/marswalk-planner/tree/28345b0c910a41c4bd00ea0daef9865b4e0998e2",
+      "inputSHA256": "6b41d97b2eed905ac4daf6a27665717170790b4f52f97fb918bfcb55c70f91aa"
+    },
+    {
+      "path": "./gale/meta.json",
+      "sha256": "8749b91a6c1fdc95656e401b2aeb4b8ee0599871742b354c060d915e62498007",
+      "bytes": 3665,
+      "credit": "NLT143 RESEARCH",
+      "purpose": "Gale geometry, credits and checks",
+      "source": "Mars Atlas",
+      "role": "original"
+    },
+    {
+      "path": "./gps.html",
+      "sha256": "32e248337690ad3b0a42cf10e7856ce27512c971cc77a4ba3f7b47d1587e8f8c",
+      "bytes": 340,
+      "credit": "NLT143 RESEARCH",
+      "purpose": "Mars GPS entry point",
+      "source": "Mars Atlas",
+      "role": "original"
+    },
+    {
+      "path": "./gale/wide.png",
+      "sha256": "0b2da38ac3bb6bf7fd9830cb1340494ebccd7ae1601d18d32c0a41799914c773",
+      "bytes": 15580,
+      "credit": "NASA/JPL-Caltech/University of Arizona via Mars Trek and Marswalk Radar (nazarenofolica)",
+      "purpose": "Gale elevation overview · numerical 125 m grid",
+      "source": "https://trek.nasa.gov/mars/trekarcgis/rest/services/Gale_DEM_SMG_1m/ImageServer",
+      "role": "derived",
+      "mirror": "https://github.com/nazarenofolica/marswalk-radar/tree/9b5ab3e919eea53cd524ee68f944b54349c39c2a",
+      "inputSHA256": "aaaf8ad5c78ec8649015f64dae762388ba3d57f0a4f3015fb3548227520123f6"
+    },
+    {
+      "path": "./gale/wide.json",
+      "sha256": "5f697bc51e9652e0aa3ecc9275a55d2e371046fbf4d7e7204d2bc17dd61e27a7",
+      "bytes": 1627,
+      "credit": "NLT143 RESEARCH",
+      "purpose": "Overview grid bounds, credits and provenance",
+      "source": "Mars Atlas",
+      "role": "original"
+    },
+    {
       "path": "./jezero/relief.png",
       "role": "derived",
       "purpose": "Illustrative elevation shading",
