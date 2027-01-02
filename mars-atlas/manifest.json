@@ -1,0 +1,321 @@
+{
+  "revision": 1,
+  "scope": "Independent educational preview. Rights remain with their respective holders. No agency endorsement.",
+  "assets": [
+    {
+      "path": "./archive/PIA16122.webp",
+      "sha256": "05676a061e7312449a3200135281c497a69ef9699a879c8499eb909c0cb7f89a",
+      "bytes": 556006,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Panorama",
+      "source": "https://images.nasa.gov/details/PIA16122",
+      "role": "derived"
+    },
+    {
+      "path": "./archive/PIA23140.webp",
+      "sha256": "1a034c5ef9274d46137c58965dd79d7456fb770dab87b658b5ccbe30412fb334",
+      "bytes": 313266,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Panorama",
+      "source": "https://science.nasa.gov/resource/insight-sol-14-panorama/",
+      "role": "derived"
+    },
+    {
+      "path": "./archive/index.json",
+      "sha256": "99af90cdb45088ef669b78c4fb96446328af67ececf92566c6f32aa53a43a74d",
+      "bytes": 2338,
+      "credit": "NASA/JPL-Caltech and partners listed per product via MarsMap",
+      "purpose": "Panorama product ledger",
+      "source": "https://github.com/AhmadjonY/MarsMap/tree/a5fada89211d8bc6bf21eb00fa1e129fdf0b65b7/backend/mission",
+      "role": "derived"
+    },
+    {
+      "path": "./feeds/LICENSE.txt",
+      "sha256": "a24ea0c6a56f9b768c97734e3f7a3804f010dc09f398f8c07209a4779ddef5c1",
+      "bytes": 1071,
+      "credit": "Joshua Almeida",
+      "purpose": "MIT notice for source repository",
+      "source": "https://github.com/fitzyracing1/marslog/tree/c1c3b28f5bfc5a21861eb4393344fe82cebf27b5/data",
+      "role": "license"
+    },
+    {
+      "path": "./feeds/snapshot.json",
+      "sha256": "93705d90a9532da582dde6c429d9224b9f6308920097b44403dab47cc92f500b",
+      "bytes": 22548,
+      "credit": "NASA/JPL-Caltech, CAB via marslog",
+      "purpose": "Position, weather and gallery links",
+      "source": "https://github.com/fitzyracing1/marslog/tree/c1c3b28f5bfc5a21861eb4393344fe82cebf27b5/data",
+      "role": "derived"
+    },
+    {
+      "path": "./jezero/LICENSE.txt",
+      "sha256": "a1e15ba22d30c40b8460f912e1d59bd6d77bb4239c8f1963d08807f3dda71707",
+      "bytes": 1069,
+      "credit": "Fahad Irshad",
+      "purpose": "MIT notice for terrain derivative",
+      "source": "Jezero tile",
+      "role": "license"
+    },
+    {
+      "path": "./jezero/PIA24422.jpg",
+      "sha256": "ff01a05249013d00fe77c615b093803af16f52f6a087c744f33c692a1a12c02e",
+      "bytes": 903906,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Panorama",
+      "source": "https://science.nasa.gov/resource/perseverance-navcams-360-degree-panorama/",
+      "role": "reference"
+    },
+    {
+      "path": "./jezero/height.png",
+      "sha256": "cb3e3fd021d78f951631c3402eb66b9665759a7f4c6b4791126272de92eaf38b",
+      "bytes": 100867,
+      "credit": "USGS Astrogeology, NASA/JPL-Caltech/University of Arizona, derivative by Fahad Irshad",
+      "purpose": "Encoded elevation tile",
+      "source": "https://doi.org/10.5066/P9REJ9JN",
+      "role": "derived"
+    },
+    {
+      "path": "./jezero/meta.json",
+      "sha256": "70f345d1daa7b465d7a18585bcfc9e92eec41656c66909b6e107afe737ac5faa",
+      "bytes": 1001,
+      "credit": "USGS Astrogeology, NASA/JPL-Caltech/University of Arizona, derivative by Fahad Irshad",
+      "purpose": "Grid, bounds and datum",
+      "source": "https://doi.org/10.5066/P9REJ9JN",
+      "role": "derived"
+    },
+    {
+      "path": "./manifest.webmanifest",
+      "sha256": "304d23eb2326e6c567430366e064a9d297872df09b7a852ca87af82770d29f60",
+      "bytes": 226,
+      "credit": "NLT143 RESEARCH",
+      "purpose": "Installation metadata",
+      "source": "Mars Atlas v1",
+      "role": "original"
+    },
+    {
+      "path": "./mark.svg",
+      "sha256": "5c051cf40d388169fc5aed3066ebd06562c7bad84fc4ca3c150cb094acee9408",
+      "bytes": 303,
+      "credit": "NLT143 RESEARCH",
+      "purpose": "Application mark",
+      "source": "Mars Atlas v1",
+      "role": "original"
+    },
+    {
+      "path": "./planet/mars.jpg",
+      "sha256": "12ec6bf02ebd42a246edc778cb2ce8c595b4d9f0892badf0bfff8abb2303c780",
+      "bytes": 972896,
+      "credit": "NASA 3D Resources",
+      "purpose": "Global color mosaic",
+      "source": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/Images%20and%20Textures/Mars/Mars.jpg",
+      "role": "reference"
+    },
+    {
+      "path": "./planet/mola.png",
+      "sha256": "77b1f7e27a6506e63fa96ee02d9349dcc1cefd14b47f7d7d089c261430b9c6a6",
+      "bytes": 1600722,
+      "credit": "NASA MGS MOLA via Mars Simulation Project",
+      "purpose": "Quantized global elevation visualization",
+      "source": "https://github.com/mars-sim/mars-sim/blob/893ee8b6e9abf9964e1542c6ada9166af5c80519/content/elevation/megt90n000eb.img.zip",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/MarsRaw-LICENSE.txt",
+      "sha256": "42076799a93bd834f7af1036b49e05cc840e22aef18a8ba236607588aae15a11",
+      "bytes": 1052,
+      "credit": "Kevin M. Gill",
+      "purpose": "Supporting software notice",
+      "source": "https://github.com/MarsRaw/mars-raw-utils/tree/6aa465fc71f5a69d3f27536487a98836eb87c6d6",
+      "role": "license"
+    },
+    {
+      "path": "./stations/analysis.json",
+      "sha256": "e35c5e289f22c6b69e23c9e2847053d17b64500c114ce9887192a6dbc4c2a820",
+      "bytes": 3392,
+      "credit": "Mars Atlas from NASA/JPL-Caltech gallery products",
+      "purpose": "Projection and stereo diagnostics",
+      "source": "scripts/imaging.py",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/crosscheck.json",
+      "sha256": "d8b90121253e2f4d2b973031b27998071f5eb769eae4a4242c941e7ac1d25013",
+      "bytes": 6553,
+      "credit": "NASA/JPL-Caltech via marslog",
+      "purpose": "Second mirror metadata",
+      "source": "https://github.com/fitzyracing1/marslog/tree/c1c3b28f5bfc5a21861eb4393344fe82cebf27b5/data",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/gale-left-compare.webp",
+      "sha256": "f15bb6ba687fe7bd9c83a76280db97b010d0e32ffef1fe6796ffe83d5a1bcb14",
+      "bytes": 262532,
+      "credit": "Mars Atlas from NASA/JPL-Caltech",
+      "purpose": "Stereo overlay",
+      "source": "NLB_850247516EDR_F1270990NCAM00385M_",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/gale-left-range.png",
+      "sha256": "5ad50910772d4607ee4d0c85cc051d709985aed1137245e5c4f22137903d8019",
+      "bytes": 418116,
+      "credit": "Mars Atlas from NASA/JPL-Caltech",
+      "purpose": "Masked stereo range in millimetres",
+      "source": "NLB_850247516EDR_F1270990NCAM00385M_",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/gale-left.jpg",
+      "sha256": "5fdeb9a0a964eacc1d6041e78fd779a4af80bcbc1d624b68749a59ea8296e555",
+      "bytes": 542940,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Camera image",
+      "source": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05100/opgs/edr/ncam/NLB_850247516EDR_F1270990NCAM00385M_.JPG",
+      "role": "reference"
+    },
+    {
+      "path": "./stations/gale-left.json",
+      "sha256": "f50af7ec49dc7183567ad889e8b68abcac6cfc09c7920145eebf14ab82cb2d84",
+      "bytes": 2642,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Gallery metadata and optical model",
+      "source": "https://raw.githubusercontent.com/MarsRaw/mars-raw-utils/6aa465fc71f5a69d3f27536487a98836eb87c6d6/crates/mru-cli/tests/testdata/msl-raw/NLB_850247516EDR_F1270990NCAM00385M_-metadata.json",
+      "role": "reference"
+    },
+    {
+      "path": "./stations/gale-right-compare.webp",
+      "sha256": "dc69ec9d5616d7ce14c6214169e81be13bca2b6ffcf9e4d005d8f03620e2c8aa",
+      "bytes": 241804,
+      "credit": "Mars Atlas from NASA/JPL-Caltech",
+      "purpose": "Stereo overlay",
+      "source": "NRB_850247516EDR_F1270990NCAM00385M_",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/gale-right-range.png",
+      "sha256": "f9333efdcbec29e5b1383ae0cb2a03febc03b9b6956703ba60a2b0f793d29dd0",
+      "bytes": 411171,
+      "credit": "Mars Atlas from NASA/JPL-Caltech",
+      "purpose": "Masked stereo range in millimetres",
+      "source": "NRB_850247516EDR_F1270990NCAM00385M_",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/gale-right.jpg",
+      "sha256": "342b7fe39aa363fd9d0d8a414904974acc4b36678ef3cf10bf4f307a619bb11f",
+      "bytes": 508134,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Camera image",
+      "source": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05100/opgs/edr/ncam/NRB_850247516EDR_F1270990NCAM00385M_.JPG",
+      "role": "reference"
+    },
+    {
+      "path": "./stations/gale-right.json",
+      "sha256": "1c1661fa5f3c0d3214aea8d245505d11961a09102288dde0a294595c7fac48f3",
+      "bytes": 2653,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Gallery metadata and optical model",
+      "source": "https://raw.githubusercontent.com/MarsRaw/mars-raw-utils/6aa465fc71f5a69d3f27536487a98836eb87c6d6/crates/mru-cli/tests/testdata/msl-raw/NRB_850247516EDR_F1270990NCAM00385M_-metadata.json",
+      "role": "reference"
+    },
+    {
+      "path": "./stations/index.json",
+      "sha256": "19a36eaed2f81f24b328072ab0a711097cbb0a7de696dabcb6c80942aed32866",
+      "bytes": 10154,
+      "credit": "NASA/JPL-Caltech via MarsRaw and Mars Atlas",
+      "purpose": "Camera product ledger",
+      "source": "https://github.com/MarsRaw/mars-raw-utils/tree/6aa465fc71f5a69d3f27536487a98836eb87c6d6",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/jezero-2022-compare.webp",
+      "sha256": "79960963fe78ac8f9ca3248f38fa60c5fb41dd00926159cee91cce690e035a7f",
+      "bytes": 972024,
+      "credit": "Mars Atlas from NASA/JPL-Caltech",
+      "purpose": "Angular grid",
+      "source": "NLF_2022_0846447722_224ECM_N0930000NCAM03022_01_190J",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/jezero-2022.json",
+      "sha256": "64a4928cc4068c4414a78bef939245f12535b3c9059a93921980cab79947140c",
+      "bytes": 2720,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Gallery metadata and optical model",
+      "source": "https://raw.githubusercontent.com/MarsRaw/mars-raw-utils/6aa465fc71f5a69d3f27536487a98836eb87c6d6/crates/mru-cli/tests/testdata/m20-raw/NLF_2022_0846447722_224ECM_N0930000NCAM03022_00_190J01-assembled-metadata.json",
+      "role": "reference"
+    },
+    {
+      "path": "./stations/jezero-2022.webp",
+      "sha256": "d4948434fb9a1810c4d0d51d8a489398fb6018feeedb6a7badb5045aef6f97a8",
+      "bytes": 889016,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Camera image",
+      "source": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2022_0846447722_224ECM_N0930000NCAM03022_01_190J",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/jezero-670-compare.webp",
+      "sha256": "19c8668dfb26a275bf8291a810a295fe8f6d58a9d2e0e671be4a7277f842d3cf",
+      "bytes": 214566,
+      "credit": "Mars Atlas from NASA/JPL-Caltech",
+      "purpose": "Angular grid",
+      "source": "NLF_0670_0726421423_362ECM_N0320604NCAM08111_01_095J",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/jezero-670.json",
+      "sha256": "709192bc14f341c88c80a854ecda033220e9b77fb4a2ca478bf344016fc5d9e6",
+      "bytes": 2738,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Gallery metadata and optical model",
+      "source": "https://raw.githubusercontent.com/MarsRaw/mars-raw-utils/6aa465fc71f5a69d3f27536487a98836eb87c6d6/crates/mru/tests/testdata/NLF_0670_0726421423_362ECM_N0320604NCAM08111_01_095J01-metadata.json",
+      "role": "reference"
+    },
+    {
+      "path": "./stations/jezero-670.webp",
+      "sha256": "33c87fec9c880e840866518b2f1c063614fe4f949bfdc4c938dfc9ecc5bd7659",
+      "bytes": 212620,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Camera image",
+      "source": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_0670_0726421423_362ECM_N0320604NCAM08111_01_095J",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/jezero-731-compare.webp",
+      "sha256": "6dd00348deb5227c150f7692ec88320bdcb46e4eb4a812243bfde4918cb8112f",
+      "bytes": 154468,
+      "credit": "Mars Atlas from NASA/JPL-Caltech",
+      "purpose": "Angular grid",
+      "source": "NRF_0731_0731848568_991ECM_N0361610NCAM12731_04_195J",
+      "role": "derived"
+    },
+    {
+      "path": "./stations/jezero-731.json",
+      "sha256": "dab5a8720e0351dad156cc226c8cefe84cae99edda4d7f034b5eb6e415c91afc",
+      "bytes": 2747,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Gallery metadata and optical model",
+      "source": "https://raw.githubusercontent.com/MarsRaw/mars-raw-utils/6aa465fc71f5a69d3f27536487a98836eb87c6d6/crates/mru/tests/testdata/NRF_0731_0731848568_991ECM_N0361610NCAM12731_04_195J01-metadata.json",
+      "role": "reference"
+    },
+    {
+      "path": "./stations/jezero-731.webp",
+      "sha256": "82763e77740a55800fd66682e49ae1d8d5026cfe9fb8f47d7e618a617cd45737",
+      "bytes": 148040,
+      "credit": "NASA/JPL-Caltech",
+      "purpose": "Camera image",
+      "source": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_0731_0731848568_991ECM_N0361610NCAM12731_04_195J",
+      "role": "derived"
+    },
+    {
+      "path": "./jezero/relief.png",
+      "role": "derived",
+      "purpose": "Illustrative elevation shading",
+      "source": "./jezero/height.png",
+      "credit": "Mars Atlas from USGS TRN and Fahad Irshad elevation grid",
+      "sha256": "03769ffbda193b90833eab6a56f0f36163acbc9a62a36d809e4793b3120c4e3d",
+      "bytes": 69658
+    }
+  ]
+}

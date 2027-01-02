@@ -1,0 +1,123 @@
+{
+  "jezero-2022": {
+    "maxRoundTripPx": 5.084229945850415e-13,
+    "testedPixels": 99,
+    "independentControls": 0,
+    "comparisonSHA256": "79960963fe78ac8f9ca3248f38fa60c5fb41dd00926159cee91cce690e035a7f",
+    "comparisonBytes": 972024
+  },
+  "jezero-731": {
+    "maxRoundTripPx": 4.687428401686771e-13,
+    "testedPixels": 99,
+    "independentControls": 0,
+    "comparisonSHA256": "6dd00348deb5227c150f7692ec88320bdcb46e4eb4a812243bfde4918cb8112f",
+    "comparisonBytes": 154468
+  },
+  "jezero-670": {
+    "maxRoundTripPx": 1.458742679065891e-12,
+    "testedPixels": 99,
+    "independentControls": 0,
+    "comparisonSHA256": "19c8668dfb26a275bf8291a810a295fe8f6d58a9d2e0e671be4a7277f842d3cf",
+    "comparisonBytes": 214566
+  },
+  "gale-left": {
+    "maxRoundTripPx": 4.547473508864641e-13,
+    "testedPixels": 99,
+    "independentControls": 0
+  },
+  "gale-right": {
+    "maxRoundTripPx": 4.0990372275064023e-13,
+    "testedPixels": 99,
+    "independentControls": 0
+  },
+  "stereo": {
+    "baselineM": 0.42323466467315746,
+    "tie": {
+      "leftPx": [
+        605,
+        790
+      ],
+      "rightPx": [
+        405,
+        789
+      ],
+      "ncc": 0.9193534255027771,
+      "rangeM": [
+        2.6584364403959317,
+        2.6589898345959284
+      ],
+      "reprojectionPx": [
+        0.06916568008216231,
+        0.06855453453072483
+      ],
+      "rightPerturbed2pxRangeM": [
+        2.631217599580711,
+        2.6859033059333375
+      ]
+    },
+    "estimates": {
+      "gale-left": {
+        "comparisonSHA256": "f15bb6ba687fe7bd9c83a76280db97b010d0e32ffef1fe6796ffe83d5a1bcb14",
+        "comparisonBytes": 262532,
+        "rangeSHA256": "5ad50910772d4607ee4d0c85cc051d709985aed1137245e5c4f22137903d8019",
+        "rangeBytes": 418116,
+        "coverage": 0.5074434280395508,
+        "accepted": 532093,
+        "rangePercentilesM": [
+          2.5472504472843536,
+          3.677612637466666,
+          12.725205037721203
+        ],
+        "denseTieM": 2.672612556788026,
+        "untrimmedConsistencyPx": {
+          "count": 649221,
+          "median": 0.0546875,
+          "p95": 0.3125,
+          "rms": 11.63880443572998,
+          "over1px": 13591,
+          "maximum": 235.4375
+        }
+      },
+      "gale-right": {
+        "comparisonSHA256": "dc69ec9d5616d7ce14c6214169e81be13bca2b6ffcf9e4d005d8f03620e2c8aa",
+        "comparisonBytes": 241804,
+        "rangeSHA256": "f9333efdcbec29e5b1383ae0cb2a03febc03b9b6956703ba60a2b0f793d29dd0",
+        "rangeBytes": 411171,
+        "coverage": 0.49648571014404297,
+        "accepted": 520603,
+        "rangePercentilesM": [
+          2.5200384567346505,
+          3.7208342265328005,
+          12.747071137767485
+        ],
+        "denseTieM": 2.6722808536546894,
+        "untrimmedConsistencyPx": {
+          "count": 640310,
+          "median": 0.0546875,
+          "p95": 0.3046875,
+          "rms": 10.869954109191895,
+          "over1px": 11551,
+          "maximum": 225.0625
+        }
+      }
+    },
+    "untrimmedVerticalPx": {
+      "count": 1078,
+      "median": 0.17255392693627414,
+      "p95": 0.5045924662746337,
+      "rms": 3.882500083020258,
+      "over1px": 10,
+      "maximum": 127.04016504281697,
+      "largestErrorPairPx": [
+        [
+          472.1575927734375,
+          709.0408935546875
+        ],
+        [
+          361.6690673828125,
+          835.1892700195312
+        ]
+      ]
+    }
+  }
+}
